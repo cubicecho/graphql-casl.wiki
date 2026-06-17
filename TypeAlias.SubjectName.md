@@ -4,7 +4,7 @@
 type SubjectName<TResolvers> = string & keyof { [K in keyof TResolvers as K extends string ? K extends RootOperations ? never : NonNullable<TResolvers[K]> extends GraphQLScalarType ? never : K : never]: unknown };
 ```
 
-Defined in: [schemaTypes.ts:21](https://github.com/vantreeseba/graphql-casl/blob/7418b40ee50342f0237dcfeb29e3254fd423a673/src/schemaTypes.ts#L21)
+Defined in: [schemaTypes.ts:21](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/schemaTypes.ts#L21)
 
 Derives the domain type names from any generated `Resolvers` type by excluding:
 

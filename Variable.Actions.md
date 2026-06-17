@@ -10,9 +10,9 @@ const Actions: {
 };
 ```
 
-Defined in: [ability.ts:19](https://github.com/vantreeseba/graphql-casl/blob/7418b40ee50342f0237dcfeb29e3254fd423a673/src/ability.ts#L19)
+Defined in: [ability.ts:19](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/ability.ts#L19)
 
-Const object holding every [Action](TypeAlias.Action.md) value — use instead of raw strings
+Const object holding every [Action](../wiki/TypeAlias.Action) value — use instead of raw strings
 in `can`/`cannot` calls and rule definitions to get autocomplete and catch
 typos at compile time.
 

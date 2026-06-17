@@ -21,26 +21,26 @@ Modules:
 
 ## Type Aliases
 
-- [AbilityLike](TypeAlias.AbilityLike.md)
-- [Action](TypeAlias.Action.md)
-- [AppAbility](TypeAlias.AppAbility.md)
-- [ArgsOf](TypeAlias.ArgsOf.md)
-- [ContextOf](TypeAlias.ContextOf.md)
-- [ParentOf](TypeAlias.ParentOf.md)
-- [PermissionsMap](TypeAlias.PermissionsMap.md)
-- [Rule](TypeAlias.Rule.md)
-- [SubjectMap](TypeAlias.SubjectMap.md)
-- [SubjectName](TypeAlias.SubjectName.md)
+- [AbilityLike](../wiki/TypeAlias.AbilityLike)
+- [Action](../wiki/TypeAlias.Action)
+- [AppAbility](../wiki/TypeAlias.AppAbility)
+- [ArgsOf](../wiki/TypeAlias.ArgsOf)
+- [ContextOf](../wiki/TypeAlias.ContextOf)
+- [ParentOf](../wiki/TypeAlias.ParentOf)
+- [PermissionsMap](../wiki/TypeAlias.PermissionsMap)
+- [Rule](../wiki/TypeAlias.Rule)
+- [SubjectMap](../wiki/TypeAlias.SubjectMap)
+- [SubjectName](../wiki/TypeAlias.SubjectName)
 
 ## Variables
 
-- [abilityOptions](Variable.abilityOptions.md)
-- [accept](Variable.accept.md)
-- [Actions](Variable.Actions.md)
-- [deny](Variable.deny.md)
+- [abilityOptions](../wiki/Variable.abilityOptions)
+- [accept](../wiki/Variable.accept)
+- [Actions](../wiki/Variable.Actions)
+- [deny](../wiki/Variable.deny)
 
 ## Functions
 
-- [createCan](Function.createCan.md)
-- [createSubjects](Function.createSubjects.md)
-- [createTyped](Function.createTyped.md)
+- [createCan](../wiki/Function.createCan)
+- [createSubjects](../wiki/Function.createSubjects)
+- [createTyped](../wiki/Function.createTyped)
