@@ -7,14 +7,14 @@ function createCan<TContext, TAbility>(
    buildSubject?): <TArgs>(action, subject, getSubjectData?) => Rule;
 ```
 
-Defined in: [createCan.ts:51](https://github.com/vantreeseba/graphql-casl/blob/8589d9f7c9abc8e610c9309ad100609e5f694951/src/createCan.ts#L51)
+Defined in: [createCan.ts:51](https://github.com/vantreeseba/graphql-casl/blob/7d92ab7c83fb0ebd1f22b7beec537d11865944d6/src/createCan.ts#L51)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver.
 
 This decouples the auth/ability logic from the permissions map so projects can
 swap in any ability-building strategy. The returned builder produces a
-[Rule](../type-aliases/Rule.md) that:
+[Rule](TypeAlias.Rule.md) that:
 
 1. throws `Not authenticated` when `isAuthenticated` returns `false`;
 2. builds the request's ability via `getAbility`;
@@ -36,7 +36,7 @@ Your resolver context type.
 
 ### TAbility
 
-`TAbility` *extends* [`AbilityLike`](../type-aliases/AbilityLike.md)
+`TAbility` *extends* [`AbilityLike`](TypeAlias.AbilityLike.md)
 
 The ability type returned by `getAbility`.
 
@@ -64,7 +64,7 @@ Optional subject constructor, typically `createTyped`'s `typed`.
 
 A `requireCan(action, subject, getSubjectData?)` builder.
 
-\<`TArgs`\>(`action`, `subject`, `getSubjectData?`) => [`Rule`](../type-aliases/Rule.md)
+\<`TArgs`\>(`action`, `subject`, `getSubjectData?`) => [`Rule`](TypeAlias.Rule.md)
 
 ## Example
 

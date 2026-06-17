@@ -21,26 +21,26 @@ Modules:
 
 ## Type Aliases
 
-- [AbilityLike](type-aliases/AbilityLike.md)
-- [Action](type-aliases/Action.md)
-- [AppAbility](type-aliases/AppAbility.md)
-- [ArgsOf](type-aliases/ArgsOf.md)
-- [ContextOf](type-aliases/ContextOf.md)
-- [ParentOf](type-aliases/ParentOf.md)
-- [PermissionsMap](type-aliases/PermissionsMap.md)
-- [Rule](type-aliases/Rule.md)
-- [SubjectMap](type-aliases/SubjectMap.md)
-- [SubjectName](type-aliases/SubjectName.md)
+- [AbilityLike](TypeAlias.AbilityLike.md)
+- [Action](TypeAlias.Action.md)
+- [AppAbility](TypeAlias.AppAbility.md)
+- [ArgsOf](TypeAlias.ArgsOf.md)
+- [ContextOf](TypeAlias.ContextOf.md)
+- [ParentOf](TypeAlias.ParentOf.md)
+- [PermissionsMap](TypeAlias.PermissionsMap.md)
+- [Rule](TypeAlias.Rule.md)
+- [SubjectMap](TypeAlias.SubjectMap.md)
+- [SubjectName](TypeAlias.SubjectName.md)
 
 ## Variables
 
-- [abilityOptions](variables/abilityOptions.md)
-- [accept](variables/accept.md)
-- [Actions](variables/Actions.md)
-- [deny](variables/deny.md)
+- [abilityOptions](Variable.abilityOptions.md)
+- [accept](Variable.accept.md)
+- [Actions](Variable.Actions.md)
+- [deny](Variable.deny.md)
 
 ## Functions
 
-- [createCan](functions/createCan.md)
-- [createSubjects](functions/createSubjects.md)
-- [createTyped](functions/createTyped.md)
+- [createCan](Function.createCan.md)
+- [createSubjects](Function.createSubjects.md)
+- [createTyped](Function.createTyped.md)

@@ -6,7 +6,7 @@ const abilityOptions: {
 };
 ```
 
-Defined in: [ability.ts:47](https://github.com/vantreeseba/graphql-casl/blob/8589d9f7c9abc8e610c9309ad100609e5f694951/src/ability.ts#L47)
+Defined in: [ability.ts:47](https://github.com/vantreeseba/graphql-casl/blob/7d92ab7c83fb0ebd1f22b7beec537d11865944d6/src/ability.ts#L47)
 
 CASL options to pass to `createMongoAbility` / `AbilityBuilder.build`.
 
