@@ -4,7 +4,7 @@
 type PermissionsMap<TResolvers> = IMiddlewareTypeMap & { [TypeName in keyof TResolvers]?: Rule | { [FieldName in keyof NonNullable<TResolvers[TypeName]>]?: Rule } };
 ```
 
-Defined in: [rules.ts:67](https://github.com/vantreeseba/graphql-casl/blob/7d92ab7c83fb0ebd1f22b7beec537d11865944d6/src/rules.ts#L67)
+Defined in: [rules.ts:67](https://github.com/vantreeseba/graphql-casl/blob/7418b40ee50342f0237dcfeb29e3254fd423a673/src/rules.ts#L67)
 
 The permissions map passed to `graphql-middleware`'s `applyMiddleware`.
 

@@ -7,7 +7,7 @@ function createCan<TContext, TAbility>(
    buildSubject?): <TArgs>(action, subject, getSubjectData?) => Rule;
 ```
 
-Defined in: [createCan.ts:51](https://github.com/vantreeseba/graphql-casl/blob/7d92ab7c83fb0ebd1f22b7beec537d11865944d6/src/createCan.ts#L51)
+Defined in: [createCan.ts:51](https://github.com/vantreeseba/graphql-casl/blob/7418b40ee50342f0237dcfeb29e3254fd423a673/src/createCan.ts#L51)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver.

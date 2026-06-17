@@ -4,7 +4,7 @@
 function createTyped<TMap>(): <K>(type, attrs) => TMap[keyof TMap];
 ```
 
-Defined in: [subjects.ts:45](https://github.com/vantreeseba/graphql-casl/blob/7d92ab7c83fb0ebd1f22b7beec537d11865944d6/src/subjects.ts#L45)
+Defined in: [subjects.ts:45](https://github.com/vantreeseba/graphql-casl/blob/7418b40ee50342f0237dcfeb29e3254fd423a673/src/subjects.ts#L45)
 
 Returns a `typed(type, attrs)` helper bound to a specific subject map.
 
