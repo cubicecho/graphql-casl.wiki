@@ -1,6 +1,6 @@
 ## API Reference
 
-- [Test](../wiki/test/hello.md)
+- [Test](../wiki/hello.md)
 
 ### Type Aliases
 
