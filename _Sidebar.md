@@ -1,5 +1,7 @@
 ## API Reference
 
+- [Test](../wiki/test/hello.md)
+
 ### Type Aliases
 
 - [AbilityLike](../wiki/TypeAlias.AbilityLike)
