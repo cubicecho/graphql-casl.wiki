@@ -1,10 +1,10 @@
 # Function: createTyped()
 
 ```ts
-function createTyped<TMap>(): <K>(type, attrs) => TMap[keyof TMap];
+function createTyped<TMap>(): <K>(type, attrs) => TMap[K];
 ```
 
-Defined in: [subjects.ts:45](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/subjects.ts#L45)
+Defined in: [subjects.ts:45](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/subjects.ts#L45)
 
 Returns a `typed(type, attrs)` helper bound to a specific subject map.
 
@@ -21,7 +21,7 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 
 ## Returns
 
-\<`K`\>(`type`, `attrs`) => `TMap`\[keyof `TMap`\]
+\<`K`\>(`type`, `attrs`) => `TMap`\[`K`\]
 
 ## Example
 

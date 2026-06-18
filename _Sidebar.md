@@ -1,7 +1,5 @@
 ## API Reference
 
-- [Test](../wiki/hello.md)
-
 ### Type Aliases
 
 - [AbilityLike](../wiki/TypeAlias.AbilityLike)
@@ -11,6 +9,8 @@
 - [ContextOf](../wiki/TypeAlias.ContextOf)
 - [ParentOf](../wiki/TypeAlias.ParentOf)
 - [PermissionsMap](../wiki/TypeAlias.PermissionsMap)
+- [RequireCan](../wiki/TypeAlias.RequireCan)
+- [RequireCanBare](../wiki/TypeAlias.RequireCanBare)
 - [Rule](../wiki/TypeAlias.Rule)
 - [SubjectMap](../wiki/TypeAlias.SubjectMap)
 - [SubjectName](../wiki/TypeAlias.SubjectName)
@@ -24,6 +24,7 @@
 
 ### Functions
 
+- [applyPermissions](../wiki/Function.applyPermissions)
 - [createCan](../wiki/Function.createCan)
 - [createSubjects](../wiki/Function.createSubjects)
 - [createTyped](../wiki/Function.createTyped)

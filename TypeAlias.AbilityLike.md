@@ -6,7 +6,7 @@ type AbilityLike = {
 };
 ```
 
-Defined in: [ability.ts:37](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/ability.ts#L37)
+Defined in: [ability.ts:37](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/ability.ts#L37)
 
 Minimal structural type for anything with a CASL-style `can` method.
 
@@ -18,7 +18,7 @@ Minimal structural type for anything with a CASL-style `can` method.
 can(action, subject): boolean;
 ```
 
-Defined in: [ability.ts:38](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/ability.ts#L38)
+Defined in: [ability.ts:38](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/ability.ts#L38)
 
 #### Parameters
 

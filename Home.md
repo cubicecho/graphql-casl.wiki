@@ -14,7 +14,7 @@ CASL's `ForcedSubject`.
 
 Modules:
 - `schemaTypes` — type helpers derived from generated `Resolvers`/`ResolversTypes`
-- `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `accept`, `deny`)
+- `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `applyPermissions`, `accept`, `deny`)
 - `ability` — CASL `Action`/`Actions`/`AppAbility`/`abilityOptions`
 - `subjects` — `createSubjects` / `createTyped`
 - `createCan` — the factory tying abilities to rules
@@ -28,6 +28,8 @@ Modules:
 - [ContextOf](../wiki/TypeAlias.ContextOf)
 - [ParentOf](../wiki/TypeAlias.ParentOf)
 - [PermissionsMap](../wiki/TypeAlias.PermissionsMap)
+- [RequireCan](../wiki/TypeAlias.RequireCan)
+- [RequireCanBare](../wiki/TypeAlias.RequireCanBare)
 - [Rule](../wiki/TypeAlias.Rule)
 - [SubjectMap](../wiki/TypeAlias.SubjectMap)
 - [SubjectName](../wiki/TypeAlias.SubjectName)
@@ -41,6 +43,7 @@ Modules:
 
 ## Functions
 
+- [applyPermissions](../wiki/Function.applyPermissions)
 - [createCan](../wiki/Function.createCan)
 - [createSubjects](../wiki/Function.createSubjects)
 - [createTyped](../wiki/Function.createTyped)

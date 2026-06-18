@@ -1,16 +1,22 @@
 # Type Alias: PermissionsMap\<TResolvers\>
 
 ```ts
-type PermissionsMap<TResolvers> = IMiddlewareTypeMap & { [TypeName in keyof TResolvers]?: Rule | { [FieldName in keyof NonNullable<TResolvers[TypeName]>]?: Rule } };
+type PermissionsMap<TResolvers> = { [TypeName in keyof TResolvers]?: Rule | { [FieldName in keyof NonNullable<TResolvers[TypeName]>]?: Rule } };
 ```
 
-Defined in: [rules.ts:67](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/rules.ts#L67)
+Defined in: [rules.ts:73](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/rules.ts#L73)
 
-The permissions map passed to `graphql-middleware`'s `applyMiddleware`.
+The permissions map applied to a schema via [applyPermissions](../wiki/Function.applyPermissions).
 
-Extends `IMiddlewareTypeMap` so it is directly assignable to `applyMiddleware`.
-Each type key is optional and maps to either a single [Rule](../wiki/TypeAlias.Rule) (applied to
-every field of the type) or a per-field map of rules.
+Every key is validated against your generated `Resolvers`: type names come
+from `keyof TResolvers` and field names from each type's resolver keys, so a
+mistyped or unknown type/field is a compile error. Each type key is optional
+and maps to either a single [Rule](../wiki/TypeAlias.Rule) (applied to every field of the type)
+or a per-field map of rules.
+
+Because the keys are validated this is structurally narrower than
+`graphql-middleware`'s `IMiddlewareTypeMap`; pass it through
+[applyPermissions](../wiki/Function.applyPermissions) rather than `applyMiddleware` directly.
 
 ## Type Parameters
 

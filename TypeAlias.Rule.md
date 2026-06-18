@@ -4,7 +4,7 @@
 type Rule = (resolve, parent, args, context, info) => Promise<any>;
 ```
 
-Defined in: [rules.ts:26](https://github.com/vantreeseba/graphql-casl/blob/ad3092198c1a38d0afdeda0658a49f92579fa812/src/rules.ts#L26)
+Defined in: [rules.ts:26](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/rules.ts#L26)
 
 The callable middleware form used in [PermissionsMap](../wiki/TypeAlias.PermissionsMap) entries.
 
