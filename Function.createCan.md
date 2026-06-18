@@ -9,7 +9,7 @@ function createCan<TContext, TAbility>(
    buildSubject): RequireCan;
 ```
 
-Defined in: [createCan.ts:73](https://github.com/vantreeseba/graphql-casl/blob/34c51b09f63beada4ec6c0e55a42a64b5a330830/src/createCan.ts#L73)
+Defined in: [createCan.ts:73](https://github.com/vantreeseba/graphql-casl/blob/6e1b7458c6d6224f3c2fd32bf203d5688e5e0f5a/src/createCan.ts#L73)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver.
@@ -93,7 +93,7 @@ const updateNote = canUser<MutationUpdateNotesArgs>(
 function createCan<TContext, TAbility>(getAbility, isAuthenticated): RequireCanBare;
 ```
 
-Defined in: [createCan.ts:81](https://github.com/vantreeseba/graphql-casl/blob/34c51b09f63beada4ec6c0e55a42a64b5a330830/src/createCan.ts#L81)
+Defined in: [createCan.ts:81](https://github.com/vantreeseba/graphql-casl/blob/6e1b7458c6d6224f3c2fd32bf203d5688e5e0f5a/src/createCan.ts#L81)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver.

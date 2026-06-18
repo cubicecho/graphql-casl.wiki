@@ -4,7 +4,7 @@
 function applyPermissions<TResolvers>(schema, permissions): GraphQLSchema;
 ```
 
-Defined in: [rules.ts:98](https://github.com/vantreeseba/graphql-casl/blob/34c51b09f63beada4ec6c0e55a42a64b5a330830/src/rules.ts#L98)
+Defined in: [rules.ts:98](https://github.com/vantreeseba/graphql-casl/blob/6e1b7458c6d6224f3c2fd32bf203d5688e5e0f5a/src/rules.ts#L98)
 
 Applies a [PermissionsMap](../wiki/TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
