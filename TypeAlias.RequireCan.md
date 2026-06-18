@@ -4,7 +4,7 @@
 type RequireCan = <TArgs>(action, subject, getSubjectData?) => Rule;
 ```
 
-Defined in: [createCan.ts:16](https://github.com/vantreeseba/graphql-casl/blob/9516676a12fa4b5e9757f518dc6a2965e4a09585/src/createCan.ts#L16)
+Defined in: [createCan.ts:16](https://github.com/vantreeseba/graphql-casl/blob/34c51b09f63beada4ec6c0e55a42a64b5a330830/src/createCan.ts#L16)
 
 The rule builder returned by [createCan](../wiki/Function.createCan) when a `buildSubject` tagger is
 provided. Supports both bare-subject checks and condition objects derived from
