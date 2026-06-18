@@ -10,7 +10,7 @@ const Actions: {
 };
 ```
 
-Defined in: [ability.ts:19](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/ability.ts#L19)
+Defined in: [ability.ts:19](https://github.com/vantreeseba/graphql-casl/blob/9516676a12fa4b5e9757f518dc6a2965e4a09585/src/ability.ts#L19)
 
 Const object holding every [Action](../wiki/TypeAlias.Action) value — use instead of raw strings
 in `can`/`cannot` calls and rule definitions to get autocomplete and catch

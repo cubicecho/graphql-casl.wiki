@@ -4,7 +4,7 @@
 type ArgsOf<TResolverField> = TResolverField extends (parent, args, ...rest) => unknown ? TArgs : Record<string, unknown>;
 ```
 
-Defined in: [schemaTypes.ts:75](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/schemaTypes.ts#L75)
+Defined in: [schemaTypes.ts:75](https://github.com/vantreeseba/graphql-casl/blob/9516676a12fa4b5e9757f518dc6a2965e4a09585/src/schemaTypes.ts#L75)
 
 Extracts the args type from a generated resolver field. Falls back to
 `Record<string, unknown>` for fields that take no args.

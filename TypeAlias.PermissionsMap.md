@@ -4,7 +4,7 @@
 type PermissionsMap<TResolvers> = { [TypeName in keyof TResolvers]?: Rule | { [FieldName in keyof NonNullable<TResolvers[TypeName]>]?: Rule } };
 ```
 
-Defined in: [rules.ts:73](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/rules.ts#L73)
+Defined in: [rules.ts:73](https://github.com/vantreeseba/graphql-casl/blob/9516676a12fa4b5e9757f518dc6a2965e4a09585/src/rules.ts#L73)
 
 The permissions map applied to a schema via [applyPermissions](../wiki/Function.applyPermissions).
 

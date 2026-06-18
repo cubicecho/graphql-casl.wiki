@@ -4,7 +4,7 @@
 type RequireCanBare = (action, subject) => Rule;
 ```
 
-Defined in: [createCan.ts:29](https://github.com/vantreeseba/graphql-casl/blob/260d2dd6fa3985c005c9e399a2a25f3998dd8f83/src/createCan.ts#L29)
+Defined in: [createCan.ts:29](https://github.com/vantreeseba/graphql-casl/blob/9516676a12fa4b5e9757f518dc6a2965e4a09585/src/createCan.ts#L29)
 
 The rule builder returned by [createCan](../wiki/Function.createCan) when no `buildSubject` tagger is
 provided. Only bare-subject checks are possible: `getSubjectData` is omitted
