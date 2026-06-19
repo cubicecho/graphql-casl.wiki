@@ -8,14 +8,16 @@ union without any manual type listing. The runtime helpers (`createCan`,
 `createTyped`, `createSubjects`, `accept`, `deny`) are bound to your app's
 context shape and ability builder at call time.
 
-`AppAbility` uses `MongoAbility<[Action, any]>` because `__typename`-based
-runtime subject detection cannot provide static condition typing without
-CASL's `ForcedSubject`.
+Abilities are statically typed: derive a [GraphQLAbility](../wiki/TypeAlias.GraphQLAbility) from your
+`SubjectMap` and build it with [createGraphQLAbility](../wiki/Function.createGraphQLAbility) (or rehydrate
+stored rules with [buildGraphQLAbility](../wiki/Function.buildGraphQLAbility)). Conditions use CASL's standard
+mongo-query operators (`$eq`/`$in`/`$gt`/…); subjects are detected via `__typename`.
 
 Modules:
 - `schemaTypes` — type helpers derived from generated `Resolvers`/`ResolversTypes`
 - `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `applyPermissions`, `accept`, `deny`)
-- `ability` — CASL `Action`/`Actions`/`AppAbility`/`abilityOptions`
+- `ability` — CASL `Action` / `Actions` / `AbilityLike`
+- `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
 - `subjects` — `createSubjects` / `createTyped`
 - `createCan` — the factory tying abilities to rules
 
@@ -23,9 +25,13 @@ Modules:
 
 - [AbilityLike](../wiki/TypeAlias.AbilityLike)
 - [Action](../wiki/TypeAlias.Action)
-- [AppAbility](../wiki/TypeAlias.AppAbility)
 - [ArgsOf](../wiki/TypeAlias.ArgsOf)
+- [BuildSubject](../wiki/TypeAlias.BuildSubject)
 - [ContextOf](../wiki/TypeAlias.ContextOf)
+- [GraphQLAbilities](../wiki/TypeAlias.GraphQLAbilities)
+- [GraphQLAbility](../wiki/TypeAlias.GraphQLAbility)
+- [GraphQLAbilityOptions](../wiki/TypeAlias.GraphQLAbilityOptions)
+- [GraphQLRule](../wiki/TypeAlias.GraphQLRule)
 - [ParentOf](../wiki/TypeAlias.ParentOf)
 - [PermissionsMap](../wiki/TypeAlias.PermissionsMap)
 - [RequireCan](../wiki/TypeAlias.RequireCan)
@@ -36,7 +42,6 @@ Modules:
 
 ## Variables
 
-- [abilityOptions](../wiki/Variable.abilityOptions)
 - [accept](../wiki/Variable.accept)
 - [Actions](../wiki/Variable.Actions)
 - [deny](../wiki/Variable.deny)
@@ -44,6 +49,8 @@ Modules:
 ## Functions
 
 - [applyPermissions](../wiki/Function.applyPermissions)
+- [buildGraphQLAbility](../wiki/Function.buildGraphQLAbility)
 - [createCan](../wiki/Function.createCan)
+- [createGraphQLAbility](../wiki/Function.createGraphQLAbility)
 - [createSubjects](../wiki/Function.createSubjects)
 - [createTyped](../wiki/Function.createTyped)

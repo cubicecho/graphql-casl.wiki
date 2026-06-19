@@ -1,15 +1,19 @@
 # Function: createTyped()
 
 ```ts
-function createTyped<TMap>(): <K>(type, attrs) => TMap[K];
+function createTyped<TMap>(): <K>(type, attrs) => TMap[K] & {
+  __typename: K;
+};
 ```
 
-Defined in: [subjects.ts:45](https://github.com/vantreeseba/graphql-casl/blob/6e1b7458c6d6224f3c2fd32bf203d5688e5e0f5a/src/subjects.ts#L45)
+Defined in: [subjects.ts:47](https://github.com/vantreeseba/graphql-casl/blob/732e4f05ffe619f23dbd31418bb136547fac4a8b/packages/graphql-casl/src/subjects.ts#L47)
 
 Returns a `typed(type, attrs)` helper bound to a specific subject map.
 
-Call once at the app level to tag plain objects with `__typename` so CASL's
-`detectSubjectType` (see `abilityOptions`) can resolve them at runtime.
+Call once at the app level to tag plain objects with a required `__typename`
+so CASL can classify them — both at runtime (`detectSubjectType`) and at the
+type level, where the narrowed `__typename` makes the object satisfy a typed
+`GraphQLAbility`'s `can`/`cannot` subject parameter.
 
 ## Type Parameters
 
@@ -21,7 +25,9 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 
 ## Returns
 
-\<`K`\>(`type`, `attrs`) => `TMap`\[`K`\]
+\<`K`\>(`type`, `attrs`) => `TMap`\[`K`\] & \{
+  `__typename`: `K`;
+\}
 
 ## Example
 

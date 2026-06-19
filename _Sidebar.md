@@ -4,9 +4,13 @@
 
 - [AbilityLike](../wiki/TypeAlias.AbilityLike)
 - [Action](../wiki/TypeAlias.Action)
-- [AppAbility](../wiki/TypeAlias.AppAbility)
 - [ArgsOf](../wiki/TypeAlias.ArgsOf)
+- [BuildSubject](../wiki/TypeAlias.BuildSubject)
 - [ContextOf](../wiki/TypeAlias.ContextOf)
+- [GraphQLAbilities](../wiki/TypeAlias.GraphQLAbilities)
+- [GraphQLAbility](../wiki/TypeAlias.GraphQLAbility)
+- [GraphQLAbilityOptions](../wiki/TypeAlias.GraphQLAbilityOptions)
+- [GraphQLRule](../wiki/TypeAlias.GraphQLRule)
 - [ParentOf](../wiki/TypeAlias.ParentOf)
 - [PermissionsMap](../wiki/TypeAlias.PermissionsMap)
 - [RequireCan](../wiki/TypeAlias.RequireCan)
@@ -17,7 +21,6 @@
 
 ### Variables
 
-- [abilityOptions](../wiki/Variable.abilityOptions)
 - [accept](../wiki/Variable.accept)
 - [Actions](../wiki/Variable.Actions)
 - [deny](../wiki/Variable.deny)
@@ -25,6 +28,8 @@
 ### Functions
 
 - [applyPermissions](../wiki/Function.applyPermissions)
+- [buildGraphQLAbility](../wiki/Function.buildGraphQLAbility)
 - [createCan](../wiki/Function.createCan)
+- [createGraphQLAbility](../wiki/Function.createGraphQLAbility)
 - [createSubjects](../wiki/Function.createSubjects)
 - [createTyped](../wiki/Function.createTyped)
