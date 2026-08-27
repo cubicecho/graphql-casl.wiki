@@ -1,0 +1,167 @@
+# Interface: LeafAdapter\<TFilter\>
+
+Defined in: [packages/graphql-casl/src/conditions.ts:112](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L112)
+
+A dialect that controls the leaves as well as the skeleton.
+
+Each comparison in a rule's conditions is delivered as one
+[LeafCondition](../wiki/index.Interface.LeafCondition); the walker handles dotted paths, multi-operator
+objects, and the `$and`/`$or`/`$nor` groups that rehydrated database rules
+can contain.
+
+## Extends
+
+- [`AdapterCore`](../wiki/index.Interface.AdapterCore)\<`TFilter`\>
+
+## Type Parameters
+
+### TFilter
+
+`TFilter`
+
+## Properties
+
+### rule?
+
+```ts
+optional rule?: undefined;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L117)
+
+## Methods
+
+### and()
+
+```ts
+and(filters): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:75](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L75)
+
+All of these must hold.
+
+#### Parameters
+
+##### filters
+
+`TFilter`[]
+
+#### Returns
+
+`TFilter`
+
+#### Inherited from
+
+[`AdapterCore`](../wiki/index.Interface.AdapterCore).[`and`](../wiki/index.Interface.AdapterCore#and)
+
+***
+
+### everything()
+
+```ts
+everything(): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:79](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L79)
+
+The filter that matches every row — no restriction at all.
+
+#### Returns
+
+`TFilter`
+
+#### Inherited from
+
+[`AdapterCore`](../wiki/index.Interface.AdapterCore).[`everything`](../wiki/index.Interface.AdapterCore#everything)
+
+***
+
+### leaf()
+
+```ts
+leaf(condition): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:114](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L114)
+
+One comparison as a filter.
+
+#### Parameters
+
+##### condition
+
+[`LeafCondition`](../wiki/index.Interface.LeafCondition)
+
+#### Returns
+
+`TFilter`
+
+***
+
+### not()
+
+```ts
+not(filter): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:116](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L116)
+
+Negation — used for `cannot` rules and for `$nor`.
+
+#### Parameters
+
+##### filter
+
+`TFilter`
+
+#### Returns
+
+`TFilter`
+
+***
+
+### nothing()?
+
+```ts
+optional nothing(): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:84](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L84)
+
+The filter that matches no row. Optional, and only used by argument
+scoping's `onDenyAll: 'nothing'`.
+
+#### Returns
+
+`TFilter`
+
+#### Inherited from
+
+[`AdapterCore`](../wiki/index.Interface.AdapterCore).[`nothing`](../wiki/index.Interface.AdapterCore#nothing)
+
+***
+
+### or()
+
+```ts
+or(filters): TFilter;
+```
+
+Defined in: [packages/graphql-casl/src/conditions.ts:77](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/conditions.ts#L77)
+
+Any of these may hold.
+
+#### Parameters
+
+##### filters
+
+`TFilter`[]
+
+#### Returns
+
+`TFilter`
+
+#### Inherited from
+
+[`AdapterCore`](../wiki/index.Interface.AdapterCore).[`or`](../wiki/index.Interface.AdapterCore#or)

@@ -1,0 +1,92 @@
+# index
+
+graphql-casl — generic CASL permissions middleware for GraphQL resolvers.
+
+Everything here is schema-agnostic: pass your own generated `Resolvers` /
+`ResolversTypes` to the type helpers and you get a fully-derived subject
+union without any manual type listing. The runtime helpers (`createCan`,
+`createTyped`, `createSubjects`, `accept`, `deny`) are bound to your app's
+context shape and ability builder at call time.
+
+Abilities are statically typed: derive a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility) from your
+`SubjectMap` and build it with [createGraphQLAbility](../wiki/index.Function.createGraphQLAbility) (or rehydrate
+stored rules with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility)). Conditions use CASL's standard
+mongo-query operators (`$eq`/`$in`/`$gt`/…); subjects are detected via `__typename`.
+
+Modules:
+- `schemaTypes` — type helpers derived from generated `Resolvers`/`ResolversTypes`
+- `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `accept`, `deny`)
+- `applyPermissions` — validates a map against the schema and applies it
+- `ability` — CASL `Action` / `Actions` / `AbilityLike`
+- `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
+- `subjects` — `createSubjects` / `createTyped`
+- `createCan` — the factory tying abilities to rules
+
+## Classes
+
+- [PermissionsError](../wiki/index.Class.PermissionsError)
+
+## Interfaces
+
+- [AdapterCore](../wiki/index.Interface.AdapterCore)
+- [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions)
+- [CheckableRule](../wiki/index.Interface.CheckableRule)
+- [CreateCanOptions](../wiki/index.Interface.CreateCanOptions)
+- [LeafAdapter](../wiki/index.Interface.LeafAdapter)
+- [LeafCondition](../wiki/index.Interface.LeafCondition)
+- [RequireCan](../wiki/index.Interface.RequireCan)
+- [SkeletonAdapter](../wiki/index.Interface.SkeletonAdapter)
+
+## Type Aliases
+
+- [AbilityLike](../wiki/index.TypeAlias.AbilityLike)
+- [AccessibleFilter](../wiki/index.TypeAlias.AccessibleFilter)
+- [Action](../wiki/index.TypeAlias.Action)
+- [ArgsOf](../wiki/index.TypeAlias.ArgsOf)
+- [BuildSubject](../wiki/index.TypeAlias.BuildSubject)
+- [Check](../wiki/index.TypeAlias.Check)
+- [ContextOf](../wiki/index.TypeAlias.ContextOf)
+- [FallbackError](../wiki/index.TypeAlias.FallbackError)
+- [FilterAdapter](../wiki/index.TypeAlias.FilterAdapter)
+- [GraphQLAbilities](../wiki/index.TypeAlias.GraphQLAbilities)
+- [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility)
+- [GraphQLAbilityOptions](../wiki/index.TypeAlias.GraphQLAbilityOptions)
+- [GraphQLRule](../wiki/index.TypeAlias.GraphQLRule)
+- [LeafOperator](../wiki/index.TypeAlias.LeafOperator)
+- [ParentOf](../wiki/index.TypeAlias.ParentOf)
+- [PermissionResolver](../wiki/index.TypeAlias.PermissionResolver)
+- [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap)
+- [RequireCanBare](../wiki/index.TypeAlias.RequireCanBare)
+- [RequireCanFields](../wiki/index.TypeAlias.RequireCanFields)
+- [RequireCanOnResult](../wiki/index.TypeAlias.RequireCanOnResult)
+- [Rule](../wiki/index.TypeAlias.Rule)
+- [RuleResult](../wiki/index.TypeAlias.RuleResult)
+- [SubjectMap](../wiki/index.TypeAlias.SubjectMap)
+- [SubjectName](../wiki/index.TypeAlias.SubjectName)
+- [UnconditionedSubjectMode](../wiki/index.TypeAlias.UnconditionedSubjectMode)
+- [Wildcard](../wiki/index.TypeAlias.Wildcard)
+
+## Variables
+
+- [accept](../wiki/index.Variable.accept)
+- [Actions](../wiki/index.Variable.Actions)
+- [deny](../wiki/index.Variable.deny)
+
+## Functions
+
+- [accessibleBy](../wiki/index.Function.accessibleBy)
+- [and](../wiki/index.Function.and)
+- [applyPermissions](../wiki/index.Function.applyPermissions)
+- [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility)
+- [chain](../wiki/index.Function.chain)
+- [createCan](../wiki/index.Function.createCan)
+- [createGraphQLAbility](../wiki/index.Function.createGraphQLAbility)
+- [createSubjects](../wiki/index.Function.createSubjects)
+- [createTyped](../wiki/index.Function.createTyped)
+- [isCheckableRule](../wiki/index.Function.isCheckableRule)
+- [not](../wiki/index.Function.not)
+- [or](../wiki/index.Function.or)
+- [race](../wiki/index.Function.race)
+- [resolvePermissions](../wiki/index.Function.resolvePermissions)
+- [rule](../wiki/index.Function.rule)
+- [wrap](../wiki/index.Function.wrap)
