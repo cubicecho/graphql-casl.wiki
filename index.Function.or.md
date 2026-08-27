@@ -4,7 +4,7 @@
 function or(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:92](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/combinators.ts#L92)
+Defined in: [packages/graphql-casl/src/combinators.ts:92](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/combinators.ts#L92)
 
 Passes when **any** operand passes. Operands are evaluated **in parallel**;
 when all of them fail the **last** operand's error is thrown, on the reasoning

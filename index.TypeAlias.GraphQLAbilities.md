@@ -6,7 +6,7 @@ type GraphQLAbilities<TSubjectMap> =
   | [Action, "all"];
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:35](https://github.com/cubicecho/graphql-casl/blob/f70ceaeee4aa6dc031316504888e797fba8bb2fc/packages/graphql-casl/src/graphqlAbility.ts#L35)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:35](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/graphqlAbility.ts#L35)
 
 The CASL ability-tuple union derived from a [SubjectMap](../wiki/index.TypeAlias.SubjectMap): each subject
 name `K` is paired with both its `__typename`-tagged object type and the bare
