@@ -4,7 +4,7 @@
 function and(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:63](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/combinators.ts#L63)
+Defined in: [packages/graphql-casl/src/combinators.ts:63](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/combinators.ts#L63)
 
 Passes when **every** operand passes. Operands are evaluated **in parallel**;
 on failure the **first** failing operand's error is thrown.

@@ -1,6 +1,6 @@
 # Class: PermissionsError
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:42](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/applyPermissions.ts#L42)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:42](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L42)
 
 Thrown by [applyPermissions](../wiki/index.Function.applyPermissions) when a permissions map does not line up with
 the schema. Reports *every* problem at once, in [problems](../wiki/#problems), so a mismatched
@@ -18,7 +18,7 @@ map is fixed in one pass rather than one error per run.
 new PermissionsError(problems): PermissionsError;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:46](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/applyPermissions.ts#L46)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:46](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L46)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Error.name
 readonly problems: readonly string[];
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:44](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/applyPermissions.ts#L44)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:44](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L44)
 
 Every problem found, one message per offending type or field.
 
