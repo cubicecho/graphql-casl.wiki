@@ -4,7 +4,7 @@
 function chain(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:118](https://github.com/cubicecho/graphql-casl/blob/ac2ca872c60e4bbf7f6e70c208bc9c87ffb87f5a/packages/graphql-casl/src/combinators.ts#L118)
+Defined in: [packages/graphql-casl/src/combinators.ts:118](https://github.com/cubicecho/graphql-casl/blob/eb06d54bb68d8b04075dbba546da61d364b28b48/packages/graphql-casl/src/combinators.ts#L118)
 
 Sequential [and](../wiki/index.Function.and): evaluates operands in order and stops at the first
 failure, throwing its error. Later operands are not evaluated at all.

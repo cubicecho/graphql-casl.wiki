@@ -1,10 +1,10 @@
-# Function: createSubjects()
+# ~~Function: createSubjects()~~
 
 ```ts
 function createSubjects<TMap>(): <T>(map) => T;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:26](https://github.com/cubicecho/graphql-casl/blob/ac2ca872c60e4bbf7f6e70c208bc9c87ffb87f5a/packages/graphql-casl/src/subjects.ts#L26)
+Defined in: [packages/graphql-casl/src/subjects.ts:78](https://github.com/cubicecho/graphql-casl/blob/eb06d54bb68d8b04075dbba546da61d364b28b48/packages/graphql-casl/src/subjects.ts#L78)
 
 Returns a helper that validates a subject-name const object against the keys
 of `TMap`.
@@ -24,6 +24,14 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 ## Returns
 
 \<`T`\>(`map`) => `T`
+
+## Deprecated
+
+Use [subjectsOf](../wiki/index.Function.subjectsOf), which needs no object and stays in step
+with the schema on its own. This restates names `TMap` already carries, so
+every type added to the schema has to be listed here too — interfaces and
+unions included — before anything compiles again. It keeps working and is not
+scheduled for removal.
 
 ## Example
 

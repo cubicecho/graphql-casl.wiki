@@ -4,7 +4,7 @@
 type SubjectMap<TResolvers, TResolversTypes> = { [K in SubjectName<TResolvers>]: K extends keyof TResolversTypes ? Partial<Awaited<TResolversTypes[K]>> : never };
 ```
 
-Defined in: [packages/graphql-casl/src/schemaTypes.ts:41](https://github.com/cubicecho/graphql-casl/blob/ac2ca872c60e4bbf7f6e70c208bc9c87ffb87f5a/packages/graphql-casl/src/schemaTypes.ts#L41)
+Defined in: [packages/graphql-casl/src/schemaTypes.ts:41](https://github.com/cubicecho/graphql-casl/blob/eb06d54bb68d8b04075dbba546da61d364b28b48/packages/graphql-casl/src/schemaTypes.ts#L41)
 
 Maps each domain name to a `Partial` of its model type via `TResolversTypes`.
 

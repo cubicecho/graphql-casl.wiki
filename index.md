@@ -5,7 +5,7 @@ graphql-casl — generic CASL permissions middleware for GraphQL resolvers.
 Everything here is schema-agnostic: pass your own generated `Resolvers` /
 `ResolversTypes` to the type helpers and you get a fully-derived subject
 union without any manual type listing. The runtime helpers (`createCan`,
-`createTyped`, `createSubjects`, `accept`, `deny`) are bound to your app's
+`createTyped`, `subjectsOf`, `accept`, `deny`) are bound to your app's
 context shape and ability builder at call time.
 
 Abilities are statically typed: derive a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility) from your
@@ -19,7 +19,7 @@ Modules:
 - `applyPermissions` — validates a map against the schema and applies it
 - `ability` — CASL `Action` / `Actions` / `AbilityLike`
 - `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
-- `subjects` — `createSubjects` / `createTyped`
+- `subjects` — `subjectsOf` / `createTyped` (and deprecated `createSubjects`)
 - `createCan` — the factory tying abilities to rules
 
 ## Classes
@@ -63,6 +63,7 @@ Modules:
 - [RuleResult](../wiki/index.TypeAlias.RuleResult)
 - [SubjectMap](../wiki/index.TypeAlias.SubjectMap)
 - [SubjectName](../wiki/index.TypeAlias.SubjectName)
+- [Subjects](../wiki/index.TypeAlias.Subjects)
 - [UnconditionedSubjectMode](../wiki/index.TypeAlias.UnconditionedSubjectMode)
 - [Wildcard](../wiki/index.TypeAlias.Wildcard)
 
@@ -81,7 +82,7 @@ Modules:
 - [chain](../wiki/index.Function.chain)
 - [createCan](../wiki/index.Function.createCan)
 - [createGraphQLAbility](../wiki/index.Function.createGraphQLAbility)
-- [createSubjects](../wiki/index.Function.createSubjects)
+- [~~createSubjects~~](../wiki/index.Function.createSubjects)
 - [createTyped](../wiki/index.Function.createTyped)
 - [isCheckableRule](../wiki/index.Function.isCheckableRule)
 - [not](../wiki/index.Function.not)
@@ -89,4 +90,5 @@ Modules:
 - [race](../wiki/index.Function.race)
 - [resolvePermissions](../wiki/index.Function.resolvePermissions)
 - [rule](../wiki/index.Function.rule)
+- [subjectsOf](../wiki/index.Function.subjectsOf)
 - [wrap](../wiki/index.Function.wrap)

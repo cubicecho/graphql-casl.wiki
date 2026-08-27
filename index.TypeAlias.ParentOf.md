@@ -4,7 +4,7 @@
 type ParentOf<TResolverField> = TResolverField extends (parent, ...rest) => unknown ? TParent : unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/schemaTypes.ts:57](https://github.com/cubicecho/graphql-casl/blob/ac2ca872c60e4bbf7f6e70c208bc9c87ffb87f5a/packages/graphql-casl/src/schemaTypes.ts#L57)
+Defined in: [packages/graphql-casl/src/schemaTypes.ts:57](https://github.com/cubicecho/graphql-casl/blob/eb06d54bb68d8b04075dbba546da61d364b28b48/packages/graphql-casl/src/schemaTypes.ts#L57)
 
 Extracts the parent (the object being resolved) from a generated resolver field.
 

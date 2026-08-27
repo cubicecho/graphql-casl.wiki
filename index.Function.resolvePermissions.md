@@ -7,7 +7,7 @@ function resolvePermissions<TResolvers>(
    options?): PermissionResolver;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:384](https://github.com/cubicecho/graphql-casl/blob/ac2ca872c60e4bbf7f6e70c208bc9c87ffb87f5a/packages/graphql-casl/src/applyPermissions.ts#L384)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:384](https://github.com/cubicecho/graphql-casl/blob/eb06d54bb68d8b04075dbba546da61d364b28b48/packages/graphql-casl/src/applyPermissions.ts#L384)
 
 Resolves a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema into a per-field lookup,
 without applying it to anything.
