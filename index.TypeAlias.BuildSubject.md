@@ -4,7 +4,7 @@
 type BuildSubject<TSubjectMap> = <K>(type, attrs) => unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:123](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/createCan.ts#L123)
+Defined in: [packages/graphql-casl/src/createCan.ts:123](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/createCan.ts#L123)
 
 A subject tagger, typically `createTyped`'s `typed`: turns a subject name plus
 field values into a `__typename`-tagged instance CASL can classify.

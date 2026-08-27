@@ -1,6 +1,6 @@
 # Interface: GraphQLCaslPluginOptions\<TResolvers\>
 
-Defined in: [packages/graphql-casl/src/envelop.ts:51](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/envelop.ts#L51)
+Defined in: [packages/graphql-casl/src/envelop.ts:51](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/envelop.ts#L51)
 
 Options for [useGraphQLCasl](../wiki/envelop.Function.useGraphQLCasl): the permissions map, plus every option
 [\`applyPermissions\`](../wiki/index.Interface.ApplyPermissionsOptions) accepts.
@@ -25,7 +25,7 @@ Your generated `Resolvers` type.
 optional allowExternalErrors?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:532](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L532)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:532](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/applyPermissions.ts#L532)
 
 Whether an error thrown by the *resolver* of a permitted field reaches the
 client unchanged. Defaults to `true`.
@@ -52,7 +52,7 @@ worse than leaving the choice explicit. Set it to `false` deliberately.
 optional debug?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:546](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L546)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:546](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/applyPermissions.ts#L546)
 
 Whether an error raised *inside a rule* is rethrown untouched. Defaults to
 `false`.
@@ -77,7 +77,7 @@ Note this only bypasses `fallbackError`; the rule still denied the field.
 optional fallbackError?: FallbackError;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:516](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L516)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:516](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/applyPermissions.ts#L516)
 
 Replaces the error thrown by a denial that did not name its own.
 
@@ -110,7 +110,7 @@ fallbackError: (_err, _parent, _args, _ctx, info) =>
 optional fallbackRule?: Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:495](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L495)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:495](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/applyPermissions.ts#L495)
 
 Rule for every field no map entry covers — the deny-by-default switch.
 
@@ -135,7 +135,7 @@ overrides it.
 optional maskDenials?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:572](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/applyPermissions.ts#L572)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:572](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/applyPermissions.ts#L572)
 
 Whether a denied field resolves to an empty value instead of raising an
 error. Defaults to `false`.
@@ -172,6 +172,6 @@ Two limits worth knowing:
 permissions: PermissionsMap<TResolvers>;
 ```
 
-Defined in: [packages/graphql-casl/src/envelop.ts:53](https://github.com/cubicecho/graphql-casl/blob/1b0e9fc68748305667a8151ab347d30f737eae72/packages/graphql-casl/src/envelop.ts#L53)
+Defined in: [packages/graphql-casl/src/envelop.ts:53](https://github.com/cubicecho/graphql-casl/blob/c8eeb61f82b06eebeb162169e2fe83a1ef159805/packages/graphql-casl/src/envelop.ts#L53)
 
 The map to enforce. Validated against the schema when the schema arrives.
