@@ -4,7 +4,7 @@
 function buildGraphQLAbility<TSubjectMap>(rules, options?): GraphQLAbility<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:117](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/graphqlAbility.ts#L117)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:117](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/graphqlAbility.ts#L117)
 
 Reconstructs a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility) from previously-stored [GraphQLRule](../wiki/index.TypeAlias.GraphQLRule)s
 — the path for loading rules persisted in a database (and caching them) at app

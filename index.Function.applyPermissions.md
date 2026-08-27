@@ -7,7 +7,7 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:608](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/applyPermissions.ts#L608)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:609](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/applyPermissions.ts#L609)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
@@ -21,14 +21,14 @@ since drifted.
 
 Types not named in the map are left unguarded — the map is a whitelist of what
 to guard, not a schema-coverage guarantee. Pass
-[ApplyPermissionsOptions.fallbackRule](../wiki/index.Interface.ApplyPermissionsOptions#fallbackrule) to invert that.
+[ApplyPermissionsOptions.fallbackRule](../wiki/envelop.Interface.GraphQLCaslPluginOptions#fallbackrule) to invert that.
 
 This is also where the error-control options apply, since they have to wrap
-every guarded field: [ApplyPermissionsOptions.fallbackError](../wiki/index.Interface.ApplyPermissionsOptions#fallbackerror) replaces the
-generic denial error, [ApplyPermissionsOptions.allowExternalErrors](../wiki/index.Interface.ApplyPermissionsOptions#allowexternalerrors)
+every guarded field: [ApplyPermissionsOptions.fallbackError](../wiki/envelop.Interface.GraphQLCaslPluginOptions#fallbackerror) replaces the
+generic denial error, [ApplyPermissionsOptions.allowExternalErrors](../wiki/envelop.Interface.GraphQLCaslPluginOptions#allowexternalerrors)
 governs whether resolver errors reach the client, and
-[ApplyPermissionsOptions.debug](../wiki/index.Interface.ApplyPermissionsOptions#debug) surfaces a rule's own failures instead of
-reporting them as denials, and [ApplyPermissionsOptions.maskDenials](../wiki/index.Interface.ApplyPermissionsOptions#maskdenials)
+[ApplyPermissionsOptions.debug](../wiki/envelop.Interface.GraphQLCaslPluginOptions#debug) surfaces a rule's own failures instead of
+reporting them as denials, and [ApplyPermissionsOptions.maskDenials](../wiki/envelop.Interface.GraphQLCaslPluginOptions#maskdenials)
 resolves a denied field to `null`/`[]` rather than raising an error.
 
 ## Type Parameters

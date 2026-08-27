@@ -7,16 +7,17 @@ function resolvePermissions<TResolvers>(
    options?): PermissionResolver;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:383](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/applyPermissions.ts#L383)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:384](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/applyPermissions.ts#L384)
 
 Resolves a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema into a per-field lookup,
 without applying it to anything.
 
 [applyPermissions](../wiki/index.Function.applyPermissions) is this plus `graphql-middleware`. Use this directly to
-enforce the same map through another integration — an envelop plugin, an
-Apollo plugin, hand-wrapped resolvers — and get identical wildcard precedence,
+enforce the same map through another integration — an Apollo plugin,
+hand-wrapped resolvers — and get identical wildcard precedence,
 `fallbackRule` coverage, error control and masking, rather than a second
-implementation that drifts.
+implementation that drifts. The `@vantreeseba/graphql-casl/envelop` entry
+point is exactly that, already written.
 
 The map is validated up front, exactly as `applyPermissions` validates it, so
 a mismatched map fails at wiring time rather than mid-query. Lookups are

@@ -6,7 +6,7 @@ type FilterAdapter<TFilter> =
 | LeafAdapter<TFilter>;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:126](https://github.com/cubicecho/graphql-casl/blob/71d46b3bf6df6700a13fdf2cbef296b182c73e6a/packages/graphql-casl/src/conditions.ts#L126)
+Defined in: [packages/graphql-casl/src/conditions.ts:126](https://github.com/cubicecho/graphql-casl/blob/eae739a1e708528fea7126208cd89f272d7d417d/packages/graphql-casl/src/conditions.ts#L126)
 
 Builds the filter dialect `accessibleBy` and argument scoping produce: either
 a [SkeletonAdapter](../wiki/index.Interface.SkeletonAdapter) or a [LeafAdapter](../wiki/index.Interface.LeafAdapter).
