@@ -4,13 +4,16 @@
 function race(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:144](https://github.com/cubicecho/graphql-casl/blob/a639fbc584d7feba900c9a13aad41f287985b5b6/packages/graphql-casl/src/combinators.ts#L144)
+Defined in: [packages/graphql-casl/src/combinators.ts:200](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/combinators.ts#L200)
 
 Sequential [or](../wiki/index.Function.or): evaluates operands in order and stops at the first one
 that passes. When all of them fail, the last operand's error is thrown.
 
 Put the cheap or common case first — a passing first operand means the rest
 never run.
+
+Like [or](../wiki/index.Function.or), an operand that **throws** counts as a failed operand and the
+next one still runs; the error is rethrown only if no operand passes.
 
 ## Parameters
 

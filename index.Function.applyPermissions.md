@@ -7,7 +7,7 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:609](https://github.com/cubicecho/graphql-casl/blob/a639fbc584d7feba900c9a13aad41f287985b5b6/packages/graphql-casl/src/applyPermissions.ts#L609)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:644](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/applyPermissions.ts#L644)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
@@ -35,7 +35,7 @@ resolves a denied field to `null`/`[]` rather than raising an error.
 
 ### TResolvers
 
-`TResolvers`
+`TResolvers` = [`AnyResolvers`](../wiki/index.TypeAlias.AnyResolvers)
 
 Your generated `Resolvers` type.
 
@@ -49,7 +49,7 @@ The executable schema to guard.
 
 ### permissions
 
-[`PermissionsMap`](../wiki/index.TypeAlias.PermissionsMap)\<`TResolvers`\>
+[`PermissionsMap`](../wiki/index.TypeAlias.PermissionsMap)\<`NoInfer`\<`TResolvers`\>\>
 
 The permissions map to enforce.
 
