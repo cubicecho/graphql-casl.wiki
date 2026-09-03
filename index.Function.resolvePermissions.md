@@ -7,7 +7,7 @@ function resolvePermissions<TResolvers>(
    options?): PermissionResolver;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:417](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/applyPermissions.ts#L417)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:418](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/applyPermissions.ts#L418)
 
 ## Type Parameters
 

@@ -1,10 +1,12 @@
 # Class: PermissionsError
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:42](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/applyPermissions.ts#L42)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:44](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/applyPermissions.ts#L44)
 
-Thrown by [applyPermissions](../wiki/index.Function.applyPermissions) when a permissions map does not line up with
-the schema. Reports *every* problem at once, in [problems](../wiki/#problems), so a mismatched
-map is fixed in one pass rather than one error per run.
+Thrown by [applyPermissions](../wiki/index.Function.applyPermissions) / [validatePermissions](../wiki/index.Function.validatePermissions) when a
+permissions map does not line up with the schema, and by
+[validateGraphQLRules](../wiki/index.Function.validateGraphQLRules) when stored ability rules do not. Reports
+*every* problem at once, in [problems](../wiki/#problems), so a mismatch is fixed in one
+pass rather than one error per run.
 
 ## Extends
 
@@ -15,16 +17,20 @@ map is fixed in one pass rather than one error per run.
 ### Constructor
 
 ```ts
-new PermissionsError(problems): PermissionsError;
+new PermissionsError(problems, heading?): PermissionsError;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:46](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/applyPermissions.ts#L46)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:48](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/applyPermissions.ts#L48)
 
 #### Parameters
 
 ##### problems
 
 readonly `string`[]
+
+##### heading?
+
+`string` = `'the permissions map does not match the schema'`
 
 #### Returns
 
@@ -76,9 +82,9 @@ Error.name
 readonly problems: readonly string[];
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:44](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/applyPermissions.ts#L44)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:46](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/applyPermissions.ts#L46)
 
-Every problem found, one message per offending type or field.
+Every problem found, one message per offending type, field or rule.
 
 ***
 

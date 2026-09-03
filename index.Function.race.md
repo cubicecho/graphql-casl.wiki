@@ -4,7 +4,7 @@
 function race(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:200](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/combinators.ts#L200)
+Defined in: [packages/graphql-casl/src/combinators.ts:200](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/combinators.ts#L200)
 
 Sequential [or](../wiki/index.Function.or): evaluates operands in order and stops at the first one
 that passes. When all of them fail, the last operand's error is thrown.

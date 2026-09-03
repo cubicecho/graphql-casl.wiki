@@ -17,6 +17,7 @@ Modules:
 - `schemaTypes` — type helpers derived from generated `Resolvers`/`ResolversTypes`
 - `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `accept`, `deny`)
 - `applyPermissions` — validates a map against the schema and applies it
+- `validateGraphQLRules` — validates stored ability rules against the schema
 - `ability` — CASL `Action` / `Actions` / `AbilityLike`
 - `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
 - `subjects` — `subjectsOf` / `createTyped` (and deprecated `createSubjects`)
@@ -36,6 +37,7 @@ Modules:
 - [LeafCondition](../wiki/index.Interface.LeafCondition)
 - [RequireCan](../wiki/index.Interface.RequireCan)
 - [SkeletonAdapter](../wiki/index.Interface.SkeletonAdapter)
+- [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOptions)
 
 ## Type Aliases
 
@@ -93,5 +95,6 @@ Modules:
 - [resolvePermissions](../wiki/index.Function.resolvePermissions)
 - [rule](../wiki/index.Function.rule)
 - [subjectsOf](../wiki/index.Function.subjectsOf)
+- [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules)
 - [validatePermissions](../wiki/index.Function.validatePermissions)
 - [wrap](../wiki/index.Function.wrap)
