@@ -4,7 +4,7 @@
 type PermissionResolver = (typeName, fieldName) => Rule | undefined;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:354](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/applyPermissions.ts#L354)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:354](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/applyPermissions.ts#L354)
 
 Looks up the rule guarding one field, already wrapped with the error-control
 and masking options. Returns `undefined` for a field left unguarded.

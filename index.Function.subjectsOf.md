@@ -4,7 +4,7 @@
 function subjectsOf<TMap>(): Subjects<TMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:46](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/subjects.ts#L46)
+Defined in: [packages/graphql-casl/src/subjects.ts:46](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/subjects.ts#L46)
 
 Returns a [Subjects](../wiki/index.TypeAlias.Subjects) namespace for `TMap` — autocompleted, typo-proof
 subject names, with nothing to declare.

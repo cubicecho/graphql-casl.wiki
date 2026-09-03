@@ -1,6 +1,6 @@
 # Interface: CreateCanOptions
 
-Defined in: [packages/graphql-casl/src/createCan.ts:29](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/createCan.ts#L29)
+Defined in: [packages/graphql-casl/src/createCan.ts:29](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/createCan.ts#L29)
 
 Options for [createCan](../wiki/index.Function.createCan).
 
@@ -12,7 +12,7 @@ Options for [createCan](../wiki/index.Function.createCan).
 optional onUnconditionedSubject?: UnconditionedSubjectMode;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:36](https://github.com/cubicecho/graphql-casl/blob/212c3f55da85fc84a791eaf163b9bd1de34ff4a0/packages/graphql-casl/src/createCan.ts#L36)
+Defined in: [packages/graphql-casl/src/createCan.ts:36](https://github.com/cubicecho/graphql-casl/blob/efd55fbff7d7bbfc2f39708c54a4b8b6ff132aa2/packages/graphql-casl/src/createCan.ts#L36)
 
 How to handle a bare-subject check against a conditioned subject.
 Default `'warn'`.
