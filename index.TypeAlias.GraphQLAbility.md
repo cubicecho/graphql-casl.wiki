@@ -4,7 +4,7 @@
 type GraphQLAbility<TSubjectMap> = MongoAbility<GraphQLAbilities<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:49](https://github.com/cubicecho/graphql-casl/blob/ba52433b70cfe9b06a8b3c5f1fc504761696d499/packages/graphql-casl/src/graphqlAbility.ts#L49)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:49](https://github.com/cubicecho/graphql-casl/blob/a639fbc584d7feba900c9a13aad41f287985b5b6/packages/graphql-casl/src/graphqlAbility.ts#L49)
 
 A CASL [MongoAbility](https://casl.js.org) whose conditions are
 statically typed against your schema. `can('update', 'Note', { userId })` only
