@@ -1,6 +1,6 @@
 # Interface: CanRuleOptions
 
-Defined in: [packages/graphql-casl/src/createCan.ts:309](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/createCan.ts#L309)
+Defined in: [packages/graphql-casl/src/createCan.ts:309](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/createCan.ts#L309)
 
 Options for one rule built by a [RequireCan](../wiki/index.Interface.RequireCan) builder.
 
@@ -14,7 +14,7 @@ optional cache?:
   | CacheKey;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:321](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/createCan.ts#L321)
+Defined in: [packages/graphql-casl/src/createCan.ts:321](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/createCan.ts#L321)
 
 Reuses the rule's verdict within a request — a [CacheMode](../wiki/index.TypeAlias.CacheMode), or a
 [CacheKey](../wiki/index.TypeAlias.CacheKey) function. Default `'no_cache'`.

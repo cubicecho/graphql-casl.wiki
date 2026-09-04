@@ -1,6 +1,6 @@
 # Interface: LeafAdapter\<TFilter\>
 
-Defined in: [packages/graphql-casl/src/conditions.ts:112](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L112)
+Defined in: [packages/graphql-casl/src/conditions.ts:112](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L112)
 
 A dialect that controls the leaves as well as the skeleton.
 
@@ -27,7 +27,7 @@ can contain.
 optional rule?: undefined;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L117)
+Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L117)
 
 ## Methods
 
@@ -37,7 +37,7 @@ Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cub
 and(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:75](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L75)
+Defined in: [packages/graphql-casl/src/conditions.ts:75](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L75)
 
 All of these must hold.
 
@@ -63,7 +63,7 @@ All of these must hold.
 everything(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:79](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L79)
+Defined in: [packages/graphql-casl/src/conditions.ts:79](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L79)
 
 The filter that matches every row — no restriction at all.
 
@@ -83,7 +83,7 @@ The filter that matches every row — no restriction at all.
 leaf(condition): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:114](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L114)
+Defined in: [packages/graphql-casl/src/conditions.ts:114](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L114)
 
 One comparison as a filter.
 
@@ -105,7 +105,7 @@ One comparison as a filter.
 not(filter): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:116](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L116)
+Defined in: [packages/graphql-casl/src/conditions.ts:116](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L116)
 
 Negation — used for `cannot` rules and for `$nor`.
 
@@ -127,7 +127,7 @@ Negation — used for `cannot` rules and for `$nor`.
 optional nothing(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:84](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L84)
+Defined in: [packages/graphql-casl/src/conditions.ts:84](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L84)
 
 The filter that matches no row. Optional, and only used by argument
 scoping's `onDenyAll: 'nothing'`.
@@ -148,7 +148,7 @@ scoping's `onDenyAll: 'nothing'`.
 or(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:77](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/conditions.ts#L77)
+Defined in: [packages/graphql-casl/src/conditions.ts:77](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L77)
 
 Any of these may hold.
 
