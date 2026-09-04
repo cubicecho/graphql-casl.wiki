@@ -10,7 +10,7 @@ const Actions: {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:19](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/ability.ts#L19)
+Defined in: [packages/graphql-casl/src/ability.ts:19](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/ability.ts#L19)
 
 Const object holding every [Action](../wiki/index.TypeAlias.Action) value — use instead of raw strings
 in `can`/`cannot` calls and rule definitions to get autocomplete and catch

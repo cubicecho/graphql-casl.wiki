@@ -4,7 +4,7 @@
 type CacheMode = "no_cache" | "contextual" | "strict";
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:157](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/rules.ts#L157)
+Defined in: [packages/graphql-casl/src/rules.ts:176](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/rules.ts#L176)
 
 How long one rule may reuse a check's answer.
 
@@ -19,7 +19,10 @@ this library encourages — a policy-engine round trip, a row load.
   the context: `isAuthenticated`, `hasRole`, an org-membership lookup.
 - `'strict'` — once per request per `(parent, args)`. Correct when the answer
   depends on the row being authorized, and still collapses the *fields* of one
-  row into a single evaluation.
+  row into a single evaluation. The field name is *not* part of the key: a
+  check that reads `info.fieldName` needs `'no_cache'` or a [CacheKey](../wiki/index.TypeAlias.CacheKey).
+
+A [CacheKey](../wiki/index.TypeAlias.CacheKey) function replaces `'strict'`'s key with one of your own.
 
 Caching is per rule and per request: entries hang off the context object in a
 `WeakMap`, so they are unreachable once the request is. A context that is not

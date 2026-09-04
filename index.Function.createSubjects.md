@@ -4,7 +4,7 @@
 function createSubjects<TMap>(): <T>(map) => T;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:78](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/subjects.ts#L78)
+Defined in: [packages/graphql-casl/src/subjects.ts:78](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/subjects.ts#L78)
 
 Returns a helper that validates a subject-name const object against the keys
 of `TMap`.

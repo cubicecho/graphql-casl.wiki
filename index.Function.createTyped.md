@@ -6,7 +6,7 @@ function createTyped<TMap>(): <K>(type, attrs) => TMap[K] & {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:99](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/subjects.ts#L99)
+Defined in: [packages/graphql-casl/src/subjects.ts:99](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/subjects.ts#L99)
 
 Returns a `typed(type, attrs)` helper bound to a specific subject map.
 

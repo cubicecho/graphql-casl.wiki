@@ -4,7 +4,7 @@
 function useGraphQLCasl<TResolvers, TContext>(options): Plugin<TContext>;
 ```
 
-Defined in: [packages/graphql-casl/src/envelop.ts:80](https://github.com/cubicecho/graphql-casl/blob/3d20ddc89b2beef35d047a183813e20ddff73580/packages/graphql-casl/src/envelop.ts#L80)
+Defined in: [packages/graphql-casl/src/envelop.ts:83](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/envelop.ts#L83)
 
 An envelop plugin that enforces a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap).
 

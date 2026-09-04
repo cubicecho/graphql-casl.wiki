@@ -31,11 +31,13 @@ Modules:
 
 - [AdapterCore](../wiki/index.Interface.AdapterCore)
 - [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions)
+- [CanRuleOptions](../wiki/index.Interface.CanRuleOptions)
 - [CheckableRule](../wiki/index.Interface.CheckableRule)
 - [CreateCanOptions](../wiki/index.Interface.CreateCanOptions)
 - [LeafAdapter](../wiki/index.Interface.LeafAdapter)
 - [LeafCondition](../wiki/index.Interface.LeafCondition)
 - [RequireCan](../wiki/index.Interface.RequireCan)
+- [RuleOptions](../wiki/index.Interface.RuleOptions)
 - [SkeletonAdapter](../wiki/index.Interface.SkeletonAdapter)
 - [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOptions)
 
@@ -47,6 +49,7 @@ Modules:
 - [AnyResolvers](../wiki/index.TypeAlias.AnyResolvers)
 - [ArgsOf](../wiki/index.TypeAlias.ArgsOf)
 - [BuildSubject](../wiki/index.TypeAlias.BuildSubject)
+- [CacheKey](../wiki/index.TypeAlias.CacheKey)
 - [CacheMode](../wiki/index.TypeAlias.CacheMode)
 - [Check](../wiki/index.TypeAlias.Check)
 - [ContextOf](../wiki/index.TypeAlias.ContextOf)
