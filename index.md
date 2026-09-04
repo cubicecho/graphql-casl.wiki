@@ -23,6 +23,7 @@ Modules:
 - `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
 - `subjects` — `subjectsOf` / `createTyped` (and deprecated `createSubjects`)
 - `createCan` — the factory tying abilities to rules
+- `grants` — granted scopes: `grants` / `granted`, a parent's decision reused by its fields
 
 ## Namespaces
 
@@ -105,6 +106,8 @@ Modules:
 - [createGraphQLAbility](../wiki/index.Function.createGraphQLAbility)
 - [~~createSubjects~~](../wiki/index.Function.createSubjects)
 - [createTyped](../wiki/index.Function.createTyped)
+- [granted](../wiki/index.Function.granted)
+- [grants](../wiki/index.Function.grants)
 - [isCheckableRule](../wiki/index.Function.isCheckableRule)
 - [not](../wiki/index.Function.not)
 - [or](../wiki/index.Function.or)

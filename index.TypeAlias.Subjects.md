@@ -4,7 +4,7 @@
 type Subjects<TMap> = { readonly [K in string & keyof TMap]: K };
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:14](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/subjects.ts#L14)
+Defined in: [packages/graphql-casl/src/subjects.ts:14](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/subjects.ts#L14)
 
 A subject-name namespace: every key of `TMap` mapped to its own name as a
 string literal. `Subject.User` has type `'User'`, not `string`.

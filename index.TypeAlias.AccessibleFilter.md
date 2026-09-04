@@ -14,7 +14,7 @@ type AccessibleFilter<T> =
 };
 ```
 
-Defined in: [packages/graphql-casl/src/accessibleBy.ts:31](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/accessibleBy.ts#L31)
+Defined in: [packages/graphql-casl/src/accessibleBy.ts:31](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/accessibleBy.ts#L31)
 
 The default filter shape: one subject's CASL conditions, combined with
 mongo's boolean operators.

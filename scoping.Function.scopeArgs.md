@@ -8,7 +8,7 @@ function scopeArgs<TSubjectMap, K, TFilter>(
    options): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:118](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/scoping.ts#L118)
+Defined in: [packages/graphql-casl/src/scoping.ts:118](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L118)
 
 A rule that narrows a field's filter argument to the rows the caller may
 `action`, instead of allowing or denying the field outright.

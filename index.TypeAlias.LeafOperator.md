@@ -17,7 +17,7 @@ type LeafOperator =
   | "$elemMatch";
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:24](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/conditions.ts#L24)
+Defined in: [packages/graphql-casl/src/conditions.ts:24](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/conditions.ts#L24)
 
 A mongo-query comparison operator, as CASL conditions use them.
 
