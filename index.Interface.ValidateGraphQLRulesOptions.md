@@ -1,6 +1,6 @@
 # Interface: ValidateGraphQLRulesOptions
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:30](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/validateGraphQLRules.ts#L30)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:30](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/validateGraphQLRules.ts#L30)
 
 Options for [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules).
 
@@ -12,7 +12,7 @@ Options for [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules).
 readonly optional conditionFields?: "schema" | "none";
 ```
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:44](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/validateGraphQLRules.ts#L44)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:44](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/validateGraphQLRules.ts#L44)
 
 Whether a condition's field names are checked against the subject type.
 

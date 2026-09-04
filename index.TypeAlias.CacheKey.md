@@ -4,7 +4,7 @@
 type CacheKey = (parent, args, context, info) => unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:200](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/rules.ts#L200)
+Defined in: [packages/graphql-casl/src/rules.ts:200](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/rules.ts#L200)
 
 A custom cache key for [rule](../wiki/index.Function.rule)'s `cache` option — the same escape hatch
 `graphql-shield` offers when a function is passed as `cache`.

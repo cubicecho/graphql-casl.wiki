@@ -7,7 +7,7 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:1328](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/applyPermissions.ts#L1328)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1328](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/applyPermissions.ts#L1328)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 

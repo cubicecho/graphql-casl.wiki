@@ -4,7 +4,7 @@
 function validateArgs<TSchema>(schema, options?): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:213](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/validateArgs.ts#L213)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:213](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/validateArgs.ts#L213)
 
 A rule that validates a field's arguments against a Standard Schema, and on
 success calls the resolver with the parsed output as its `args`.

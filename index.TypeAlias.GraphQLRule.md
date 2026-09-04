@@ -4,7 +4,7 @@
 type GraphQLRule<TSubjectMap> = RawRuleOf<GraphQLAbility<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:61](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/graphqlAbility.ts#L61)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:61](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/graphqlAbility.ts#L61)
 
 A single serializable permission rule for a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility). This is a
 plain JSON object (`action`, `subject`, optional `conditions`, `inverted`,

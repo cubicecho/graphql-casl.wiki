@@ -1,6 +1,6 @@
 # Interface: RuleOptions
 
-Defined in: [packages/graphql-casl/src/rules.ts:326](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/rules.ts#L326)
+Defined in: [packages/graphql-casl/src/rules.ts:326](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/rules.ts#L326)
 
 Options for [rule](../wiki/index.Function.rule).
 
@@ -14,7 +14,7 @@ optional cache?:
   | CacheKey;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:333](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/rules.ts#L333)
+Defined in: [packages/graphql-casl/src/rules.ts:333](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/rules.ts#L333)
 
 Reuses the check's answer within a request: a [CacheMode](../wiki/index.TypeAlias.CacheMode), or a
 [CacheKey](../wiki/index.TypeAlias.CacheKey) function for a key of your own. Default `'no_cache'`.
@@ -27,6 +27,6 @@ Reuses the check's answer within a request: a [CacheMode](../wiki/index.TypeAlia
 optional name?: string;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:328](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/rules.ts#L328)
+Defined in: [packages/graphql-casl/src/rules.ts:328](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/rules.ts#L328)
 
 Labels the rule in combinator error messages. Defaults to the check's name.

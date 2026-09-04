@@ -4,7 +4,7 @@
 const UNAUTHORIZED_FIELD_OR_TYPE: "UNAUTHORIZED_FIELD_OR_TYPE" = 'UNAUTHORIZED_FIELD_OR_TYPE';
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:479](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/applyPermissions.ts#L479)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:479](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/applyPermissions.ts#L479)
 
 The `extensions.code` a denial carries under `onDeny: 'filter'`.
 

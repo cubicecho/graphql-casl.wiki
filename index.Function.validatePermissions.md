@@ -4,7 +4,7 @@
 function validatePermissions<TResolvers>(schema, permissions): void;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:860](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/applyPermissions.ts#L860)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:860](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/applyPermissions.ts#L860)
 
 Checks a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema and throws
 [PermissionsError](../wiki/index.Class.PermissionsError) if anything in it is stale — without building any

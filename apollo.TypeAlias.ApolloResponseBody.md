@@ -11,7 +11,7 @@ type ApolloResponseBody =
 };
 ```
 
-Defined in: [packages/graphql-casl/src/apollo.ts:47](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/apollo.ts#L47)
+Defined in: [packages/graphql-casl/src/apollo.ts:47](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/apollo.ts#L47)
 
 The response body Apollo Server hands `willSendResponse`: the slice of its
 `GraphQLResponseBody` this plugin reads. A `'single'` body is the whole

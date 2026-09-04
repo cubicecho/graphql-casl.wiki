@@ -4,7 +4,7 @@
 function wrap(...rules): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:349](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/combinators.ts#L349)
+Defined in: [packages/graphql-casl/src/combinators.ts:349](https://github.com/cubicecho/graphql-casl/blob/d005822ac764564437f453e4fffa5375d40a30f6/packages/graphql-casl/src/combinators.ts#L349)
 
 Composes rules as nested middleware: each one receives the next as its
 `resolve`, and the last receives the field's real resolver.
