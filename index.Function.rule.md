@@ -4,7 +4,7 @@
 function rule(check, options?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:364](https://github.com/cubicecho/graphql-casl/blob/e3183f787462e8b331fd86d208bc57e6309c9e48/packages/graphql-casl/src/rules.ts#L364)
+Defined in: [packages/graphql-casl/src/rules.ts:364](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/rules.ts#L364)
 
 Wraps a [Check](../wiki/index.TypeAlias.Check) into a [CheckableRule](../wiki/index.Interface.CheckableRule) — a rule usable directly in
 a `PermissionsMap` *and* as an operand of the combinators.

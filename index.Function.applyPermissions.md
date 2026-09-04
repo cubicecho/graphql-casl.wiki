@@ -7,17 +7,22 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:1101](https://github.com/cubicecho/graphql-casl/blob/e3183f787462e8b331fd86d208bc57e6309c9e48/packages/graphql-casl/src/applyPermissions.ts#L1101)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1278](https://github.com/cubicecho/graphql-casl/blob/efc87ca7b1604b6a6bec65adaf1c86b41095fdd8/packages/graphql-casl/src/applyPermissions.ts#L1278)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
 The map is validated against the schema first: unknown types and fields,
 non-function rules, and entries that would be silently inert (introspection
-types, and interfaces/unions, whose fields are resolved against the concrete
-object type) all raise a [PermissionsError](../wiki/index.Class.PermissionsError) listing every problem at once.
-This catches what `PermissionsMap`'s compile-time keys cannot — rules loaded
-from a database, built in plain JavaScript, or written against a schema that has
-since drifted.
+types, a named field on a union) all raise a [PermissionsError](../wiki/index.Class.PermissionsError) listing
+every problem at once. This catches what `PermissionsMap`'s compile-time keys
+cannot — rules loaded from a database, built in plain JavaScript, or written
+against a schema that has since drifted.
+
+An entry keyed on an interface guards that field on every type implementing
+it, and a `'*'` entry on a union guards every field of every member; an
+implementor's own entry overrides either. Two interfaces that both cover a
+field of one implementor are ambiguous and rejected until the implementor
+chooses — see [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) for the precedence table.
 
 Types not named in the map are left unguarded — the map is a whitelist of what
 to guard, not a schema-coverage guarantee. Pass
