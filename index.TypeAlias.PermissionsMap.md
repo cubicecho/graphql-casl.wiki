@@ -4,7 +4,7 @@
 type PermissionsMap<TResolvers> = { [TypeName in keyof TResolvers | Wildcard]?: Rule | { [FieldName in (TypeName extends keyof TResolvers ? FieldNamesOf<TResolvers[TypeName]> : AnyFieldName<TResolvers>) | Wildcard]?: Rule } };
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:511](https://github.com/cubicecho/graphql-casl/blob/de41722187f9305f10bc7dd79c22f0365a379ad0/packages/graphql-casl/src/rules.ts#L511)
+Defined in: [packages/graphql-casl/src/rules.ts:511](https://github.com/cubicecho/graphql-casl/blob/e3183f787462e8b331fd86d208bc57e6309c9e48/packages/graphql-casl/src/rules.ts#L511)
 
 The permissions map applied to a schema via `applyPermissions`.
 

@@ -10,7 +10,7 @@ function createCan<TContext, TSubjectMap>(
 options?): RequireCan<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:382](https://github.com/cubicecho/graphql-casl/blob/de41722187f9305f10bc7dd79c22f0365a379ad0/packages/graphql-casl/src/createCan.ts#L382)
+Defined in: [packages/graphql-casl/src/createCan.ts:382](https://github.com/cubicecho/graphql-casl/blob/e3183f787462e8b331fd86d208bc57e6309c9e48/packages/graphql-casl/src/createCan.ts#L382)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver and subject map.
@@ -118,7 +118,7 @@ function createCan<TContext, TSubjectMap>(
 options?): RequireCanBare<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:388](https://github.com/cubicecho/graphql-casl/blob/de41722187f9305f10bc7dd79c22f0365a379ad0/packages/graphql-casl/src/createCan.ts#L388)
+Defined in: [packages/graphql-casl/src/createCan.ts:388](https://github.com/cubicecho/graphql-casl/blob/e3183f787462e8b331fd86d208bc57e6309c9e48/packages/graphql-casl/src/createCan.ts#L388)
 
 Factory that returns a `requireCan(action, subject, getSubjectData?)` rule
 builder bound to a specific ability resolver and subject map.
