@@ -4,7 +4,7 @@
 function not(operand, error?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:290](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/combinators.ts#L290)
+Defined in: [packages/graphql-casl/src/combinators.ts:290](https://github.com/cubicecho/graphql-casl/blob/e519d3b47f5e488543d34fbf7b89daf35414fe80/packages/graphql-casl/src/combinators.ts#L290)
 
 Inverts a rule: passes when the operand denies, denies when it passes.
 
