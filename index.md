@@ -17,11 +17,16 @@ Modules:
 - `schemaTypes` — type helpers derived from generated `Resolvers`/`ResolversTypes`
 - `rules` — the `graphql-middleware` rule layer (`Rule`, `PermissionsMap`, `accept`, `deny`)
 - `applyPermissions` — validates a map against the schema and applies it
+- `validateArgs` — argument validation as a rule, via any Standard Schema validator
 - `validateGraphQLRules` — validates stored ability rules against the schema
 - `ability` — CASL `Action` / `Actions` / `AbilityLike`
 - `graphqlAbility` — the schema-typed `GraphQLAbility` / `createGraphQLAbility` / `buildGraphQLAbility`
 - `subjects` — `subjectsOf` / `createTyped` (and deprecated `createSubjects`)
 - `createCan` — the factory tying abilities to rules
+
+## Namespaces
+
+- [StandardSchemaV1](../wiki/index.Namespace.StandardSchemaV1)
 
 ## Classes
 
@@ -31,6 +36,7 @@ Modules:
 
 - [AdapterCore](../wiki/index.Interface.AdapterCore)
 - [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions)
+- [ArgumentIssue](../wiki/index.Interface.ArgumentIssue)
 - [CanRuleOptions](../wiki/index.Interface.CanRuleOptions)
 - [CheckableRule](../wiki/index.Interface.CheckableRule)
 - [CreateCanOptions](../wiki/index.Interface.CreateCanOptions)
@@ -39,6 +45,8 @@ Modules:
 - [RequireCan](../wiki/index.Interface.RequireCan)
 - [RuleOptions](../wiki/index.Interface.RuleOptions)
 - [SkeletonAdapter](../wiki/index.Interface.SkeletonAdapter)
+- [StandardSchemaV1](../wiki/index.Interface.StandardSchemaV1)
+- [ValidateArgsOptions](../wiki/index.Interface.ValidateArgsOptions)
 - [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOptions)
 
 ## Type Aliases
@@ -74,6 +82,7 @@ Modules:
 - [SubjectName](../wiki/index.TypeAlias.SubjectName)
 - [Subjects](../wiki/index.TypeAlias.Subjects)
 - [UnconditionedSubjectMode](../wiki/index.TypeAlias.UnconditionedSubjectMode)
+- [ValidatedArgs](../wiki/index.TypeAlias.ValidatedArgs)
 - [Wildcard](../wiki/index.TypeAlias.Wildcard)
 
 ## Variables
@@ -81,6 +90,7 @@ Modules:
 - [accept](../wiki/index.Variable.accept)
 - [Actions](../wiki/index.Variable.Actions)
 - [AUTHORIZATION\_ERRORS\_EXTENSION](../wiki/index.Variable.AUTHORIZATION_ERRORS_EXTENSION)
+- [BAD\_USER\_INPUT](../wiki/index.Variable.BAD_USER_INPUT)
 - [deny](../wiki/index.Variable.deny)
 - [UNAUTHORIZED\_FIELD\_OR\_TYPE](../wiki/index.Variable.UNAUTHORIZED_FIELD_OR_TYPE)
 
@@ -103,6 +113,7 @@ Modules:
 - [resolvePermissions](../wiki/index.Function.resolvePermissions)
 - [rule](../wiki/index.Function.rule)
 - [subjectsOf](../wiki/index.Function.subjectsOf)
+- [validateArgs](../wiki/index.Function.validateArgs)
 - [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules)
 - [validatePermissions](../wiki/index.Function.validatePermissions)
 - [wrap](../wiki/index.Function.wrap)

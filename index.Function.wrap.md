@@ -4,7 +4,7 @@
 function wrap(...rules): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:346](https://github.com/cubicecho/graphql-casl/blob/e519d3b47f5e488543d34fbf7b89daf35414fe80/packages/graphql-casl/src/combinators.ts#L346)
+Defined in: [packages/graphql-casl/src/combinators.ts:348](https://github.com/cubicecho/graphql-casl/blob/de41722187f9305f10bc7dd79c22f0365a379ad0/packages/graphql-casl/src/combinators.ts#L348)
 
 Composes rules as nested middleware: each one receives the next as its
 `resolve`, and the last receives the field's real resolver.
@@ -12,8 +12,9 @@ Composes rules as nested middleware: each one receives the next as its
 This is the escape hatch from the combinators' one restriction. `and`, `or`,
 `not`, `chain` and `race` all need to ask an operand for a verdict *without*
 side effects, so they accept only [CheckableRule](../wiki/index.Interface.CheckableRule)s. `wrap` never asks —
-it just nests — so it accepts anything, including the two rules that decide by
-running the resolver: `createCan(...).onResult` and `scopeArgs(...)`.
+it just nests — so it accepts anything, including the rules that decide by
+running the resolver: `createCan(...).onResult`, `scopeArgs(...)` and
+`validateArgs(...)`.
 
 ```ts
 Query: {
