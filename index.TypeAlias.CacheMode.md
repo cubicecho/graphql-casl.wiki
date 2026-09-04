@@ -4,7 +4,7 @@
 type CacheMode = "no_cache" | "contextual" | "strict";
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:176](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/rules.ts#L176)
+Defined in: [packages/graphql-casl/src/rules.ts:176](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/rules.ts#L176)
 
 How long one rule may reuse a check's answer.
 

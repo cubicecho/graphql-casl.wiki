@@ -1,6 +1,6 @@
 # Interface: GraphQLCaslPluginOptions\<TResolvers\>
 
-Defined in: [packages/graphql-casl/src/envelop.ts:51](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/envelop.ts#L51)
+Defined in: [packages/graphql-casl/src/envelop.ts:54](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/envelop.ts#L54)
 
 Options for [useGraphQLCasl](../wiki/envelop.Function.useGraphQLCasl): the permissions map, plus every option
 [\`applyPermissions\`](../wiki/index.Interface.ApplyPermissionsOptions) accepts.
@@ -25,7 +25,7 @@ Your generated `Resolvers` type.
 optional allowExternalErrors?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:772](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L772)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:950](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L950)
 
 Whether an error thrown by the *resolver* of a permitted field reaches the
 client unchanged. Defaults to `true`.
@@ -52,7 +52,7 @@ worse than leaving the choice explicit. Set it to `false` deliberately.
 optional debug?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:786](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L786)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:964](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L964)
 
 Whether an error raised *inside a rule* is rethrown untouched. Defaults to
 `false`.
@@ -77,7 +77,7 @@ Note this only bypasses `fallbackError`; the rule still denied the field.
 optional fallbackError?: FallbackError;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:756](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L756)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:934](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L934)
 
 Replaces the error thrown by a denial that did not name its own.
 
@@ -110,7 +110,7 @@ fallbackError: (_err, _parent, _args, _ctx, info) =>
 optional fallbackRule?: Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:735](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L735)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:913](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L913)
 
 Rule for every field no map entry covers — the deny-by-default switch.
 
@@ -135,34 +135,68 @@ overrides it.
 optional maskDenials?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:812](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L812)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1029](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L1029)
 
-Whether a denied field resolves to an empty value instead of raising an
-error. Defaults to `false`.
-
-A thrown denial propagates up the non-null chain: deny one field of
-`todos: [Todo!]!` and the *entire* `data` payload becomes `null`, so an
-unauthorized corner of a query destroys the authorized rest of it. Masking
-makes partial responses usable — the denied field comes back as `null`, or
-as `[]` where the field is a non-null list, and the rest of the response
-survives.
-
-The trade-off is that the client is no longer told *why* something is
-missing: "you may not read this" and "this does not exist" become the same
-response. That is a feature when the existence of the record is itself
-privileged, and a support burden otherwise.
-
-Two limits worth knowing:
-
-- A non-null field that is not a list — `id: ID!` — has no value that
-  satisfies it, so it still throws. Masking is bounded by the schema.
-- Only *denials* are masked. A rule that threw a bug of its own, or a
-  resolver that failed, still surfaces its error; silently nulling those
-  would hide outages as permission decisions.
+Shorthand for `onDeny: 'mask'`, from before [onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny) existed. Setting
+the two to different things is rejected.
 
 #### Inherited from
 
 [`ApplyPermissionsOptions`](../wiki/index.Interface.ApplyPermissionsOptions).[`maskDenials`](../wiki/index.Interface.ApplyPermissionsOptions#maskdenials)
+
+***
+
+### onDeny?
+
+```ts
+optional onDeny?: DenialMode;
+```
+
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1007](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L1007)
+
+What a denied field does. Defaults to `'reject'`.
+
+- `'reject'` throws the denial. GraphQL null propagation then applies: deny
+  one field of `todos: [Todo!]!` and the *entire* `data` payload becomes
+  `null`, so an unauthorized corner of a query destroys the authorized rest
+  of it.
+- `'filter'` resolves the denied field to `null`, or to `[]` where it is a
+  non-null list, keeps executing, and reports the denial under the standard
+  code [UNAUTHORIZED\_FIELD\_OR\_TYPE](../wiki/index.Variable.UNAUTHORIZED_FIELD_OR_TYPE) with the field's path — the
+  partial-response contract Apollo Router's authorization directives set,
+  so clients that handle those handle this. Where it lands is
+  [report](../wiki/index.Interface.ApplyPermissionsOptions#report). `fallbackError` still rewords a generic denial first, and
+  a denial that names its own code keeps it.
+- `'mask'` resolves the field the same way and says nothing, so "you may
+  not read this" and "this does not exist" become the same response. That
+  is the point when the existence of a record is itself privileged, and a
+  support burden otherwise.
+
+Two limits bound both `'filter'` and `'mask'`:
+
+- A non-null field that is not a list — `id: ID!` — has no value that
+  satisfies it, so it still rejects (under the standard code with
+  `'filter'`) and propagates to the nearest nullable ancestor, exactly as
+  the router's do. Filtering is bounded by the schema.
+- Only *denials* are filtered or masked. A rule that threw a bug of its
+  own, or a resolver that failed, still surfaces its error; silently
+  nulling those would hide outages as permission decisions.
+
+Under `'filter'`, a denial the field cannot carry itself — a non-null list
+resolved to `[]`, and everything under `report: 'extensions'` — is held per
+request until [reportDenials](../wiki/index.Function.reportDenials) merges it into the result. The
+`/envelop` entry point does that for you; under `applyPermissions`, call it
+from your server's response hook. Without that call those denials are
+silently masked, which is the one way `'filter'` degrades. The record keys
+on the context value, so it must be an object; with any other context the
+denial rejects instead.
+
+The default stays `'reject'` for compatibility. `'filter'` is the better
+choice for new code and is planned to become the default in 2.0.
+
+#### Inherited from
+
+[`ApplyPermissionsOptions`](../wiki/index.Interface.ApplyPermissionsOptions).[`onDeny`](../wiki/index.Interface.ApplyPermissionsOptions#ondeny)
 
 ***
 
@@ -172,6 +206,33 @@ Two limits worth knowing:
 permissions: PermissionsMap<TResolvers>;
 ```
 
-Defined in: [packages/graphql-casl/src/envelop.ts:56](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/envelop.ts#L56)
+Defined in: [packages/graphql-casl/src/envelop.ts:59](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/envelop.ts#L59)
 
 The map to enforce. Validated against the schema when the schema arrives.
+
+***
+
+### report?
+
+```ts
+optional report?: DenialReport;
+```
+
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1023](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L1023)
+
+Where a filtered denial is reported. Defaults to `'errors'`. Only applies
+under `onDeny: 'filter'`, and is rejected alongside any other mode.
+
+- `'errors'` puts it in the response's `errors` array, as Apollo Router
+  does by default. A nullable field carries it by rejecting — `null` plus
+  an error at that path, no hook needed — and a non-null list's `[]` goes
+  through [reportDenials](../wiki/index.Function.reportDenials).
+- `'extensions'` keeps `errors` clean and lists them under
+  `extensions.authorizationErrors` instead — the router's key — for clients
+  that treat any entry in `errors` as a failed request but still want to
+  know which parts of the query were filtered. Every denial goes through
+  [reportDenials](../wiki/index.Function.reportDenials) in this mode.
+
+#### Inherited from
+
+[`ApplyPermissionsOptions`](../wiki/index.Interface.ApplyPermissionsOptions).[`report`](../wiki/index.Interface.ApplyPermissionsOptions#report)

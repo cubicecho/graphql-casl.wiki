@@ -53,6 +53,8 @@ Modules:
 - [CacheMode](../wiki/index.TypeAlias.CacheMode)
 - [Check](../wiki/index.TypeAlias.Check)
 - [ContextOf](../wiki/index.TypeAlias.ContextOf)
+- [DenialMode](../wiki/index.TypeAlias.DenialMode)
+- [DenialReport](../wiki/index.TypeAlias.DenialReport)
 - [FallbackError](../wiki/index.TypeAlias.FallbackError)
 - [FilterAdapter](../wiki/index.TypeAlias.FilterAdapter)
 - [GraphQLAbilities](../wiki/index.TypeAlias.GraphQLAbilities)
@@ -78,7 +80,9 @@ Modules:
 
 - [accept](../wiki/index.Variable.accept)
 - [Actions](../wiki/index.Variable.Actions)
+- [AUTHORIZATION\_ERRORS\_EXTENSION](../wiki/index.Variable.AUTHORIZATION_ERRORS_EXTENSION)
 - [deny](../wiki/index.Variable.deny)
+- [UNAUTHORIZED\_FIELD\_OR\_TYPE](../wiki/index.Variable.UNAUTHORIZED_FIELD_OR_TYPE)
 
 ## Functions
 
@@ -95,6 +99,7 @@ Modules:
 - [not](../wiki/index.Function.not)
 - [or](../wiki/index.Function.or)
 - [race](../wiki/index.Function.race)
+- [reportDenials](../wiki/index.Function.reportDenials)
 - [resolvePermissions](../wiki/index.Function.resolvePermissions)
 - [rule](../wiki/index.Function.rule)
 - [subjectsOf](../wiki/index.Function.subjectsOf)

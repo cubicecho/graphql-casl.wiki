@@ -4,7 +4,7 @@
 type UnconditionedSubjectMode = "warn" | "throw" | "allow";
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:35](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/createCan.ts#L35)
+Defined in: [packages/graphql-casl/src/createCan.ts:35](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/createCan.ts#L35)
 
 What [createCan](../wiki/index.Function.createCan) does when a bare-subject check is made against a subject
 whose only matching rules carry conditions.

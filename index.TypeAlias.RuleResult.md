@@ -4,7 +4,7 @@
 type RuleResult = boolean | string | Error;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:53](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/rules.ts#L53)
+Defined in: [packages/graphql-casl/src/rules.ts:53](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/rules.ts#L53)
 
 What a [Check](../wiki/index.TypeAlias.Check) may return.
 

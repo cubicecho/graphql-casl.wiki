@@ -4,7 +4,7 @@
 type AnyResolvers = Record<string, Record<string, unknown>>;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:472](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/rules.ts#L472)
+Defined in: [packages/graphql-casl/src/rules.ts:472](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/rules.ts#L472)
 
 The loose stand-in for a generated `Resolvers` type.
 

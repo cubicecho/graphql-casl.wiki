@@ -7,7 +7,7 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:884](https://github.com/cubicecho/graphql-casl/blob/eff66202c6c35f55140c7d5a92246029907d9437/packages/graphql-casl/src/applyPermissions.ts#L884)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:1101](https://github.com/cubicecho/graphql-casl/blob/62fcb3236f2b2f0821ba46839b9eb29f75694021/packages/graphql-casl/src/applyPermissions.ts#L1101)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
@@ -28,8 +28,8 @@ every guarded field: [ApplyPermissionsOptions.fallbackError](../wiki/index.Inter
 generic denial error, [ApplyPermissionsOptions.allowExternalErrors](../wiki/index.Interface.ApplyPermissionsOptions#allowexternalerrors)
 governs whether resolver errors reach the client, and
 [ApplyPermissionsOptions.debug](../wiki/index.Interface.ApplyPermissionsOptions#debug) surfaces a rule's own failures instead of
-reporting them as denials, and [ApplyPermissionsOptions.maskDenials](../wiki/index.Interface.ApplyPermissionsOptions#maskdenials)
-resolves a denied field to `null`/`[]` rather than raising an error.
+reporting them as denials, and [ApplyPermissionsOptions.onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny) filters
+or masks a denied field rather than raising an error.
 
 The returned schema is a guarded *copy* built by `graphql-middleware`. That
 rebuild is where all the time goes on a big schema;
