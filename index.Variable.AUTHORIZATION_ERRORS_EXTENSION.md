@@ -4,7 +4,7 @@
 const AUTHORIZATION_ERRORS_EXTENSION: "authorizationErrors" = 'authorizationErrors';
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:486](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/applyPermissions.ts#L486)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:486](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/applyPermissions.ts#L486)
 
 The response extension [reportDenials](../wiki/index.Function.reportDenials) fills under
 `report: 'extensions'` — again Apollo Router's key, holding the same error

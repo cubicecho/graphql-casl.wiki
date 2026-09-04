@@ -6,7 +6,7 @@ type Scopable<TSubjectMap> =
 | RequireCanBare<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:84](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L84)
+Defined in: [packages/graphql-casl/src/scoping.ts:84](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L84)
 
 A `requireCan` from `createCan`, in either of its two shapes.
 

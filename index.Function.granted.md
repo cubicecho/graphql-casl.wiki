@@ -4,7 +4,7 @@
 function granted(scope): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/grants.ts:170](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/grants.ts#L170)
+Defined in: [packages/graphql-casl/src/grants.ts:170](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/grants.ts#L170)
 
 A [CheckableRule](../wiki/index.Interface.CheckableRule) that passes when the field's `parent` was
 [granted](../wiki/index.Function.grants) `scope` earlier in this request, and denies with

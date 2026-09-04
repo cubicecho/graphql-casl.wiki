@@ -1,6 +1,6 @@
 # Interface: ScopeOptions\<TFilter\>
 
-Defined in: [packages/graphql-casl/src/scoping.ts:49](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L49)
+Defined in: [packages/graphql-casl/src/scoping.ts:49](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L49)
 
 Options for [scopeArgs](../wiki/scoping.Function.scopeArgs).
 
@@ -18,7 +18,7 @@ Options for [scopeArgs](../wiki/scoping.Function.scopeArgs).
 adapter: FilterAdapter<TFilter>;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:55](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L55)
+Defined in: [packages/graphql-casl/src/scoping.ts:55](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L55)
 
 The dialect to fold the ability's rules into. Must produce whatever the
 target argument's input type actually accepts — see the coercion warning in
@@ -32,7 +32,7 @@ this module's description.
 optional into?: string;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:62](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L62)
+Defined in: [packages/graphql-casl/src/scoping.ts:62](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L62)
 
 The argument to inject the filter into. Default `'where'`.
 
@@ -47,7 +47,7 @@ name and refuses the map if it does not.
 optional merge?: (clientFilter, scope) => unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:71](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L71)
+Defined in: [packages/graphql-casl/src/scoping.ts:71](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L71)
 
 How to combine the caller's own filter with the scope. The default is a
 top-level AND via the adapter — `adapter.and([clientFilter, scope])`.
@@ -78,7 +78,7 @@ the scope's keys rather than under it, and the scope stops applying.
 optional onDenyAll?: OnDenyAll;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:80](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/scoping.ts#L80)
+Defined in: [packages/graphql-casl/src/scoping.ts:80](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/scoping.ts#L80)
 
 What to do when the ability permits no row of this subject.
 

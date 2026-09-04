@@ -4,7 +4,7 @@
 function grants(inner, scope): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/grants.ts:118](https://github.com/cubicecho/graphql-casl/blob/ed82a9046fc4ac9d5742d2e46083d2efdcb3c35f/packages/graphql-casl/src/grants.ts#L118)
+Defined in: [packages/graphql-casl/src/grants.ts:118](https://github.com/cubicecho/graphql-casl/blob/efca9980b496e9517fb92bc53971c9eddec2eb5b/packages/graphql-casl/src/grants.ts#L118)
 
 Wraps a rule so that, when it passes and the resolver returns, what it
 returned is **granted** `scope` for the rest of the request — the object
