@@ -2,6 +2,8 @@
 
 graphql-casl — generic CASL permissions middleware for GraphQL resolvers.
 
+## Remarks
+
 Everything here is schema-agnostic: pass your own generated `Resolvers` /
 `ResolversTypes` to the type helpers and you get a fully-derived subject
 union without any manual type listing. The runtime helpers (`createCan`,
@@ -92,8 +94,13 @@ Modules:
 - [Actions](../wiki/index.Variable.Actions)
 - [AUTHORIZATION\_ERRORS\_EXTENSION](../wiki/index.Variable.AUTHORIZATION_ERRORS_EXTENSION)
 - [BAD\_USER\_INPUT](../wiki/index.Variable.BAD_USER_INPUT)
+- [CacheMode](../wiki/index.Variable.CacheMode)
+- [DenialMode](../wiki/index.Variable.DenialMode)
+- [DenialReport](../wiki/index.Variable.DenialReport)
 - [deny](../wiki/index.Variable.deny)
 - [UNAUTHORIZED\_FIELD\_OR\_TYPE](../wiki/index.Variable.UNAUTHORIZED_FIELD_OR_TYPE)
+- [UnconditionedSubjectMode](../wiki/index.Variable.UnconditionedSubjectMode)
+- [WILDCARD](../wiki/index.Variable.WILDCARD)
 
 ## Functions
 
@@ -108,6 +115,7 @@ Modules:
 - [createTyped](../wiki/index.Function.createTyped)
 - [granted](../wiki/index.Function.granted)
 - [grants](../wiki/index.Function.grants)
+- [isAction](../wiki/index.Function.isAction)
 - [isCheckableRule](../wiki/index.Function.isCheckableRule)
 - [not](../wiki/index.Function.not)
 - [or](../wiki/index.Function.or)

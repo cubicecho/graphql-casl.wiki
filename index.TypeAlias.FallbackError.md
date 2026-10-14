@@ -7,10 +7,12 @@ type FallbackError =
   | ((original, parent, args, context, info) => Error | Promise<Error>);
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:1041](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/applyPermissions.ts#L1041)
+Defined in: [packages/graphql-casl/src/errorControl.ts:34](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/errorControl.ts#L34)
 
 A replacement error for denials that did not name one: an `Error`, a message,
 or a mapper that receives the original error and the resolver arguments.
+
+## Remarks
 
 The mapper is the form that lets a denial become a `GraphQLError` with a code
 and extensions, or vary by field.

@@ -4,9 +4,21 @@
 type PermissionsMap<TResolvers> = { [TypeName in keyof TResolvers | Wildcard]?: Rule | { [FieldName in (TypeName extends keyof TResolvers ? FieldNamesOf<TResolvers[TypeName]> : AnyFieldName<TResolvers>) | Wildcard]?: Rule } };
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:521](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L521)
+Defined in: [packages/graphql-casl/src/rules.ts:633](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L633)
 
 The permissions map applied to a schema via `applyPermissions`.
+
+## Type Parameters
+
+### TResolvers
+
+`TResolvers` = [`AnyResolvers`](../wiki/index.TypeAlias.AnyResolvers)
+
+Your generated `Resolvers` type. Defaults to
+[AnyResolvers](../wiki/index.TypeAlias.AnyResolvers), which accepts any type and field name and leaves the
+checking to `applyPermissions`'s runtime schema walk.
+
+## Remarks
 
 Every key is validated against your generated `Resolvers`: type names come
 from `keyof TResolvers` and field names from each type's resolver keys, so a
@@ -39,16 +51,6 @@ Below all of those sits `applyPermissions`'s `fallbackRule` option, and below
 that, no guard at all. Two interfaces that both cover a field of one
 implementor, at the same tier, are ambiguous: `applyPermissions` rejects the
 map until the implementor's own entry chooses.
-
-## Type Parameters
-
-### TResolvers
-
-`TResolvers` = [`AnyResolvers`](../wiki/index.TypeAlias.AnyResolvers)
-
-Your generated `Resolvers` type. Defaults to
-[AnyResolvers](../wiki/index.TypeAlias.AnyResolvers), which accepts any type and field name and leaves the
-checking to `applyPermissions`'s runtime schema walk.
 
 ## Example
 

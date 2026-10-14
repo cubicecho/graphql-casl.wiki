@@ -1,6 +1,6 @@
 # Interface: Issue
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:61](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L61)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:63](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L63)
 
 The issue interface of the failure output.
 
@@ -12,7 +12,7 @@ The issue interface of the failure output.
 readonly message: string;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:63](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L63)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:65](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L65)
 
 The error message of the issue.
 
@@ -26,6 +26,6 @@ readonly optional path?: readonly (
   | PathSegment)[];
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:65](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L65)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:67](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L67)
 
 The path of the issue, if any.

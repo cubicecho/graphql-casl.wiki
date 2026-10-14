@@ -3,6 +3,8 @@
 The envelop integration — the optional entry point,
 `@vantreeseba/graphql-casl/envelop`.
 
+## Remarks
+
 `applyPermissions` wraps a schema up front, which needs a schema you own
 and can replace. That is awkward on Apollo Server 4+, on federated gateways,
 and anywhere the schema is built or swapped for you. [useGraphQLCasl](../wiki/envelop.Function.useGraphQLCasl)

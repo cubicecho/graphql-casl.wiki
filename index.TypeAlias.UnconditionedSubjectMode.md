@@ -1,13 +1,15 @@
 # Type Alias: UnconditionedSubjectMode
 
 ```ts
-type UnconditionedSubjectMode = "warn" | "throw" | "allow";
+type UnconditionedSubjectMode = typeof UnconditionedSubjectMode[keyof typeof UnconditionedSubjectMode];
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:35](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/createCan.ts#L35)
+Defined in: [packages/graphql-casl/src/createCan.ts:39](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/createCan.ts#L39)
 
 What [createCan](../wiki/index.Function.createCan) does when a bare-subject check is made against a subject
 whose only matching rules carry conditions.
+
+## Remarks
 
 `ability.can('update', 'Note')` asks CASL *"is updating a Note possible at
 all?"*, not *"may I update this Note?"* — a rule of
@@ -19,3 +21,5 @@ no type error to catch it.
 - `'throw'` — deny with an explanatory error. Recommended for new projects.
 - `'allow'` — say nothing. For deliberate "is this possible at all" gates, e.g.
   guarding a list field whose rows are filtered inside the resolver.
+
+The object names each mode: `onUnconditionedSubject: UnconditionedSubjectMode.Throw`.

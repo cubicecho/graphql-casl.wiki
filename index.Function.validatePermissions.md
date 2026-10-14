@@ -4,21 +4,11 @@
 function validatePermissions<TResolvers>(schema, permissions): void;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:860](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/applyPermissions.ts#L860)
+Defined in: [packages/graphql-casl/src/mapValidation.ts:462](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/mapValidation.ts#L462)
 
 Checks a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema and throws
 [PermissionsError](../wiki/index.Class.PermissionsError) if anything in it is stale — without building any
 middleware.
-
-This is the cheap half of [applyPermissions](../wiki/index.Function.applyPermissions). That function validates
-*and* wraps a resolver for every guarded field, which is O(fields) and, with a
-`fallbackRule` set, means every field in the schema. The wrapping dominates by
-orders of magnitude: on a 4,400-type / 35,200-field generated CRUD schema,
-`applyPermissions` takes ~1.6s and this takes ~8ms. Validation is the half a
-test actually wants.
-
-The check is the same one `applyPermissions` runs, so a map that passes here
-passes there.
 
 ## Type Parameters
 
@@ -46,7 +36,19 @@ The map to check.
 
 ## Throws
 
-Aggregating *every* problem, not just the first.
+[PermissionsError](../wiki/index.Class.PermissionsError) Aggregating *every* problem, not just the first.
+
+## Remarks
+
+This is the cheap half of [applyPermissions](../wiki/index.Function.applyPermissions). That function validates
+*and* wraps a resolver for every guarded field, which is O(fields) and, with a
+`fallbackRule` set, means every field in the schema. The wrapping dominates by
+orders of magnitude: on a 4,400-type / 35,200-field generated CRUD schema,
+`applyPermissions` takes ~1.6s and this takes ~8ms. Validation is the half a
+test actually wants.
+
+The check is the same one `applyPermissions` runs, so a map that passes here
+passes there.
 
 ## Example
 

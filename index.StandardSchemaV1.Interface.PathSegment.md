@@ -1,6 +1,6 @@
 # Interface: PathSegment
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:69](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L69)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:71](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L71)
 
 The path segment interface of the issue.
 
@@ -12,6 +12,6 @@ The path segment interface of the issue.
 readonly key: PropertyKey;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:71](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L71)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:73](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L73)
 
 The key representing a path segment.

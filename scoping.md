@@ -3,6 +3,8 @@
 Argument scoping — the optional entry point,
 `@vantreeseba/graphql-casl/scoping`.
 
+## Remarks
+
 The rest of this library is a gate: a rule decides whether a field may be
 resolved. That is the wrong shape for a generated CRUD field. `notes(where:)`
 should not be denied outright because one row is off-limits — it should
@@ -40,6 +42,10 @@ Three things to be clear-eyed about before using it:
 
 - [OnDenyAll](../wiki/scoping.TypeAlias.OnDenyAll)
 - [Scopable](../wiki/scoping.TypeAlias.Scopable)
+
+## Variables
+
+- [OnDenyAll](../wiki/scoping.Variable.OnDenyAll)
 
 ## Functions
 

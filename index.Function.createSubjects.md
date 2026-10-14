@@ -4,14 +4,10 @@
 function createSubjects<TMap>(): <T>(map) => T;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:78](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/subjects.ts#L78)
+Defined in: [packages/graphql-casl/src/subjects.ts:82](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/subjects.ts#L82)
 
 Returns a helper that validates a subject-name const object against the keys
 of `TMap`.
-
-The object's keys must exactly cover the derived domain type names — TypeScript
-errors if any are missing or misspelled. Values equal keys so each entry can be
-used directly in CASL calls.
 
 ## Type Parameters
 
@@ -23,6 +19,8 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 
 ## Returns
 
+A function that returns the object it is given.
+
 \<`T`\>(`map`) => `T`
 
 ## Deprecated
@@ -32,6 +30,12 @@ with the schema on its own. This restates names `TMap` already carries, so
 every type added to the schema has to be listed here too — interfaces and
 unions included — before anything compiles again. It keeps working and is not
 scheduled for removal.
+
+## Remarks
+
+The object's keys must exactly cover the derived domain type names — TypeScript
+errors if any are missing or misspelled. Values equal keys so each entry can be
+used directly in CASL calls.
 
 ## Example
 

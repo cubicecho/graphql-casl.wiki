@@ -4,15 +4,10 @@
 function rule(check, options?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:364](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L364)
+Defined in: [packages/graphql-casl/src/rules.ts:461](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L461)
 
 Wraps a [Check](../wiki/index.TypeAlias.Check) into a [CheckableRule](../wiki/index.Interface.CheckableRule) — a rule usable directly in
 a `PermissionsMap` *and* as an operand of the combinators.
-
-The check runs before the resolver; a denial rejects and the resolver never
-runs. An error raised *inside* the check propagates unchanged rather than
-being converted into a denial, so a broken check is not silently mistaken for
-a legitimate `Forbidden`.
 
 ## Parameters
 
@@ -31,6 +26,15 @@ See [RuleOptions](../wiki/index.Interface.RuleOptions).
 ## Returns
 
 [`CheckableRule`](../wiki/index.Interface.CheckableRule)
+
+A checkable rule.
+
+## Remarks
+
+The check runs before the resolver; a denial rejects and the resolver never
+runs. An error raised *inside* the check propagates unchanged rather than
+being converted into a denial, so a broken check is not silently mistaken for
+a legitimate `Forbidden`.
 
 ## Example
 

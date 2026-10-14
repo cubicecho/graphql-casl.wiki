@@ -3,6 +3,8 @@
 The Apollo Server integration — the optional entry point,
 `@vantreeseba/graphql-casl/apollo`.
 
+## Remarks
+
 On Apollo Server the schema is wrapped up front with `applyPermissions`, so
 enforcement needs nothing from here. What `applyPermissions` cannot do is see
 the finished response — and under `onDeny: 'filter'` some denials can only be

@@ -4,10 +4,26 @@
 function subjectsOf<TMap>(): Subjects<TMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:46](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/subjects.ts#L46)
+Defined in: [packages/graphql-casl/src/subjects.ts:48](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/subjects.ts#L48)
 
 Returns a [Subjects](../wiki/index.TypeAlias.Subjects) namespace for `TMap` — autocompleted, typo-proof
 subject names, with nothing to declare.
+
+## Type Parameters
+
+### TMap
+
+`TMap` *extends* `Record`\<`string`, `object`\>
+
+The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
+
+## Returns
+
+[`Subjects`](../wiki/index.TypeAlias.Subjects)\<`TMap`\>
+
+A namespace mapping each subject name to itself.
+
+## Remarks
 
 The names live entirely in `TMap`, so there is no list to keep in step with
 the schema: adding a type to the schema makes `Subject.NewType` available on
@@ -24,20 +40,6 @@ name, so it cannot be enumerated: `Object.keys(Subject)` is `[]`, spreading it
 yields `{}`, and `JSON.stringify` gives `"{}"`. Property access is the only
 supported operation. Symbol properties read as `undefined` so the object still
 behaves normally when inspected, awaited, or coerced.
-
-## Type Parameters
-
-### TMap
-
-`TMap` *extends* `Record`\<`string`, `object`\>
-
-The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
-
-## Returns
-
-[`Subjects`](../wiki/index.TypeAlias.Subjects)\<`TMap`\>
-
-A namespace mapping each subject name to itself.
 
 ## Example
 

@@ -4,15 +4,11 @@
 function createGraphQLAbility<TSubjectMap>(): AbilityBuilder<GraphQLAbility<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:149](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/graphqlAbility.ts#L149)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:159](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/graphqlAbility.ts#L159)
 
 Creates a CASL `AbilityBuilder` typed against your [SubjectMap](../wiki/index.TypeAlias.SubjectMap), with
 `__typename` detection applied by `build()` (the mongo conditions matcher is
 built in).
-
-The returned builder's `can` / `cannot` type their conditions per subject (see
-[GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility)). Read `builder.rules` (or `ability.rules`) to persist
-the rules and later rehydrate them with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility).
 
 ## Type Parameters
 
@@ -27,6 +23,12 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 `AbilityBuilder`\<[`GraphQLAbility`](../wiki/index.TypeAlias.GraphQLAbility)\<`TSubjectMap`\>\>
 
 A typed `AbilityBuilder` whose `build()` wires the GraphQL defaults.
+
+## Remarks
+
+The returned builder's `can` / `cannot` type their conditions per subject (see
+[GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility)). Read `builder.rules` (or `ability.rules`) to persist
+the rules and later rehydrate them with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility).
 
 ## Example
 

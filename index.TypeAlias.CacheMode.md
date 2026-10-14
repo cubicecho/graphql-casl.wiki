@@ -1,12 +1,14 @@
 # Type Alias: CacheMode
 
 ```ts
-type CacheMode = "no_cache" | "contextual" | "strict";
+type CacheMode = typeof CacheMode[keyof typeof CacheMode];
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:176](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L176)
+Defined in: [packages/graphql-casl/src/rules.ts:226](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L226)
 
 How long one rule may reuse a check's answer.
+
+## Remarks
 
 The default is `'no_cache'`: a rule attached to a *type* runs once per field
 per object, so a 100-row list with 5 selected fields evaluates it 500 times.
@@ -27,3 +29,5 @@ A [CacheKey](../wiki/index.TypeAlias.CacheKey) function replaces `'strict'`'s ke
 Caching is per rule and per request: entries hang off the context object in a
 `WeakMap`, so they are unreachable once the request is. A context that is not
 an object cannot be a `WeakMap` key, so such a rule is simply never cached.
+
+The object names each mode: `cache: CacheMode.Contextual`.

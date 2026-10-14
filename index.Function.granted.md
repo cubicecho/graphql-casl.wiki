@@ -4,11 +4,27 @@
 function granted(scope): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/grants.ts:170](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/grants.ts#L170)
+Defined in: [packages/graphql-casl/src/grants.ts:197](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/grants.ts#L197)
 
 A [CheckableRule](../wiki/index.Interface.CheckableRule) that passes when the field's `parent` was
 [granted](../wiki/index.Function.grants) `scope` earlier in this request, and denies with
 `Forbidden` otherwise.
+
+## Parameters
+
+### scope
+
+`string`
+
+The scope name to look for.
+
+## Returns
+
+[`CheckableRule`](../wiki/index.Interface.CheckableRule)
+
+A checkable, synchronous rule.
+
+## Remarks
 
 The check is synchronous — a `WeakMap` lookup — so a field it guards resolves
 without a promise, and it needs no `cache`: it is already cheaper than a
@@ -24,15 +40,3 @@ one reached through a field that does not grant, or a root field's `parent`,
 which is no object at all — is denied. That is what makes it a *scope*
 rather than a bypass. Use `race` / `or` when the type is also reachable by
 paths that should authorize it themselves.
-
-## Parameters
-
-### scope
-
-`string`
-
-The scope name to look for.
-
-## Returns
-
-[`CheckableRule`](../wiki/index.Interface.CheckableRule)

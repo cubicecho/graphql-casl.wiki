@@ -4,12 +4,29 @@
 function or(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:186](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/combinators.ts#L186)
+Defined in: [packages/graphql-casl/src/combinators.ts:245](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/combinators.ts#L245)
 
-Passes when **any** operand passes. Operands are evaluated **in parallel**;
-when all of them fail the **last** operand's error is thrown, on the reasoning
-that the last branch is the most specific fallback and so the most useful
-thing to tell the caller.
+Passes when **any** operand passes.
+
+## Parameters
+
+### rules
+
+...[`Rule`](../wiki/index.TypeAlias.Rule)[]
+
+The operands; each must be checkable.
+
+## Returns
+
+[`CheckableRule`](../wiki/index.Interface.CheckableRule)
+
+A checkable rule.
+
+## Remarks
+
+Operands are evaluated **in parallel**; when all of them fail the **last**
+operand's error is thrown, on the reasoning that the last branch is the most
+specific fallback and so the most useful thing to tell the caller.
 
 An operand that **throws** counts as a failed operand rather than failing the
 whole rule, so a passing branch still carries the field. This matters for the
@@ -22,16 +39,6 @@ a throw fails the rule immediately.
 
 Use [race](../wiki/index.Function.race) to stop at the first operand that passes instead of always
 evaluating all of them.
-
-## Parameters
-
-### rules
-
-...[`Rule`](../wiki/index.TypeAlias.Rule)[]
-
-## Returns
-
-[`CheckableRule`](../wiki/index.Interface.CheckableRule)
 
 ## Example
 

@@ -4,14 +4,10 @@
 function chain(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:213](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/combinators.ts#L213)
+Defined in: [packages/graphql-casl/src/combinators.ts:277](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/combinators.ts#L277)
 
 Sequential [and](../wiki/index.Function.and): evaluates operands in order and stops at the first
-failure, throwing its error. Later operands are not evaluated at all.
-
-Prefer this over `and` when an operand is expensive — a database lookup, a
-call to an external policy decision point — and should be reached only after
-the cheap checks have passed.
+failure, throwing its error.
 
 ## Parameters
 
@@ -19,9 +15,21 @@ the cheap checks have passed.
 
 ...[`Rule`](../wiki/index.TypeAlias.Rule)[]
 
+The operands, in evaluation order.
+
 ## Returns
 
 [`CheckableRule`](../wiki/index.Interface.CheckableRule)
+
+A checkable rule.
+
+## Remarks
+
+Later operands are not evaluated at all.
+
+Prefer this over `and` when an operand is expensive — a database lookup, a
+call to an external policy decision point — and should be reached only after
+the cheap checks have passed.
 
 ## Example
 

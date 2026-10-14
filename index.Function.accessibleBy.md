@@ -11,16 +11,10 @@ function accessibleBy<TSubjectMap, K>(
   | null;
 ```
 
-Defined in: [packages/graphql-casl/src/accessibleBy.ts:152](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/accessibleBy.ts#L152)
+Defined in: [packages/graphql-casl/src/accessibleBy.ts:163](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/accessibleBy.ts#L163)
 
 The filter matching every row of `subject` the ability permits `action` on, or
 `null` when it permits none.
-
-`null` is a decision, not an absence: it means *deny all*, and the resolver
-should return an empty list without querying. Any other value — including
-`{}`, which means "no restriction" — is a filter to pass to the data layer.
-
-Field-level rules are ignored; this answers which *rows* are reachable.
 
 ### Type Parameters
 
@@ -60,6 +54,14 @@ The subject name to filter, e.g. `'Note'`.
   \| `null`
 
 The filter, or `null` if no row is accessible.
+
+### Remarks
+
+`null` is a decision, not an absence: it means *deny all*, and the resolver
+should return an empty list without querying. Any other value — including
+`{}`, which means "no restriction" — is a filter to pass to the data layer.
+
+Field-level rules are ignored; this answers which *rows* are reachable.
 
 ### Examples
 
@@ -106,7 +108,7 @@ function accessibleBy<TSubjectMap, K, TFilter>(
    adapter): TFilter | null;
 ```
 
-Defined in: [packages/graphql-casl/src/accessibleBy.ts:174](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/accessibleBy.ts#L174)
+Defined in: [packages/graphql-casl/src/accessibleBy.ts:182](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/accessibleBy.ts#L182)
 
 The filter matching every row of `subject` the ability permits `action` on,
 in the dialect `adapter` describes, or `null` when it permits none.

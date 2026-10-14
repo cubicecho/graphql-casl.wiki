@@ -4,9 +4,11 @@
 type RuleResult = boolean | string | Error;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:53](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L53)
+Defined in: [packages/graphql-casl/src/rules.ts:56](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L56)
 
 What a [Check](../wiki/index.TypeAlias.Check) may return.
+
+## Remarks
 
 `true` allows the field. `false` denies it with the default `Forbidden`
 error, a `string` denies it with that message, and an `Error` is thrown as-is

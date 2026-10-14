@@ -1,8 +1,10 @@
 # Interface: CheckableRule()
 
-Defined in: [packages/graphql-casl/src/rules.ts:83](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L83)
+Defined in: [packages/graphql-casl/src/rules.ts:88](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L88)
 
 A [Rule](../wiki/index.TypeAlias.Rule) that also exposes its decision as a standalone [Check](../wiki/index.TypeAlias.Check).
+
+## Remarks
 
 A plain `Rule` denies by *throwing*, and the only way to ask it for a verdict
 is to run it — which lets it call the resolver. A `CheckableRule` can be asked
@@ -27,19 +29,9 @@ CheckableRule(
 info): Promise<any>;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:83](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L83)
+Defined in: [packages/graphql-casl/src/rules.ts:88](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L88)
 
 A [Rule](../wiki/index.TypeAlias.Rule) that also exposes its decision as a standalone [Check](../wiki/index.TypeAlias.Check).
-
-A plain `Rule` denies by *throwing*, and the only way to ask it for a verdict
-is to run it — which lets it call the resolver. A `CheckableRule` can be asked
-without that side effect, so it can be an operand of `and` / `or` / `not` /
-`chain` / `race`.
-
-Both forms remain valid map entries. Rules built by [rule](../wiki/index.Function.rule), by
-`createCan`, and the [accept](../wiki/index.Variable.accept) / [deny](../wiki/index.Variable.deny) primitives are checkable;
-hand-written middleware and `createCan(...).onResult` rules are not, because
-they need the resolver to reach their decision.
 
 ## Parameters
 
@@ -67,6 +59,18 @@ they need the resolver to reach their decision.
 
 `Promise`\<`any`\>
 
+## Remarks
+
+A plain `Rule` denies by *throwing*, and the only way to ask it for a verdict
+is to run it — which lets it call the resolver. A `CheckableRule` can be asked
+without that side effect, so it can be an operand of `and` / `or` / `not` /
+`chain` / `race`.
+
+Both forms remain valid map entries. Rules built by [rule](../wiki/index.Function.rule), by
+`createCan`, and the [accept](../wiki/index.Variable.accept) / [deny](../wiki/index.Variable.deny) primitives are checkable;
+hand-written middleware and `createCan(...).onResult` rules are not, because
+they need the resolver to reach their decision.
+
 ## Properties
 
 ### check
@@ -75,7 +79,7 @@ they need the resolver to reach their decision.
 readonly check: Check;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:85](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L85)
+Defined in: [packages/graphql-casl/src/rules.ts:90](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L90)
 
 The decision, callable without running the resolver.
 
@@ -87,6 +91,6 @@ The decision, callable without running the resolver.
 readonly ruleName: string;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:87](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/rules.ts#L87)
+Defined in: [packages/graphql-casl/src/rules.ts:92](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/rules.ts#L92)
 
 A label used in combinator error messages. May be empty.

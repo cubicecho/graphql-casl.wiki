@@ -4,13 +4,36 @@
 function grants(inner, scope): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/grants.ts:118](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/grants.ts#L118)
+Defined in: [packages/graphql-casl/src/grants.ts:139](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/grants.ts#L139)
 
 Wraps a rule so that, when it passes and the resolver returns, what it
 returned is **granted** `scope` for the rest of the request — the object
-itself, or each object of a list. A child field guarded by
-[granted](../wiki/index.Function.granted)`(scope)` then passes on those objects without a check of its
-own.
+itself, or each object of a list.
+
+## Parameters
+
+### inner
+
+[`Rule`](../wiki/index.TypeAlias.Rule)
+
+The rule that authorizes the field. Its verdict is unchanged.
+
+### scope
+
+`string` \| readonly `string`[]
+
+The scope name, or a list of names, to grant.
+
+## Returns
+
+[`Rule`](../wiki/index.TypeAlias.Rule)
+
+A rule with `inner`'s verdict that also tags what the field returned.
+
+## Remarks
+
+A child field guarded by [granted](../wiki/index.Function.granted)`(scope)` then passes on those
+objects without a check of its own.
 
 ```ts
 Query: { posts: grants(canUser(Actions.read, Subject.Post), 'post') },
@@ -37,23 +60,3 @@ Any rule can be wrapped: one built by `rule()` or `createCan`, a combinator,
 plain [Rule](../wiki/index.TypeAlias.Rule), never a [CheckableRule](../wiki/index.Interface.CheckableRule): it decides by running the
 resolver, so it cannot be an operand of `and` / `or` / `not` / `chain` /
 `race`. Compose it with `wrap` instead, or combine the rule *inside* it.
-
-## Parameters
-
-### inner
-
-[`Rule`](../wiki/index.TypeAlias.Rule)
-
-The rule that authorizes the field. Its verdict is unchanged.
-
-### scope
-
-`string` \| readonly `string`[]
-
-The scope name, or a list of names, to grant.
-
-## Returns
-
-[`Rule`](../wiki/index.TypeAlias.Rule)
-
-A rule with `inner`'s verdict that also tags what the field returned.

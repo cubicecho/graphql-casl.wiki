@@ -1,8 +1,10 @@
 # Interface: LeafAdapter\<TFilter\>
 
-Defined in: [packages/graphql-casl/src/conditions.ts:112](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L112)
+Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L117)
 
 A dialect that controls the leaves as well as the skeleton.
+
+## Remarks
 
 Each comparison in a rule's conditions is delivered as one
 [LeafCondition](../wiki/index.Interface.LeafCondition); the walker handles dotted paths, multi-operator
@@ -27,7 +29,7 @@ can contain.
 optional rule?: undefined;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L117)
+Defined in: [packages/graphql-casl/src/conditions.ts:122](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L122)
 
 ## Methods
 
@@ -37,7 +39,7 @@ Defined in: [packages/graphql-casl/src/conditions.ts:117](https://github.com/cub
 and(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:75](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L75)
+Defined in: [packages/graphql-casl/src/conditions.ts:78](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L78)
 
 All of these must hold.
 
@@ -63,7 +65,7 @@ All of these must hold.
 everything(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:79](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L79)
+Defined in: [packages/graphql-casl/src/conditions.ts:82](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L82)
 
 The filter that matches every row — no restriction at all.
 
@@ -83,7 +85,7 @@ The filter that matches every row — no restriction at all.
 leaf(condition): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:114](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L114)
+Defined in: [packages/graphql-casl/src/conditions.ts:119](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L119)
 
 One comparison as a filter.
 
@@ -105,7 +107,7 @@ One comparison as a filter.
 not(filter): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:116](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L116)
+Defined in: [packages/graphql-casl/src/conditions.ts:121](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L121)
 
 Negation — used for `cannot` rules and for `$nor`.
 
@@ -127,7 +129,7 @@ Negation — used for `cannot` rules and for `$nor`.
 optional nothing(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:84](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L84)
+Defined in: [packages/graphql-casl/src/conditions.ts:87](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L87)
 
 The filter that matches no row. Optional, and only used by argument
 scoping's `onDenyAll: 'nothing'`.
@@ -148,7 +150,7 @@ scoping's `onDenyAll: 'nothing'`.
 or(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:77](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/conditions.ts#L77)
+Defined in: [packages/graphql-casl/src/conditions.ts:80](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/conditions.ts#L80)
 
 Any of these may hold.
 

@@ -8,17 +8,10 @@ function scopeArgs<TSubjectMap, K, TFilter>(
    options): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:118](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/scoping.ts#L118)
+Defined in: [packages/graphql-casl/src/scoping.ts:133](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/scoping.ts#L133)
 
 A rule that narrows a field's filter argument to the rows the caller may
 `action`, instead of allowing or denying the field outright.
-
-It is a plain [Rule](../wiki/index.TypeAlias.Rule), not a `CheckableRule`: it decides by rewriting
-arguments and calling the resolver, so it cannot be an operand of `and` /
-`or` / `not` / `chain` / `race`. Use `wrap` to put a gate in front of it —
-`wrap(isNotBanned, scopeArgs(...))` — or to stack it with `onResult`. Pair it
-with `fallbackRule` too: a scoped field is not an authenticated-only field,
-and scoping alone says nothing about the fields *around* it.
 
 ## Type Parameters
 
@@ -69,6 +62,17 @@ The dialect and where to put the filter. See [ScopeOptions](../wiki/scoping.Inte
 ## Returns
 
 [`Rule`](../wiki/index.TypeAlias.Rule)
+
+A rule; not checkable.
+
+## Remarks
+
+It is a plain [Rule](../wiki/index.TypeAlias.Rule), not a `CheckableRule`: it decides by rewriting
+arguments and calling the resolver, so it cannot be an operand of `and` /
+`or` / `not` / `chain` / `race`. Use `wrap` to put a gate in front of it —
+`wrap(isNotBanned, scopeArgs(...))` — or to stack it with `onResult`. Pair it
+with `fallbackRule` too: a scoped field is not an authenticated-only field,
+and scoping alone says nothing about the fields *around* it.
 
 ## Example
 

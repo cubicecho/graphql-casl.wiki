@@ -4,10 +4,42 @@
 function validateArgs<TSchema>(schema, options?): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:213](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L213)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:217](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L217)
 
 A rule that validates a field's arguments against a Standard Schema, and on
 success calls the resolver with the parsed output as its `args`.
+
+## Type Parameters
+
+### TSchema
+
+`TSchema` *extends* [`StandardSchemaV1`](../wiki/index.Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
+
+The Standard Schema. Its output type is what the
+resolver receives; [ValidatedArgs](../wiki/index.TypeAlias.ValidatedArgs) names it.
+
+## Parameters
+
+### schema
+
+`TSchema`
+
+Any object with a `~standard` property: a zod, valibot,
+arktype or yup schema, or a hand-written one.
+
+### options?
+
+[`ValidateArgsOptions`](../wiki/index.Interface.ValidateArgsOptions)
+
+See [ValidateArgsOptions](../wiki/index.Interface.ValidateArgsOptions).
+
+## Returns
+
+[`Rule`](../wiki/index.TypeAlias.Rule)
+
+A rule; not checkable.
+
+## Remarks
 
 GraphQL's own input coercion checks *shape* — the right scalars in the right
 places. It has nothing to say about a title that is blank, an end date before
@@ -45,34 +77,6 @@ The schema's output is what the resolver gets, so a transform that changes a
 value's *type* — a string to a `Date`, say — hands the resolver something the
 SDL never promised. That is often the point; just make sure the resolver
 expects it.
-
-## Type Parameters
-
-### TSchema
-
-`TSchema` *extends* [`StandardSchemaV1`](../wiki/index.Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
-
-The Standard Schema. Its output type is what the
-resolver receives; [ValidatedArgs](../wiki/index.TypeAlias.ValidatedArgs) names it.
-
-## Parameters
-
-### schema
-
-`TSchema`
-
-Any object with a `~standard` property: a zod, valibot,
-arktype or yup schema, or a hand-written one.
-
-### options?
-
-[`ValidateArgsOptions`](../wiki/index.Interface.ValidateArgsOptions)
-
-See [ValidateArgsOptions](../wiki/index.Interface.ValidateArgsOptions).
-
-## Returns
-
-[`Rule`](../wiki/index.TypeAlias.Rule)
 
 ## Example
 

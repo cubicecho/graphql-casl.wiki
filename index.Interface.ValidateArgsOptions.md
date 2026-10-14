@@ -1,6 +1,6 @@
 # Interface: ValidateArgsOptions
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:134](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L134)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:132](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L132)
 
 Options for [validateArgs](../wiki/index.Function.validateArgs).
 
@@ -12,11 +12,15 @@ Options for [validateArgs](../wiki/index.Function.validateArgs).
 optional replace?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:145](https://github.com/cubicecho/graphql-casl/blob/7292fe429cf850d0e6b2c279543329971bcc01b5/packages/graphql-casl/src/validateArgs.ts#L145)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:146](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L146)
 
 Whether the resolver receives the schema's parsed output in place of the
-raw arguments. Defaults to `true`, which is the point of a Standard Schema
-— defaults, coercion and transforms reach the resolver.
+raw arguments.
+
+#### Remarks
+
+Defaults to `true`, which is the point of a Standard Schema — defaults,
+coercion and transforms reach the resolver.
 
 `false` validates only: the arguments the resolver sees are exactly the
 ones GraphQL coerced, and the schema's output is discarded. Use it when a
