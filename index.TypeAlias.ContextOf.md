@@ -4,7 +4,7 @@
 type ContextOf<TResolverField> = TResolverField extends (parent, args, context, ...rest) => unknown ? TContext : unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/schemaTypes.ts:93](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/schemaTypes.ts#L93)
+Defined in: [packages/graphql-casl/src/schemaTypes.ts:95](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/schemaTypes.ts#L95)
 
 Extracts the context type from a generated resolver field.
 

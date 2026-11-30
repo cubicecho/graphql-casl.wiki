@@ -4,7 +4,7 @@
 type InferOutput<Schema> = NonNullable<Schema["~standard"]["types"]>["output"];
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:88](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/validateArgs.ts#L88)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:88](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L88)
 
 Infers the output type of a Standard Schema.
 

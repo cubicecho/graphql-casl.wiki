@@ -4,7 +4,7 @@
 type RequireCanOnResult<TSubjectMap> = <K, TResult, TParent>(action, subject, getSubjectData?) => Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:324](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/createCan.ts#L324)
+Defined in: [packages/graphql-casl/src/createCan.ts:324](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/createCan.ts#L324)
 
 Builds a rule that runs the resolver first and authorizes what it returned.
 

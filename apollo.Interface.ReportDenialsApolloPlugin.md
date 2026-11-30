@@ -1,6 +1,6 @@
 # Interface: ReportDenialsApolloPlugin
 
-Defined in: [packages/graphql-casl/src/apollo.ts:51](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/apollo.ts#L51)
+Defined in: [packages/graphql-casl/src/apollo.ts:51](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/apollo.ts#L51)
 
 The slice of Apollo Server's `ApolloServerPlugin` that
 [reportDenialsPlugin](../wiki/apollo.Function.reportDenialsPlugin) implements. Structurally compatible with the real
@@ -17,7 +17,7 @@ requestDidStart(requestContext): Promise<{
 }>;
 ```
 
-Defined in: [packages/graphql-casl/src/apollo.ts:52](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/apollo.ts#L52)
+Defined in: [packages/graphql-casl/src/apollo.ts:52](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/apollo.ts#L52)
 
 #### Parameters
 

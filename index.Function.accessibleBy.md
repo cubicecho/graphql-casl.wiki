@@ -11,7 +11,7 @@ function accessibleBy<TSubjectMap, K>(
   | null;
 ```
 
-Defined in: [packages/graphql-casl/src/accessibleBy.ts:163](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/accessibleBy.ts#L163)
+Defined in: [packages/graphql-casl/src/accessibleBy.ts:163](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/accessibleBy.ts#L163)
 
 The filter matching every row of `subject` the ability permits `action` on, or
 `null` when it permits none.
@@ -108,7 +108,7 @@ function accessibleBy<TSubjectMap, K, TFilter>(
    adapter): TFilter | null;
 ```
 
-Defined in: [packages/graphql-casl/src/accessibleBy.ts:182](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/accessibleBy.ts#L182)
+Defined in: [packages/graphql-casl/src/accessibleBy.ts:182](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/accessibleBy.ts#L182)
 
 The filter matching every row of `subject` the ability permits `action` on,
 in the dialect `adapter` describes, or `null` when it permits none.

@@ -7,7 +7,7 @@ function validateGraphQLRules(
    options?): void;
 ```
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:165](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/validateGraphQLRules.ts#L165)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:165](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateGraphQLRules.ts#L165)
 
 Checks stored [GraphQLRule](../wiki/index.TypeAlias.GraphQLRule)s against a schema and throws
 [PermissionsError](../wiki/index.Class.PermissionsError) if any of them could not do what it says.
