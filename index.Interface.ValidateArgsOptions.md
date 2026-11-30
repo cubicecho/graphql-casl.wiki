@@ -1,6 +1,6 @@
 # Interface: ValidateArgsOptions
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:132](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L132)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:132](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/validateArgs.ts#L132)
 
 Options for [validateArgs](../wiki/index.Function.validateArgs).
 
@@ -12,7 +12,7 @@ Options for [validateArgs](../wiki/index.Function.validateArgs).
 optional replace?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:146](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/validateArgs.ts#L146)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:146](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/validateArgs.ts#L146)
 
 Whether the resolver receives the schema's parsed output in place of the
 raw arguments.

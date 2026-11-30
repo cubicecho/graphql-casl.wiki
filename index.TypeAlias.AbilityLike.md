@@ -6,7 +6,7 @@ type AbilityLike = {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:55](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/ability.ts#L55)
+Defined in: [packages/graphql-casl/src/ability.ts:55](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/ability.ts#L55)
 
 Minimal structural type for anything with a CASL-style `can` method — what
 the rule layer needs to check an action against a subject.
@@ -32,7 +32,7 @@ can(
    field?): boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:57](https://github.com/cubicecho/graphql-casl/blob/a6216e1842c40c2642bf4f5a20cdbeb46aa8655e/packages/graphql-casl/src/ability.ts#L57)
+Defined in: [packages/graphql-casl/src/ability.ts:57](https://github.com/cubicecho/graphql-casl/blob/20c235410c326cc3fc5824539e4d743630e841ea/packages/graphql-casl/src/ability.ts#L57)
 
 #### Parameters
 
