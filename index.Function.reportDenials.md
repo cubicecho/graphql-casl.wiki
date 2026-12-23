@@ -4,7 +4,7 @@
 function reportDenials<TResult>(context, result): TResult;
 ```
 
-Defined in: [packages/graphql-casl/src/denials.ts:180](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/denials.ts#L180)
+Defined in: [packages/graphql-casl/src/denials.ts:180](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/denials.ts#L180)
 
 Merges the denials `onDeny: 'filter'` recorded for a request into its
 execution result — the ones the response could not carry through the denied

@@ -1,6 +1,6 @@
 # Interface: ApplyPermissionsOptions
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:62](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L62)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:62](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L62)
 
 Options for [applyPermissions](../wiki/index.Function.applyPermissions).
 
@@ -12,7 +12,7 @@ Options for [applyPermissions](../wiki/index.Function.applyPermissions).
 optional allowExternalErrors?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:119](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L119)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:119](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L119)
 
 Whether an error thrown by the *resolver* of a permitted field reaches the
 client unchanged.
@@ -41,7 +41,7 @@ default.
 optional debug?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:135](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L135)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:135](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L135)
 
 Whether an error raised *inside a rule* is rethrown untouched.
 
@@ -65,7 +65,7 @@ Note this only bypasses `fallbackError`; the rule still denied the field.
 optional disabled?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:277](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L277)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:277](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L277)
 
 Switches enforcement off while keeping validation on.
 
@@ -93,7 +93,7 @@ to say so.
 optional fallbackError?: FallbackError;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:98](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L98)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:98](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L98)
 
 Replaces the error thrown by a denial that did not name its own.
 
@@ -124,7 +124,7 @@ fallbackError: (_err, _parent, _args, _ctx, info) =>
 optional fallbackRule?: Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:76](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L76)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:76](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L76)
 
 Rule for every field no map entry covers — the deny-by-default switch.
 
@@ -147,7 +147,7 @@ overrides it.
 optional inPlace?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:238](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L238)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:238](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L238)
 
 Whether to guard the schema you passed in, instead of a guarded copy.
 
@@ -186,7 +186,7 @@ Ignored by `resolvePermissions` and the envelop plugin, which apply nothing.
 optional maskDenials?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:207](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L207)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:207](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L207)
 
 Shorthand for `onDeny: 'mask'`, from before [onDeny](../wiki/#ondeny) existed. Setting
 the two to different things is rejected.
@@ -199,7 +199,7 @@ the two to different things is rejected.
 optional onDeny?: DenialMode;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:182](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L182)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:182](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L182)
 
 What a denied field does.
 
@@ -254,7 +254,7 @@ choice for new code and becomes the default in 2.0 — or today, under
 optional report?: DenialReport;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:201](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L201)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:201](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L201)
 
 Where a filtered denial is reported.
 
@@ -281,7 +281,7 @@ rejected alongside any other mode.
 optional strict?: boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:257](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/applyPermissions.ts#L257)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:257](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L257)
 
 The defaults planned for 2.0, today: `onDeny: 'filter'` and
 `allowExternalErrors: false`.

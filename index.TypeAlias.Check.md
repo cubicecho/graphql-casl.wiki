@@ -6,7 +6,7 @@ type Check = (parent, args, context, info) =>
 | Promise<RuleResult>;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:66](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/rules.ts#L66)
+Defined in: [packages/graphql-casl/src/rules.ts:66](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L66)
 
 The predicate behind a [CheckableRule](../wiki/index.Interface.CheckableRule): the standard resolver arguments
 *without* `resolve`, answering "may this field be resolved?".
