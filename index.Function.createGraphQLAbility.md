@@ -4,7 +4,7 @@
 function createGraphQLAbility<TSubjectMap>(): AbilityBuilder<GraphQLAbility<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:159](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/graphqlAbility.ts#L159)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:159](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/graphqlAbility.ts#L159)
 
 Creates a CASL `AbilityBuilder` typed against your [SubjectMap](../wiki/index.TypeAlias.SubjectMap), with
 `__typename` detection applied by `build()` (the mongo conditions matcher is

@@ -1,6 +1,6 @@
 # Interface: Props\<Input, Output\>
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:34](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L34)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:34](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L34)
 
 The Standard Schema properties interface.
 
@@ -22,7 +22,7 @@ The Standard Schema properties interface.
 readonly optional types?: Types<Input, Output>;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:42](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L42)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:42](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L42)
 
 Inferred types associated with the schema.
 
@@ -36,7 +36,7 @@ readonly validate: (value) =>
 | Promise<Result<Output>>;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:40](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L40)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:40](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L40)
 
 Validates unknown input values.
 
@@ -59,7 +59,7 @@ Validates unknown input values.
 readonly vendor: string;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:38](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L38)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:38](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L38)
 
 The vendor name of the schema library.
 
@@ -71,6 +71,6 @@ The vendor name of the schema library.
 readonly version: 1;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:36](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L36)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:36](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L36)
 
 The version number of the standard.

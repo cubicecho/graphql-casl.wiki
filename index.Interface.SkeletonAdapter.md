@@ -1,6 +1,6 @@
 # Interface: SkeletonAdapter\<TFilter\>
 
-Defined in: [packages/graphql-casl/src/conditions.ts:99](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L99)
+Defined in: [packages/graphql-casl/src/conditions.ts:99](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L99)
 
 A dialect that controls the boolean skeleton and passes conditions through
 verbatim.
@@ -29,7 +29,7 @@ target dialect spells its comparisons differently.
 optional leaf?: undefined;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:105](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L105)
+Defined in: [packages/graphql-casl/src/conditions.ts:105](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L105)
 
 ## Methods
 
@@ -39,7 +39,7 @@ Defined in: [packages/graphql-casl/src/conditions.ts:105](https://github.com/cub
 and(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:78](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L78)
+Defined in: [packages/graphql-casl/src/conditions.ts:78](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L78)
 
 All of these must hold.
 
@@ -65,7 +65,7 @@ All of these must hold.
 everything(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:82](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L82)
+Defined in: [packages/graphql-casl/src/conditions.ts:82](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L82)
 
 The filter that matches every row — no restriction at all.
 
@@ -85,7 +85,7 @@ The filter that matches every row — no restriction at all.
 optional nothing(): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:87](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L87)
+Defined in: [packages/graphql-casl/src/conditions.ts:87](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L87)
 
 The filter that matches no row. Optional, and only used by argument
 scoping's `onDenyAll: 'nothing'`.
@@ -106,7 +106,7 @@ scoping's `onDenyAll: 'nothing'`.
 or(filters): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:80](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L80)
+Defined in: [packages/graphql-casl/src/conditions.ts:80](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L80)
 
 Any of these may hold.
 
@@ -132,7 +132,7 @@ Any of these may hold.
 rule(conditions, inverted): TFilter;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:104](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/conditions.ts#L104)
+Defined in: [packages/graphql-casl/src/conditions.ts:104](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/conditions.ts#L104)
 
 One rule's conditions as a filter. An `inverted` rule (`cannot`) must come
 back **negated** — it is a restriction, not a permission.

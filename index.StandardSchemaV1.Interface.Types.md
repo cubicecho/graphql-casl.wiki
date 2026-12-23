@@ -1,6 +1,6 @@
 # Interface: Types\<Input, Output\>
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:77](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L77)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:77](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L77)
 
 The Standard Schema types interface.
 
@@ -22,7 +22,7 @@ The Standard Schema types interface.
 readonly input: Input;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:79](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L79)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:79](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L79)
 
 The input type of the schema.
 
@@ -34,6 +34,6 @@ The input type of the schema.
 readonly output: Output;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:81](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/validateArgs.ts#L81)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:81](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/validateArgs.ts#L81)
 
 The output type of the schema.

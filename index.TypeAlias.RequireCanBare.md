@@ -4,7 +4,7 @@
 type RequireCanBare<TSubjectMap> = <K>(action, subject, getSubjectData?, options?) => CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:343](https://github.com/cubicecho/graphql-casl/blob/65986115dd8e28ef72fa584513b19f78421884c6/packages/graphql-casl/src/createCan.ts#L343)
+Defined in: [packages/graphql-casl/src/createCan.ts:343](https://github.com/cubicecho/graphql-casl/blob/04ac36159db98db641cbb4b212c79bf5b809e961/packages/graphql-casl/src/createCan.ts#L343)
 
 The rule builder returned by [createCan](../wiki/index.Function.createCan) when no `buildSubject` tagger is
 provided. Only bare-subject checks are possible: `getSubjectData` is omitted
