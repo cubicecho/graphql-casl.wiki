@@ -4,7 +4,7 @@
 function useGraphQLCasl<TResolvers, TContext>(options): Plugin<TContext>;
 ```
 
-Defined in: [packages/graphql-casl/src/envelop.ts:91](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/envelop.ts#L91)
+Defined in: [packages/graphql-casl/src/envelop.ts:76](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/envelop.ts#L76)
 
 An envelop plugin that enforces a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap).
 
@@ -38,18 +38,13 @@ The envelop plugin.
 
 ## Throws
 
-`PermissionsError` if the map does not line up with the schema.
+`PermissionsError` If the options contradict each other.
 
 ## Remarks
 
-The map is validated against the schema as soon as envelop provides one, so a
-map naming a type or field the schema does not have throws a `PermissionsError`
-at that point rather than mid-query. A schema swapped at runtime is
-re-validated and re-resolved.
-
-Introspection is never guarded, and a field with no resolver of its own is
-guarded too — the default resolver is wrapped like any other, which is what
-makes a `canUser.fields(...)` rule on a plain object type work here.
+The map is validated when envelop provides a schema, and again when one is swapped in; a stale map
+throws a `PermissionsError` there. A field with no resolver of its own is guarded too. Filtered denials
+are merged into the result, so there is no [reportDenials](../wiki/index.Function.reportDenials) call to add.
 
 ## Example
 

@@ -4,7 +4,7 @@
 function or(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:245](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/combinators.ts#L245)
+Defined in: [packages/graphql-casl/src/combinators.ts:213](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/combinators.ts#L213)
 
 Passes when **any** operand passes.
 
@@ -22,23 +22,15 @@ The operands; each must be checkable.
 
 A checkable rule.
 
+## Throws
+
+If there are no operands, or one is not checkable.
+
 ## Remarks
 
-Operands are evaluated **in parallel**; when all of them fail the **last**
-operand's error is thrown, on the reasoning that the last branch is the most
-specific fallback and so the most useful thing to tell the caller.
-
-An operand that **throws** counts as a failed operand rather than failing the
-whole rule, so a passing branch still carries the field. This matters for the
-common shape `or(isRoot, hasRole('ADMIN'))`, where `hasRole` reads `ctx.user`
-and throws for a caller that has none: the broken branch loses, `isRoot` wins.
-If *no* operand passes and one of them threw, that error is rethrown unchanged
-in preference to any denial — a rule that broke is an outage to report, not an
-access decision. [and](../wiki/index.Function.and), [chain](../wiki/index.Function.chain) and [not](../wiki/index.Function.not) stay strict, where
-a throw fails the rule immediately.
-
-Use [race](../wiki/index.Function.race) to stop at the first operand that passes instead of always
-evaluating all of them.
+Operands are evaluated **in parallel**, and when all of them fail the **last** operand's error is
+thrown. One that **throws** counts as failed, so another can still carry the field; if none passes,
+that error is rethrown unchanged. Use [race](../wiki/index.Function.race) to stop at the first operand that passes.
 
 ## Example
 

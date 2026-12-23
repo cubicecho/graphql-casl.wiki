@@ -7,10 +7,9 @@ function validateGraphQLRules(
    options?): void;
 ```
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:165](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateGraphQLRules.ts#L165)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:134](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateGraphQLRules.ts#L134)
 
-Checks stored [GraphQLRule](../wiki/index.TypeAlias.GraphQLRule)s against a schema and throws
-[PermissionsError](../wiki/index.Class.PermissionsError) if any of them could not do what it says.
+Checks stored [GraphQLRule](../wiki/index.TypeAlias.GraphQLRule)s against a schema.
 
 ## Parameters
 
@@ -24,13 +23,13 @@ The schema the rules are checked against.
 
 readonly `unknown`[]
 
-The stored rules, as loaded — typing is deliberately loose.
+The stored rules, as loaded.
 
 ### options?
 
 [`ValidateGraphQLRulesOptions`](../wiki/index.Interface.ValidateGraphQLRulesOptions)
 
-See [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOptions).
+The [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOptions).
 
 ## Returns
 
@@ -38,35 +37,12 @@ See [ValidateGraphQLRulesOptions](../wiki/index.Interface.ValidateGraphQLRulesOp
 
 ## Throws
 
-[PermissionsError](../wiki/index.Class.PermissionsError) Aggregating *every* problem, not just the first.
+[PermissionsError](../wiki/index.Class.PermissionsError) If any rule could not do what it says; it lists *every* problem.
 
 ## Remarks
 
-`buildGraphQLAbility` accepts whatever it is given, and CASL evaluates rules
-lazily, so a stale rule is not an error — it is a rule that silently never
-grants. That is the wrong failure mode for rows edited outside the type
-system, which is what DB-backed rules are. Call this on the rows before (or
-after) rehydrating them, ideally at startup and in a test.
-
-Checked, per rule:
-- the shape: an object with a string (or string array) `action` and `subject`,
-  a boolean `inverted` and a string `reason` if present;
-- `action` is one of [Actions](../wiki/index.Variable.Actions);
-- `subject` is `'all'` or an object type in the schema — not a root operation
-  type, an interface or a union (subjects are detected by `__typename`, which
-  is always a concrete type, so a rule on an interface never matches);
-- each of `fields` is a field of the subject (`*` patterns are let through);
-- `conditions` uses only operators CASL's matcher knows, does not mix
-  operators with plain keys, and — by default — names only fields of the
-  subject, following dotted paths through object-typed fields. See
-  [ValidateGraphQLRulesOptions.conditionFields](../wiki/index.Interface.ValidateGraphQLRulesOptions#conditionfields) to relax that last check
-  when subjects are database models rather than GraphQL types, and
-  [ValidateGraphQLRulesOptions.operators](../wiki/index.Interface.ValidateGraphQLRulesOptions#operators) to tighten the first when a
-  leaf adapter folds the rules into a query filter.
-
-Every problem is reported at once, labelled by the rule's index in the array.
-Condition *values* are not checked against field types; CASL compares them
-structurally at check time.
+Per rule it checks the shape, the action, the subject, the `fields`, and the operators and field names
+in `conditions`. Condition *values* are not checked. Call it where the rules are loaded, and in a test.
 
 ## Example
 

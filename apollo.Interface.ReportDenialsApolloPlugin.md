@@ -1,11 +1,12 @@
 # Interface: ReportDenialsApolloPlugin
 
-Defined in: [packages/graphql-casl/src/apollo.ts:51](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/apollo.ts#L51)
+Defined in: [packages/graphql-casl/src/apollo.ts:43](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/apollo.ts#L43)
 
-The slice of Apollo Server's `ApolloServerPlugin` that
-[reportDenialsPlugin](../wiki/apollo.Function.reportDenialsPlugin) implements. Structurally compatible with the real
-interface — every hook Apollo defines is optional — so the returned object
-goes straight into `plugins` without a type from `@apollo/server`.
+The slice of Apollo Server's `ApolloServerPlugin` that [reportDenialsPlugin](../wiki/apollo.Function.reportDenialsPlugin) implements.
+
+## Remarks
+
+Every hook Apollo defines is optional, so the object goes into `plugins` as it is.
 
 ## Methods
 
@@ -17,7 +18,7 @@ requestDidStart(requestContext): Promise<{
 }>;
 ```
 
-Defined in: [packages/graphql-casl/src/apollo.ts:52](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/apollo.ts#L52)
+Defined in: [packages/graphql-casl/src/apollo.ts:44](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/apollo.ts#L44)
 
 #### Parameters
 

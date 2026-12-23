@@ -4,17 +4,17 @@
 function validatePermissions<TResolvers>(schema, permissions): void;
 ```
 
-Defined in: [packages/graphql-casl/src/mapValidation.ts:462](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/mapValidation.ts#L462)
+Defined in: [packages/graphql-casl/src/mapValidation.ts:440](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/mapValidation.ts#L440)
 
-Checks a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema and throws
-[PermissionsError](../wiki/index.Class.PermissionsError) if anything in it is stale — without building any
-middleware.
+Checks a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema without building any middleware.
 
 ## Type Parameters
 
 ### TResolvers
 
 `TResolvers` = [`AnyResolvers`](../wiki/index.TypeAlias.AnyResolvers)
+
+Your generated `Resolvers` type.
 
 ## Parameters
 
@@ -36,19 +36,12 @@ The map to check.
 
 ## Throws
 
-[PermissionsError](../wiki/index.Class.PermissionsError) Aggregating *every* problem, not just the first.
+[PermissionsError](../wiki/index.Class.PermissionsError) If anything in the map is stale; it lists *every* problem.
 
 ## Remarks
 
-This is the cheap half of [applyPermissions](../wiki/index.Function.applyPermissions). That function validates
-*and* wraps a resolver for every guarded field, which is O(fields) and, with a
-`fallbackRule` set, means every field in the schema. The wrapping dominates by
-orders of magnitude: on a 4,400-type / 35,200-field generated CRUD schema,
-`applyPermissions` takes ~1.6s and this takes ~8ms. Validation is the half a
-test actually wants.
-
-The check is the same one `applyPermissions` runs, so a map that passes here
-passes there.
+It runs the check [applyPermissions](../wiki/index.Function.applyPermissions) runs, so a map that passes here passes there. It wraps no
+resolver, which makes it much cheaper on a big schema.
 
 ## Example
 

@@ -7,10 +7,10 @@ const DenialReport: {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/denials.ts:50](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/denials.ts#L50)
+Defined in: [packages/graphql-casl/src/denials.ts:37](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/denials.ts#L37)
 
-Where a filtered denial is reported — see [ApplyPermissionsOptions.report](../wiki/index.Interface.ApplyPermissionsOptions#report).
-The object names each place: `report: DenialReport.Extensions`.
+Where a filtered denial is reported: `DenialReport.Extensions` is `'extensions'`. See
+[ApplyPermissionsOptions.report](../wiki/index.Interface.ApplyPermissionsOptions#report).
 
 ## Type Declaration
 

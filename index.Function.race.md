@@ -4,10 +4,9 @@
 function race(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:323](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/combinators.ts#L323)
+Defined in: [packages/graphql-casl/src/combinators.ts:279](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/combinators.ts#L279)
 
-Sequential [or](../wiki/index.Function.or): evaluates operands in order and stops at the first one
-that passes.
+Sequential [or](../wiki/index.Function.or): evaluates operands in order and stops at the first one that passes.
 
 ## Parameters
 
@@ -23,15 +22,14 @@ The operands, in evaluation order.
 
 A checkable rule.
 
+## Throws
+
+If there are no operands, or one is not checkable.
+
 ## Remarks
 
-When all of them fail, the last operand's error is thrown.
-
-Put the cheap or common case first — a passing first operand means the rest
-never run.
-
-Like [or](../wiki/index.Function.or), an operand that **throws** counts as a failed operand and the
-next one still runs; the error is rethrown only if no operand passes.
+When all of them fail, the last operand's error is thrown. One that **throws** counts as failed and
+the next still runs; its error is rethrown only if no operand passes.
 
 ## Example
 

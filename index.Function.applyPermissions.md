@@ -7,7 +7,7 @@ function applyPermissions<TResolvers>(
    options?): GraphQLSchema;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:540](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L540)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:388](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/applyPermissions.ts#L388)
 
 Applies a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) to an executable schema via `graphql-middleware`.
 
@@ -37,50 +37,23 @@ The permissions map to enforce.
 
 [`ApplyPermissionsOptions`](../wiki/index.Interface.ApplyPermissionsOptions)
 
-Optional [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions).
+The [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions).
 
 ## Returns
 
 `GraphQLSchema`
 
-The schema wrapped with the permission middleware — or, with
-`inPlace`, the same schema, now guarded.
+A guarded copy of the schema, or the same schema with `inPlace` or `disabled`.
 
 ## Throws
 
-[PermissionsError](../wiki/index.Class.PermissionsError) if the map does not line up with the schema.
+[PermissionsError](../wiki/index.Class.PermissionsError) If the map does not line up with the schema, or the options contradict each other.
 
 ## Remarks
 
-The map is validated against the schema first: unknown types and fields,
-non-function rules, and entries that would be silently inert (introspection
-types, a named field on a union) all raise a [PermissionsError](../wiki/index.Class.PermissionsError) listing
-every problem at once. This catches what `PermissionsMap`'s compile-time keys
-cannot — rules loaded from a database, built in plain JavaScript, or written
-against a schema that has since drifted.
-
-An entry keyed on an interface guards that field on every type implementing
-it, and a `'*'` entry on a union guards every field of every member; an
-implementor's own entry overrides either. Two interfaces that both cover a
-field of one implementor are ambiguous and rejected until the implementor
-chooses — see [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) for the precedence table.
-
-Types not named in the map are left unguarded — the map is a whitelist of what
-to guard, not a schema-coverage guarantee. Pass
-[ApplyPermissionsOptions.fallbackRule](../wiki/index.Interface.ApplyPermissionsOptions#fallbackrule) to invert that.
-
-This is also where the error-control options apply, since they have to wrap
-every guarded field: [ApplyPermissionsOptions.fallbackError](../wiki/index.Interface.ApplyPermissionsOptions#fallbackerror) replaces the
-generic denial error, [ApplyPermissionsOptions.allowExternalErrors](../wiki/index.Interface.ApplyPermissionsOptions#allowexternalerrors)
-governs whether resolver errors reach the client, and
-[ApplyPermissionsOptions.debug](../wiki/index.Interface.ApplyPermissionsOptions#debug) surfaces a rule's own failures instead of
-reporting them as denials, and [ApplyPermissionsOptions.onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny) filters
-or masks a denied field rather than raising an error.
-
-The returned schema is a guarded *copy* built by `graphql-middleware`. That
-rebuild is where all the time goes on a big schema;
-[ApplyPermissionsOptions.inPlace](../wiki/index.Interface.ApplyPermissionsOptions#inplace) guards the schema you passed instead
-and skips it.
+The map is validated against the schema first, and every problem is listed in one error. Types and
+fields it does not name are left unguarded unless [ApplyPermissionsOptions.fallbackRule](../wiki/index.Interface.ApplyPermissionsOptions#fallbackrule) is set.
+See [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) for which entry guards a field when several match.
 
 ## Example
 

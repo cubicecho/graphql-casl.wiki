@@ -6,20 +6,14 @@ type AbilityLike = {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:55](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/ability.ts#L55)
+Defined in: [packages/graphql-casl/src/ability.ts:41](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/ability.ts#L41)
 
-Minimal structural type for anything with a CASL-style `can` method — what
-the rule layer needs to check an action against a subject.
+Anything with a CASL-style `can` method, which is all the rule layer needs to check an action.
 
 ## Remarks
 
-A typed [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility) satisfies it; the method shape keeps
-type-checking for consumers who annotate their ability with this type, unlike
-a `(...args: any[])` shim.
-
-The optional third argument is CASL's field-level check
-(`can('read', user, 'email')`), which `createCan(...).fields` uses to decide a
-whole type's fields from the ability alone.
+A typed [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility) satisfies it. The optional third argument is CASL's field-level check,
+which `createCan(...).fields` uses.
 
 ## Methods
 
@@ -32,7 +26,7 @@ can(
    field?): boolean;
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:57](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/ability.ts#L57)
+Defined in: [packages/graphql-casl/src/ability.ts:43](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/ability.ts#L43)
 
 #### Parameters
 

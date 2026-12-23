@@ -4,11 +4,10 @@
 function granted(scope): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/grants.ts:197](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/grants.ts#L197)
+Defined in: [packages/graphql-casl/src/grants.ts:153](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/grants.ts#L153)
 
-A [CheckableRule](../wiki/index.Interface.CheckableRule) that passes when the field's `parent` was
-[granted](../wiki/index.Function.grants) `scope` earlier in this request, and denies with
-`Forbidden` otherwise.
+A rule that passes when the field's `parent` was [granted](../wiki/index.Function.grants) `scope` earlier in this
+request, and denies with `Forbidden` otherwise.
 
 ## Parameters
 
@@ -24,19 +23,17 @@ The scope name to look for.
 
 A checkable, synchronous rule.
 
+## Throws
+
+If `scope` is not a non-empty string.
+
 ## Remarks
 
-The check is synchronous — a `WeakMap` lookup — so a field it guards resolves
-without a promise, and it needs no `cache`: it is already cheaper than a
-cache hit. Put it first in a `race` so the fallback check only runs for rows
-that arrived some other way:
+Put it first in a `race`, so the check behind it runs only for objects that arrived another way. On its
+own it denies every object that no granting field returned. It needs no `cache`.
+
+## Example
 
 ```ts
 Post: race(granted('post'), canUser.fields(Actions.read, Subject.Post)),
 ```
-
-On its own it is deny-by-default: a `Post` that no granting field returned —
-one reached through a field that does not grant, or a root field's `parent`,
-which is no object at all — is denied. That is what makes it a *scope*
-rather than a bypass. Use `race` / `or` when the type is also reachable by
-paths that should authorize it themselves.

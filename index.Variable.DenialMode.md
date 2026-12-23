@@ -8,11 +8,9 @@ const DenialMode: {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/denials.ts:43](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/denials.ts#L43)
+Defined in: [packages/graphql-casl/src/denials.ts:30](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/denials.ts#L30)
 
-What a denied field does — see [ApplyPermissionsOptions.onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny). The
-object names each mode, so `onDeny: DenialMode.Filter` reads the same as
-`onDeny: 'filter'`.
+What a denied field does: `DenialMode.Filter` is `'filter'`. See [ApplyPermissionsOptions.onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny).
 
 ## Type Declaration
 

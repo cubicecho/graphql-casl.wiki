@@ -8,10 +8,9 @@ function scopeArgs<TSubjectMap, K, TFilter>(
    options): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:133](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L133)
+Defined in: [packages/graphql-casl/src/scoping.ts:96](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L96)
 
-A rule that narrows a field's filter argument to the rows the caller may
-`action`, instead of allowing or denying the field outright.
+A rule that narrows a field's filter argument to the rows the caller may `action`.
 
 ## Type Parameters
 
@@ -37,9 +36,7 @@ The dialect's filter type.
 
 [`Scopable`](../wiki/scoping.TypeAlias.Scopable)\<`TSubjectMap`\>
 
-The `requireCan` returned by `createCan`. Its
-authentication check and per-request ability memo are reused, so a scoped
-field costs no extra ability build.
+The builder `createCan` returned; its authentication check and ability are reused.
 
 ### action
 
@@ -57,7 +54,7 @@ The subject name whose rows are being filtered, e.g. `'Note'`.
 
 [`ScopeOptions`](../wiki/scoping.Interface.ScopeOptions)\<`TFilter`\>
 
-The dialect and where to put the filter. See [ScopeOptions](../wiki/scoping.Interface.ScopeOptions).
+The dialect and where to put the filter.
 
 ## Returns
 
@@ -65,14 +62,14 @@ The dialect and where to put the filter. See [ScopeOptions](../wiki/scoping.Inte
 
 A rule; not checkable.
 
+## Throws
+
+If `requireCan` is not from `createCan`, or `onDenyAll: 'nothing'` has no `adapter.nothing`.
+
 ## Remarks
 
-It is a plain [Rule](../wiki/index.TypeAlias.Rule), not a `CheckableRule`: it decides by rewriting
-arguments and calling the resolver, so it cannot be an operand of `and` /
-`or` / `not` / `chain` / `race`. Use `wrap` to put a gate in front of it —
-`wrap(isNotBanned, scopeArgs(...))` — or to stack it with `onResult`. Pair it
-with `fallbackRule` too: a scoped field is not an authenticated-only field,
-and scoping alone says nothing about the fields *around* it.
+It decides by rewriting arguments and calling the resolver, so the combinators reject it. Use `wrap` to
+put a gate in front of it or to stack it with `onResult`.
 
 ## Example
 

@@ -7,10 +7,10 @@ function resolvePermissions<TResolvers>(
    options?): PermissionResolver;
 ```
 
-Defined in: [packages/graphql-casl/src/applyPermissions.ts:322](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/applyPermissions.ts#L322)
+Defined in: [packages/graphql-casl/src/applyPermissions.ts:202](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/applyPermissions.ts#L202)
 
-Resolves a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema into a per-field lookup,
-without applying it to anything.
+Resolves a [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) against a schema into a per-field lookup, without applying it to
+anything.
 
 ## Type Parameters
 
@@ -38,7 +38,7 @@ The permissions map to resolve.
 
 [`ApplyPermissionsOptions`](../wiki/index.Interface.ApplyPermissionsOptions)
 
-Optional [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions).
+The [ApplyPermissionsOptions](../wiki/index.Interface.ApplyPermissionsOptions).
 
 ## Returns
 
@@ -48,20 +48,13 @@ A lookup from type and field name to the rule guarding that field.
 
 ## Throws
 
-[PermissionsError](../wiki/index.Class.PermissionsError) if the map does not line up with the schema.
+[PermissionsError](../wiki/index.Class.PermissionsError) If the map does not line up with the schema, or the options contradict each other.
 
 ## Remarks
 
-[applyPermissions](../wiki/index.Function.applyPermissions) is this plus `graphql-middleware`. Use this directly to
-enforce the same map through another integration — an Apollo plugin,
-hand-wrapped resolvers — and get identical wildcard precedence,
-`fallbackRule` coverage, error control and masking, rather than a second
-implementation that drifts. The `@vantreeseba/graphql-casl/envelop` entry
-point is exactly that, already written.
-
-The map is validated up front, exactly as `applyPermissions` validates it, so
-a mismatched map fails at wiring time rather than mid-query. Lookups are
-memoized, so calling this per resolver call is cheap.
+Use it to enforce the map through another integration, with the same precedence, `fallbackRule`
+coverage and error control as [applyPermissions](../wiki/index.Function.applyPermissions). Lookups are memoized, so calling it per
+resolver call is cheap.
 
 ## Example
 

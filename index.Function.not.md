@@ -4,7 +4,7 @@
 function not(operand, error?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:371](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/combinators.ts#L371)
+Defined in: [packages/graphql-casl/src/combinators.ts:326](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/combinators.ts#L326)
 
 Inverts a rule: passes when the operand denies, denies when it passes.
 
@@ -28,11 +28,13 @@ The denial message or error to use when `operand` passes.
 
 A checkable rule.
 
+## Throws
+
+If the operand is not checkable.
+
 ## Remarks
 
-The operand's error is discarded — it explains why the operand failed, which
-is the *reason this rule passed*. Supply `error` to say why the inverted rule
-denied; without one it denies with `Forbidden`.
+The operand's own error is discarded. Without `error`, the rule denies with `Forbidden`.
 
 ## Example
 

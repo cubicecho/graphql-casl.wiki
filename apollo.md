@@ -1,22 +1,13 @@
 # apollo
 
-The Apollo Server integration — the optional entry point,
-`@vantreeseba/graphql-casl/apollo`.
+The Apollo Server integration, `@vantreeseba/graphql-casl/apollo`: reports filtered denials into the
+finished response.
 
 ## Remarks
 
-On Apollo Server the schema is wrapped up front with `applyPermissions`, so
-enforcement needs nothing from here. What `applyPermissions` cannot do is see
-the finished response — and under `onDeny: 'filter'` some denials can only be
-reported there: a non-null list resolves to `[]`, which cannot also be an
-error, and under `report: 'extensions'` every denial waits for the response.
-Those are held per request until [reportDenials](../wiki/index.Function.reportDenials) merges them in.
-[reportDenialsPlugin](../wiki/apollo.Function.reportDenialsPlugin) is that call, made from Apollo's own
-`willSendResponse` hook, so there is nothing left to wire by hand.
-
-The plugin is typed structurally against the slice of Apollo Server's plugin
-contract it uses, so `@apollo/server` is not a dependency of this package,
-optional or otherwise. Apollo Server 4 and 5 share that contract.
+The schema is still guarded with `applyPermissions`, which never sees the response. The plugin is
+typed against the slice of Apollo Server's plugin contract it uses, which versions 4 and 5 share, so
+`@apollo/server` is not a dependency.
 
 ## Example
 

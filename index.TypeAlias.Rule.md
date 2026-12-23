@@ -4,7 +4,7 @@
 type Rule = (resolve, parent, args, context, info) => Promise<any>;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:32](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L32)
+Defined in: [packages/graphql-casl/src/rules.ts:25](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L25)
 
 The callable middleware form used in [PermissionsMap](../wiki/index.TypeAlias.PermissionsMap) entries.
 
@@ -36,12 +36,6 @@ The callable middleware form used in [PermissionsMap](../wiki/index.TypeAlias.Pe
 
 ## Remarks
 
-A rule receives the wrapped `resolve` function plus the standard resolver
-arguments. It either calls `resolve(...)` to allow the field, or throws to
-deny it. `createCan` produces rules that enforce CASL abilities;
-[accept](../wiki/index.Variable.accept) and [deny](../wiki/index.Variable.deny) are the always-pass / always-fail primitives.
-
-The declared return type is a promise, and a denial is always delivered as a
-rejection. An *allowed* field, though, may hand back whatever `resolve`
-returned — a plain value when the resolver is synchronous — exactly as a
-GraphQL resolver may. Callers `await` the result, which handles both.
+A rule receives the wrapped `resolve` plus the standard resolver arguments. It calls `resolve(...)` to
+allow the field, or rejects to deny it. An allowed field may hand back a plain value when the resolver is
+synchronous, as a GraphQL resolver may.

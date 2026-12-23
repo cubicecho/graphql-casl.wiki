@@ -1,27 +1,14 @@
 # envelop
 
-The envelop integration — the optional entry point,
-`@vantreeseba/graphql-casl/envelop`.
+The [envelop](https://the-guild.dev/graphql/envelop) integration,
+`@vantreeseba/graphql-casl/envelop`: enforces a permissions map without wrapping the schema.
 
 ## Remarks
 
-`applyPermissions` wraps a schema up front, which needs a schema you own
-and can replace. That is awkward on Apollo Server 4+, on federated gateways,
-and anywhere the schema is built or swapped for you. [useGraphQLCasl](../wiki/envelop.Function.useGraphQLCasl)
-hooks resolvers as [envelop](https://the-guild.dev/graphql/envelop) hands them
-over, so the same map works wherever envelop does — GraphQL Yoga, Apollo with
-the envelop integration, Hive Gateway, `graphql-ws`.
-
-The permission logic itself is not reimplemented here: the plugin calls
-[resolvePermissions](../wiki/index.Function.resolvePermissions), so wildcard precedence, `fallbackRule` coverage,
-error control, filtering and map validation behave exactly as they do under
-`applyPermissions`. One thing it can do that `applyPermissions` cannot: under
-`onDeny: 'filter'` it sees the finished result, so the denials a field could
-not carry itself are reported without any call to [reportDenials](../wiki/index.Function.reportDenials).
-
-`@envelop/core` and `@envelop/on-resolve` are **optional** peer dependencies —
-they are only needed by consumers who import this entry point, which is why
-the main entry point still has no runtime dependencies of its own.
+[useGraphQLCasl](../wiki/envelop.Function.useGraphQLCasl) calls [resolvePermissions](../wiki/index.Function.resolvePermissions), so the map and its options mean what they mean
+under `applyPermissions`, except on a subscription field. The plugin guards that field's `resolve` and
+never its `subscribe`, so a denied caller still starts the source stream and is refused on each event.
+`@envelop/core` and `@envelop/on-resolve` are optional peer dependencies that only this entry needs.
 
 ## Example
 

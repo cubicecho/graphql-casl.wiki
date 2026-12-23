@@ -4,11 +4,9 @@
 function reportDenials<TResult>(context, result): TResult;
 ```
 
-Defined in: [packages/graphql-casl/src/denials.ts:180](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/denials.ts#L180)
+Defined in: [packages/graphql-casl/src/denials.ts:147](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/denials.ts#L147)
 
-Merges the denials `onDeny: 'filter'` recorded for a request into its
-execution result — the ones the response could not carry through the denied
-field itself (see [ApplyPermissionsOptions.onDeny](../wiki/index.Interface.ApplyPermissionsOptions#ondeny)).
+Merges the denials `onDeny: 'filter'` held for a request into its execution result.
 
 ## Type Parameters
 
@@ -38,16 +36,12 @@ The result with the denials merged in, or `result` itself if there were none.
 
 ## Remarks
 
-The `/envelop` entry point calls this for you. Under `applyPermissions` no
-hook sees the finished response, so call it from your server's own — Apollo
-Server's `willSendResponse`, or straight after `execute`:
+Under `applyPermissions`, call it from your server's response hook or straight after `execute`; the
+`/envelop` and `/apollo` plugins call it for you. The denials land in `errors`, or in
+`extensions.authorizationErrors` under `report: 'extensions'`. Each context is reported once.
+
+## Example
 
 ```ts
 const result = reportDenials(contextValue, await execute({ schema, document, contextValue }));
 ```
-
-Under `report: 'errors'` the denials are appended to `result.errors`; under
-`report: 'extensions'` they are formatted into
-`result.extensions.authorizationErrors`. The record is drained, so a context
-is reported once, and a context with nothing recorded returns the result
-untouched. Nothing is recorded under `'reject'` or `'mask'`.

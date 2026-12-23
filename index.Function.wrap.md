@@ -4,10 +4,10 @@
 function wrap(...rules): Rule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:430](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/combinators.ts#L430)
+Defined in: [packages/graphql-casl/src/combinators.ts:357](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/combinators.ts#L357)
 
-Composes rules as nested middleware: each one receives the next as its
-`resolve`, and the last receives the field's real resolver.
+Composes rules as nested middleware: each one receives the next as its `resolve`, and the last
+receives the field's real resolver.
 
 ## Parameters
 
@@ -15,53 +15,28 @@ Composes rules as nested middleware: each one receives the next as its
 
 ...[`Rule`](../wiki/index.TypeAlias.Rule)[]
 
-The rules to nest, outermost first. At least one.
+The rules to nest, outermost first.
 
 ## Returns
 
 [`Rule`](../wiki/index.TypeAlias.Rule)
 
-A rule; not checkable.
+A rule; never checkable, so not an operand of the combinators.
+
+## Throws
+
+If there are no rules, or one is not a function.
 
 ## Remarks
 
-This is the escape hatch from the combinators' one restriction. `and`, `or`,
-`not`, `chain` and `race` all need to ask an operand for a verdict *without*
-side effects, so they accept only [CheckableRule](../wiki/index.Interface.CheckableRule)s. `wrap` never asks —
-it just nests — so it accepts anything, including the rules that decide by
-running the resolver: `createCan(...).onResult`, `scopeArgs(...)`,
-`validateArgs(...)` and `grants(...)`.
+It accepts any rule, including those that decide by running the resolver: `onResult`, `scopeArgs`,
+`validateArgs` and `grants`. A rule that never calls its `resolve` stops the nesting there. When every
+rule is checkable, [chain](../wiki/index.Function.chain) does the same and stays combinable.
+
+## Example
 
 ```ts
 Query: {
   notes: wrap(isNotBanned, scopeArgs(canUser, Actions.read, 'Note', { adapter })),
 }
-```
-
-`isNotBanned` runs first. If it passes it calls what it thinks is the
-resolver, which is really the scoping rule, which narrows `where` and calls
-the resolver for real. Stacking works in both directions, so a field can be
-scoped *and* have its result re-checked:
-
-```ts
-Query: {
-  notes: wrap(scopeArgs(canUser, Actions.read, 'Note', { adapter }),
-              canUser.onResult(Actions.read, 'Note')),
-}
-```
-
-The result is a plain `Rule`, never a `CheckableRule`, even when every operand
-happens to be checkable — a wrapper's verdict is only knowable by running it.
-So a `wrap` cannot itself be an operand of `and` / `or` / `not` / `chain` /
-`race`. When every operand *is* checkable, prefer [chain](../wiki/index.Function.chain): it means the
-same thing, costs no resolver nesting, and stays combinable.
-
-Order matters and is left to right, outermost first. A rule that never calls
-its `resolve` stops the chain there, exactly as it would if it were the only
-rule on the field.
-
-## Example
-
-```ts
-Mutation: { publish: wrap(chain(isAuthenticated, isNotBanned), auditTrail) }
 ```

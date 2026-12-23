@@ -4,10 +4,10 @@
 function rule(check, options?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:461](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L461)
+Defined in: [packages/graphql-casl/src/rules.ts:415](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L415)
 
-Wraps a [Check](../wiki/index.TypeAlias.Check) into a [CheckableRule](../wiki/index.Interface.CheckableRule) — a rule usable directly in
-a `PermissionsMap` *and* as an operand of the combinators.
+Wraps a [Check](../wiki/index.TypeAlias.Check) into a [CheckableRule](../wiki/index.Interface.CheckableRule), usable in a `PermissionsMap` and as an operand of
+the combinators.
 
 ## Parameters
 
@@ -21,7 +21,7 @@ The predicate. See [RuleResult](../wiki/index.TypeAlias.RuleResult) for what it 
 
 [`RuleOptions`](../wiki/index.Interface.RuleOptions)
 
-See [RuleOptions](../wiki/index.Interface.RuleOptions).
+The [RuleOptions](../wiki/index.Interface.RuleOptions).
 
 ## Returns
 
@@ -31,10 +31,8 @@ A checkable rule.
 
 ## Remarks
 
-The check runs before the resolver; a denial rejects and the resolver never
-runs. An error raised *inside* the check propagates unchanged rather than
-being converted into a denial, so a broken check is not silently mistaken for
-a legitimate `Forbidden`.
+The check runs before the resolver, which never runs on a denial. An error raised *inside* the check
+propagates unchanged and is not a denial.
 
 ## Example
 

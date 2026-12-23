@@ -4,12 +4,9 @@
 type GraphQLRule<TSubjectMap> = RawRuleOf<GraphQLAbility<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:62](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/graphqlAbility.ts#L62)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:57](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/graphqlAbility.ts#L57)
 
-A single serializable permission rule for a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility). This is a
-plain JSON object (`action`, `subject`, optional `conditions`, `inverted`,
-`fields`, `reason`), so a set of rules can be persisted in a database and
-rehydrated with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility) at app start.
+One serializable permission rule for a [GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility).
 
 ## Type Parameters
 
@@ -18,3 +15,8 @@ rehydrated with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility
 `TSubjectMap` *extends* `Record`\<`string`, `object`\>
 
 The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
+
+## Remarks
+
+It is a plain JSON object, so rules can be stored in a database and rebuilt with
+[buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility).

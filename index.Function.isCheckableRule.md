@@ -4,11 +4,9 @@
 function isCheckableRule(value): value is CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:504](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L504)
+Defined in: [packages/graphql-casl/src/rules.ts:453](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L453)
 
-Narrows a [Rule](../wiki/index.TypeAlias.Rule) to a [CheckableRule](../wiki/index.Interface.CheckableRule). The combinators use this to
-reject an un-combinable operand at construction time rather than at request
-time.
+Whether a value is a [CheckableRule](../wiki/index.Interface.CheckableRule), so the combinators accept it as an operand.
 
 ## Parameters
 

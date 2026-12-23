@@ -4,11 +4,9 @@
 function createGraphQLAbility<TSubjectMap>(): AbilityBuilder<GraphQLAbility<TSubjectMap>>;
 ```
 
-Defined in: [packages/graphql-casl/src/graphqlAbility.ts:159](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/graphqlAbility.ts#L159)
+Defined in: [packages/graphql-casl/src/graphqlAbility.ts:143](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/graphqlAbility.ts#L143)
 
-Creates a CASL `AbilityBuilder` typed against your [SubjectMap](../wiki/index.TypeAlias.SubjectMap), with
-`__typename` detection applied by `build()` (the mongo conditions matcher is
-built in).
+Creates a CASL `AbilityBuilder` typed against your [SubjectMap](../wiki/index.TypeAlias.SubjectMap).
 
 ## Type Parameters
 
@@ -22,22 +20,18 @@ The subject map, e.g. `SubjectMap<Resolvers, ResolversTypes>`.
 
 `AbilityBuilder`\<[`GraphQLAbility`](../wiki/index.TypeAlias.GraphQLAbility)\<`TSubjectMap`\>\>
 
-A typed `AbilityBuilder` whose `build()` wires the GraphQL defaults.
+A typed `AbilityBuilder` whose `build()` adds `__typename` detection.
 
 ## Remarks
 
-The returned builder's `can` / `cannot` type their conditions per subject (see
-[GraphQLAbility](../wiki/index.TypeAlias.GraphQLAbility)). Read `builder.rules` (or `ability.rules`) to persist
-the rules and later rehydrate them with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility).
+Store `builder.rules` or `ability.rules` to rebuild the ability later with [buildGraphQLAbility](../wiki/index.Function.buildGraphQLAbility).
 
 ## Example
 
 ```ts
-type AppSubjectMap = SubjectMap<Resolvers, ResolversTypes>;
-
 function defineAbilitiesFor(userId: string | undefined) {
-  const { can, cannot, build } = createGraphQLAbility<AppSubjectMap>();
-  if (!userId) return build(); // no rules ⇒ everything denied
+  const { can, build } = createGraphQLAbility<AppSubjectMap>();
+  if (!userId) return build(); // no rules: everything denied
   can('read', 'Note');
   can('update', 'Note', { userId });                  // equality
   can('read', 'Note', { status: { $in: ['live'] } }); // operators

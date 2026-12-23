@@ -1,6 +1,6 @@
 # Interface: LeafCondition
 
-Defined in: [packages/graphql-casl/src/conditions.ts:59](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/conditions.ts#L59)
+Defined in: [packages/graphql-casl/src/conditions.ts:50](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/conditions.ts#L50)
 
 One comparison, flattened out of a condition object.
 
@@ -12,7 +12,7 @@ One comparison, flattened out of a condition object.
 readonly operator: LeafOperator;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:66](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/conditions.ts#L66)
+Defined in: [packages/graphql-casl/src/conditions.ts:54](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/conditions.ts#L54)
 
 The comparison to apply. A bare value is reported as `$eq`.
 
@@ -24,10 +24,9 @@ The comparison to apply. A bare value is reported as `$eq`.
 readonly path: readonly string[];
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:64](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/conditions.ts#L64)
+Defined in: [packages/graphql-casl/src/conditions.ts:52](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/conditions.ts#L52)
 
-The field being compared, already split on `.` — `'author.id'` arrives as
-`['author', 'id']`. A single-element path is the common case.
+The field being compared, split on `.`: `'author.id'` arrives as `['author', 'id']`.
 
 ***
 
@@ -37,8 +36,7 @@ The field being compared, already split on `.` — `'author.id'` arrives as
 readonly value: unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/conditions.ts:72](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/conditions.ts#L72)
+Defined in: [packages/graphql-casl/src/conditions.ts:59](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/conditions.ts#L59)
 
-The right-hand side, exactly as written on the rule. For `$elemMatch` this
-is the nested condition object, un-walked — element matching has no
-dialect-independent shape.
+The right-hand side, as written on the rule. For `$elemMatch` it is the nested condition object,
+which is not walked.

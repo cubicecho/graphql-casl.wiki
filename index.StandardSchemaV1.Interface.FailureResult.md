@@ -1,6 +1,6 @@
 # Interface: FailureResult
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:57](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateArgs.ts#L57)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:53](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L53)
 
 The result interface if validation fails.
 
@@ -12,6 +12,6 @@ The result interface if validation fails.
 readonly issues: readonly Issue[];
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:59](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateArgs.ts#L59)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:55](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L55)
 
 The issues of failed validation.

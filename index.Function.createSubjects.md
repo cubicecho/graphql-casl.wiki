@@ -4,10 +4,9 @@
 function createSubjects<TMap>(): <T>(map) => T;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:82](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/subjects.ts#L82)
+Defined in: [packages/graphql-casl/src/subjects.ts:57](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/subjects.ts#L57)
 
-Returns a helper that validates a subject-name const object against the keys
-of `TMap`.
+Returns a helper that checks a subject-name const object against the keys of `TMap`.
 
 ## Type Parameters
 
@@ -25,17 +24,12 @@ A function that returns the object it is given.
 
 ## Deprecated
 
-Use [subjectsOf](../wiki/index.Function.subjectsOf), which needs no object and stays in step
-with the schema on its own. This restates names `TMap` already carries, so
-every type added to the schema has to be listed here too — interfaces and
-unions included — before anything compiles again. It keeps working and is not
-scheduled for removal.
+Use [subjectsOf](../wiki/index.Function.subjectsOf), which needs no object to keep in step with the schema.
 
 ## Remarks
 
-The object's keys must exactly cover the derived domain type names — TypeScript
-errors if any are missing or misspelled. Values equal keys so each entry can be
-used directly in CASL calls.
+The object's keys must cover the derived type names exactly, interfaces and unions included. It is not
+scheduled for removal.
 
 ## Example
 

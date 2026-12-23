@@ -1,6 +1,6 @@
 # Interface: ScopeOptions\<TFilter\>
 
-Defined in: [packages/graphql-casl/src/scoping.ts:54](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L54)
+Defined in: [packages/graphql-casl/src/scoping.ts:27](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L27)
 
 Options for [scopeArgs](../wiki/scoping.Function.scopeArgs).
 
@@ -18,11 +18,10 @@ Options for [scopeArgs](../wiki/scoping.Function.scopeArgs).
 adapter: FilterAdapter<TFilter>;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:60](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L60)
+Defined in: [packages/graphql-casl/src/scoping.ts:32](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L32)
 
-The dialect to fold the ability's rules into. Must produce whatever the
-target argument's input type actually accepts — see the coercion warning in
-this module's description.
+The dialect to fold the ability's rules into. It must produce what the target argument's input type
+accepts.
 
 ***
 
@@ -32,16 +31,17 @@ this module's description.
 optional into?: string;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:70](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L70)
+Defined in: [packages/graphql-casl/src/scoping.ts:41](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L41)
 
 The argument to inject the filter into.
 
+#### Default Value
+
+`'where'`
+
 #### Remarks
 
-Default `'where'`.
-
-`applyPermissions` checks that the field really has an argument by this
-name and refuses the map if it does not.
+`applyPermissions` rejects the map if the field has no argument by this name.
 
 ***
 
@@ -51,7 +51,7 @@ name and refuses the map if it does not.
 optional merge?: (clientFilter, scope) => unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:82](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L82)
+Defined in: [packages/graphql-casl/src/scoping.ts:51](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L51)
 
 How to combine the caller's own filter with the scope.
 
@@ -69,14 +69,14 @@ How to combine the caller's own filter with the scope.
 
 `unknown`
 
+#### Default Value
+
+`adapter.and([clientFilter, scope])`
+
 #### Remarks
 
-The default is a top-level AND via the adapter —
-`adapter.and([clientFilter, scope])`.
-
-Override it only if the dialect needs a different combining shape. Do not
-"merge" by spreading keys: a client filter of `{ OR: [...] }` sits beside
-the scope's keys rather than under it, and the scope stops applying.
+Never merge by spreading keys: a client filter of `{ OR: [...] }` would sit beside the scope, and the
+scope would stop applying.
 
 ***
 
@@ -86,13 +86,15 @@ the scope's keys rather than under it, and the scope stops applying.
 optional onDenyAll?: OnDenyAll;
 ```
 
-Defined in: [packages/graphql-casl/src/scoping.ts:92](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/scoping.ts#L92)
+Defined in: [packages/graphql-casl/src/scoping.ts:61](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/scoping.ts#L61)
 
 What to do when the ability permits no row of this subject.
 
+#### Default Value
+
+`'deny'`
+
 #### Remarks
 
-- `'deny'` (default) — throw `Forbidden`. Honest, and the only safe choice
-  for a mutation: a forbidden delete must fail, not silently match nothing.
-- `'nothing'` — inject `adapter.nothing()` so the field resolves to an
-  empty result. Requires the adapter to supply `nothing`.
+`'deny'` throws `Forbidden`, and is the only safe choice for a mutation. `'nothing'` injects
+`adapter.nothing()`, which the adapter must supply, so the field resolves to an empty result.

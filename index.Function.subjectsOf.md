@@ -4,10 +4,9 @@
 function subjectsOf<TMap>(): Subjects<TMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/subjects.ts:48](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/subjects.ts#L48)
+Defined in: [packages/graphql-casl/src/subjects.ts:30](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/subjects.ts#L30)
 
-Returns a [Subjects](../wiki/index.TypeAlias.Subjects) namespace for `TMap` — autocompleted, typo-proof
-subject names, with nothing to declare.
+Returns a [Subjects](../wiki/index.TypeAlias.Subjects) namespace for `TMap`: autocompleted, typo-proof subject names.
 
 ## Type Parameters
 
@@ -25,21 +24,9 @@ A namespace mapping each subject name to itself.
 
 ## Remarks
 
-The names live entirely in `TMap`, so there is no list to keep in step with
-the schema: adding a type to the schema makes `Subject.NewType` available on
-the next codegen run, and removing one turns every reference into a compile
-error. Bound to a map exactly like [createTyped](../wiki/index.Function.createTyped).
-
-Note that `Subject` is a convenience, not a requirement — every API that takes
-a subject name accepts the bare string literal and checks it just as strictly,
-so `can('read', 'User')` is equivalent to `can('read', Subject.User)`. Reach
-for this when you want the autocomplete and the rename/find-references anchor.
-
-The returned object is a `Proxy` that answers every property with its own
-name, so it cannot be enumerated: `Object.keys(Subject)` is `[]`, spreading it
-yields `{}`, and `JSON.stringify` gives `"{}"`. Property access is the only
-supported operation. Symbol properties read as `undefined` so the object still
-behaves normally when inspected, awaited, or coerced.
+Every API that takes a subject name also accepts the bare string literal and checks it as strictly. The
+object is a `Proxy` that answers every property with its own name, so it cannot be enumerated, spread or
+serialized.
 
 ## Example
 

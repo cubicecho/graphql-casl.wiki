@@ -4,18 +4,12 @@
 type RuleResult = boolean | string | Error;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:56](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L56)
+Defined in: [packages/graphql-casl/src/rules.ts:43](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L43)
 
 What a [Check](../wiki/index.TypeAlias.Check) may return.
 
 ## Remarks
 
-`true` allows the field. `false` denies it with the default `Forbidden`
-error, a `string` denies it with that message, and an `Error` is thrown as-is
-— so a check can supply its own `GraphQLError` with extensions and a code.
-
-A [Check](../wiki/index.TypeAlias.Check)'s `context` is `any`, so a value outside this union can still
-reach here — `ctx.auth?.root` is `any`, and `undefined` at runtime. Any such
-value is read for its truthiness, which makes `undefined` and `null` deny with
-the default `Forbidden` rather than crash. Return a `boolean` to stay on
-contract; the coercion is a safety net, not a second supported form.
+`true` allows the field. `false` denies it with `Forbidden`, a `string` denies it with that message, and
+an `Error` is thrown as it is. Any other value that slips past the types is read for its truthiness, so
+`undefined` and `null` deny.

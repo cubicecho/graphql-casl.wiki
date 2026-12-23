@@ -4,11 +4,9 @@
 function reportDenialsPlugin(): ReportDenialsApolloPlugin;
 ```
 
-Defined in: [packages/graphql-casl/src/apollo.ts:98](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/apollo.ts#L98)
+Defined in: [packages/graphql-casl/src/apollo.ts:77](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/apollo.ts#L77)
 
-An Apollo Server plugin that reports the denials `onDeny: 'filter'` held for
-each request — the ones the response could not carry through the denied field
-itself — into the response before it is sent.
+An Apollo Server plugin that reports the denials `onDeny: 'filter'` held for each request.
 
 ## Returns
 
@@ -18,20 +16,9 @@ The plugin, for Apollo Server's `plugins` array.
 
 ## Remarks
 
-It is [reportDenials](../wiki/index.Function.reportDenials), called from `willSendResponse` with the
-request's `contextValue`; see `ApplyPermissionsOptions.onDeny` for which
-denials those are.
-
-Under `report: 'errors'` they are appended to the response's `errors`,
-formatted the way Apollo formats its own; under `report: 'extensions'` they
-land in `extensions.authorizationErrors`. A request with nothing recorded
-leaves the response untouched, as does a request under `'reject'` or
-`'mask'`, so the plugin is safe to install regardless of mode.
-
-Only a `kind: 'single'` response is reported into. Under incremental
-delivery (`@defer` / `@stream`) the body is a stream the plugin does not
-follow, so a denial held for a deferred payload is silently masked — the same
-degradation as no hook at all.
+It calls [reportDenials](../wiki/index.Function.reportDenials) from `willSendResponse`, formatting the errors as Apollo formats its
+own. A request with nothing held is left untouched, whatever the mode. Under incremental delivery the
+plugin does not follow the stream, so a denial held for a deferred payload is silently masked.
 
 ## Example
 

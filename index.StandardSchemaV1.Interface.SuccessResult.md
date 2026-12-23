@@ -1,6 +1,6 @@
 # Interface: SuccessResult\<Output\>
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:49](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateArgs.ts#L49)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:45](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L45)
 
 The result interface if validation succeeds.
 
@@ -18,7 +18,7 @@ The result interface if validation succeeds.
 readonly optional issues?: undefined;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:53](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateArgs.ts#L53)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:49](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L49)
 
 The non-existent issues.
 
@@ -30,6 +30,6 @@ The non-existent issues.
 readonly value: Output;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:51](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/validateArgs.ts#L51)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:47](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L47)
 
 The typed output value.

@@ -1,24 +1,15 @@
 # Interface: RequireCan()\<TSubjectMap\>
 
-Defined in: [packages/graphql-casl/src/createCan.ts:212](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/createCan.ts#L212)
+Defined in: [packages/graphql-casl/src/createCan.ts:181](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L181)
 
-The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger
-is provided.
+The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger is provided.
 
 ## Remarks
 
-Supports both bare-subject checks and condition checks where the subject
-instance is built from resolver args via `getSubjectData`.
-
-The subject name `K` narrows `getSubjectData`'s return to that subject's fields
-(`Partial<TSubjectMap[K]>`); annotate `getSubjectData`'s `args` parameter with
-your generated `*Args` type to type the extraction end to end.
-
-`getSubjectData` also receives the resolver's `parent`, which is what a
-field-level rule needs — "read `User.email` only when it is your own user" is a
-condition on the parent `User`, not on the field's args. Annotate it with
-`ParentOf<UserResolvers['email']>` to type it. See the caveat on
-[createCan](../wiki/index.Function.createCan) about resolvers that project by selection set.
+Without `getSubjectData` the rule checks the bare subject name. With it, the rule checks an instance
+built from the field's `args` and `parent`, so the ability's conditions apply. Annotate those with your
+generated `*Args` type and `ParentOf<UserResolvers['email']>`; the return is checked against the
+subject's fields.
 
 ## Type Parameters
 
@@ -36,10 +27,9 @@ RequireCan<K, TArgs, TParent>(
    options?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:213](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/createCan.ts#L213)
+Defined in: [packages/graphql-casl/src/createCan.ts:182](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L182)
 
-The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger
-is provided.
+The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger is provided.
 
 ## Type Parameters
 
@@ -79,18 +69,10 @@ is provided.
 
 ## Remarks
 
-Supports both bare-subject checks and condition checks where the subject
-instance is built from resolver args via `getSubjectData`.
-
-The subject name `K` narrows `getSubjectData`'s return to that subject's fields
-(`Partial<TSubjectMap[K]>`); annotate `getSubjectData`'s `args` parameter with
-your generated `*Args` type to type the extraction end to end.
-
-`getSubjectData` also receives the resolver's `parent`, which is what a
-field-level rule needs — "read `User.email` only when it is your own user" is a
-condition on the parent `User`, not on the field's args. Annotate it with
-`ParentOf<UserResolvers['email']>` to type it. See the caveat on
-[createCan](../wiki/index.Function.createCan) about resolvers that project by selection set.
+Without `getSubjectData` the rule checks the bare subject name. With it, the rule checks an instance
+built from the field's `args` and `parent`, so the ability's conditions apply. Annotate those with your
+generated `*Args` type and `ParentOf<UserResolvers['email']>`; the return is checked against the
+subject's fields.
 
 ## Properties
 
@@ -100,10 +82,9 @@ condition on the parent `User`, not on the field's args. Annotate it with
 readonly fields: RequireCanFields<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:237](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/createCan.ts#L237)
+Defined in: [packages/graphql-casl/src/createCan.ts:205](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L205)
 
-Builds one rule that guards **every field of a type**, using CASL's
-field-level permissions.
+Builds one rule that guards **every field of a type**, using CASL's field-level permissions.
 
 #### See
 
@@ -117,9 +98,9 @@ field-level permissions.
 readonly onResult: RequireCanOnResult<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:229](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/createCan.ts#L229)
+Defined in: [packages/graphql-casl/src/createCan.ts:198](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L198)
 
-Builds a rule that authorizes the **resolved value** instead of the args.
+Builds a rule that authorizes the **resolved value**.
 
 #### See
 

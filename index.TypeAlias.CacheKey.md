@@ -4,10 +4,9 @@
 type CacheKey = (parent, args, context, info) => unknown;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:256](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/rules.ts#L256)
+Defined in: [packages/graphql-casl/src/rules.ts:190](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L190)
 
-A custom cache key for [rule](../wiki/index.Function.rule)'s `cache` option — the same escape hatch
-`graphql-shield` offers when a function is passed as `cache`.
+A custom cache key for [rule](../wiki/index.Function.rule)'s `cache` option.
 
 ## Parameters
 
@@ -33,15 +32,8 @@ A custom cache key for [rule](../wiki/index.Function.rule)'s `cache` option — 
 
 ## Remarks
 
-The check is evaluated once per request per distinct key. Keys compare with
-`Map` semantics: primitives by value, objects by identity — so return a
-string, a number, or the object whose identity you mean. Return `undefined`
-to skip the cache for that call.
-
-Use it when the built-in `'strict'` key — parent identity plus the field's
-arguments — is wrong in either direction: too coarse when the answer depends
-on `info.fieldName`, too fine when rows from different parents share an
-answer, e.g. a check that only cares about `parent.orgId`.
+The check is evaluated once per request per distinct key. Primitives compare by value and objects by
+identity, and `undefined` skips the cache for that call.
 
 ## Example
 

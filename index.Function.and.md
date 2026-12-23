@@ -4,7 +4,7 @@
 function and(...rules): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/combinators.ts:197](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/combinators.ts#L197)
+Defined in: [packages/graphql-casl/src/combinators.ts:176](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/combinators.ts#L176)
 
 Passes when **every** operand passes.
 
@@ -22,13 +22,14 @@ The operands; each must be checkable.
 
 A checkable rule.
 
+## Throws
+
+If there are no operands, or one is not checkable.
+
 ## Remarks
 
-Operands are evaluated **in parallel**; on failure the **first** failing
-operand's error is thrown.
-
-Use [chain](../wiki/index.Function.chain) when the operands must run in order, or when a later one is
-expensive and should be skipped once an earlier one has already failed.
+Operands are evaluated **in parallel**, and the **first** failing operand's error is thrown. Use
+[chain](../wiki/index.Function.chain) when an expensive operand should be skipped once an earlier one has failed.
 
 ## Example
 

@@ -10,11 +10,9 @@ const Actions: {
 };
 ```
 
-Defined in: [packages/graphql-casl/src/ability.ts:21](https://github.com/cubicecho/graphql-casl/blob/f6665d8f5e454cede9e8cd297a750f07a6baddd7/packages/graphql-casl/src/ability.ts#L21)
+Defined in: [packages/graphql-casl/src/ability.ts:13](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/ability.ts#L13)
 
-Const object holding every [Action](../wiki/index.TypeAlias.Action) value — use instead of raw strings
-in `can`/`cannot` calls and rule definitions to get autocomplete and catch
-typos at compile time.
+Every [Action](../wiki/index.TypeAlias.Action), by name: `Actions.read` autocompletes and is checked where the raw string is typed.
 
 ## Type Declaration
 
@@ -47,8 +45,3 @@ readonly read: "read" = 'read';
 ```ts
 readonly update: "update" = 'update';
 ```
-
-## Remarks
-
-The `satisfies` clause validates full coverage: TypeScript errors if `Action`
-gains a new value and this object is not updated.
