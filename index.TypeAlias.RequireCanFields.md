@@ -4,7 +4,7 @@
 type RequireCanFields<TSubjectMap> = <K, TParent, TArgs>(action, subject, getSubjectData?) => CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:229](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L229)
+Defined in: [packages/graphql-casl/src/createCan.ts:229](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L229)
 
 Builds one rule that guards **every field of a type**, deciding each from CASL's field-level
 permissions.

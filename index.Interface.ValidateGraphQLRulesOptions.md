@@ -1,6 +1,6 @@
 # Interface: ValidateGraphQLRulesOptions
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:26](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateGraphQLRules.ts#L26)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:26](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/validateGraphQLRules.ts#L26)
 
 Options for [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules).
 
@@ -12,7 +12,7 @@ Options for [validateGraphQLRules](../wiki/index.Function.validateGraphQLRules).
 readonly optional conditionFields?: "schema" | "none";
 ```
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:37](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateGraphQLRules.ts#L37)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:37](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/validateGraphQLRules.ts#L37)
 
 Whether a condition's field names are checked against the subject type.
 
@@ -34,7 +34,7 @@ columns the schema does not expose. Subjects and `fields` are always checked.
 readonly optional operators?: "leaf" | "matcher";
 ```
 
-Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:50](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateGraphQLRules.ts#L50)
+Defined in: [packages/graphql-casl/src/validateGraphQLRules.ts:50](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/validateGraphQLRules.ts#L50)
 
 Which condition operators a rule may use.
 

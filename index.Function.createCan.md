@@ -10,7 +10,7 @@ function createCan<TContext, TSubjectMap>(
 options?): RequireCan<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:328](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L328)
+Defined in: [packages/graphql-casl/src/createCan.ts:328](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L328)
 
 Binds your ability builder and authentication check into a `requireCan(action, subject)` rule builder.
 
@@ -91,7 +91,7 @@ function createCan<TContext, TSubjectMap>(
 options?): RequireCanBare<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:344](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L344)
+Defined in: [packages/graphql-casl/src/createCan.ts:344](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L344)
 
 Binds your ability builder and authentication check into a builder of bare-subject rules.
 

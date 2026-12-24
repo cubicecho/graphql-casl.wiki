@@ -4,7 +4,7 @@
 type ValidatedArgs<TSchema> = InferOutput<TSchema>;
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:116](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L116)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:116](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/validateArgs.ts#L116)
 
 The arguments type a resolver behind `validateArgs(schema)` receives: the schema's *output* type.
 

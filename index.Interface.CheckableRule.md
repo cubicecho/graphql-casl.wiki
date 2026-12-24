@@ -1,6 +1,6 @@
 # Interface: CheckableRule()
 
-Defined in: [packages/graphql-casl/src/rules.ts:62](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L62)
+Defined in: [packages/graphql-casl/src/rules.ts:62](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/rules.ts#L62)
 
 A [Rule](../wiki/index.TypeAlias.Rule) that also exposes its decision as a standalone [Check](../wiki/index.TypeAlias.Check).
 
@@ -23,7 +23,7 @@ CheckableRule(
 info): Promise<any>;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:62](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L62)
+Defined in: [packages/graphql-casl/src/rules.ts:62](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/rules.ts#L62)
 
 A [Rule](../wiki/index.TypeAlias.Rule) that also exposes its decision as a standalone [Check](../wiki/index.TypeAlias.Check).
 
@@ -67,7 +67,7 @@ Hand-written middleware and `createCan(...).onResult` are not.
 readonly check: Check;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:64](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L64)
+Defined in: [packages/graphql-casl/src/rules.ts:64](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/rules.ts#L64)
 
 The decision, callable without running the resolver.
 
@@ -79,6 +79,6 @@ The decision, callable without running the resolver.
 readonly ruleName: string;
 ```
 
-Defined in: [packages/graphql-casl/src/rules.ts:66](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/rules.ts#L66)
+Defined in: [packages/graphql-casl/src/rules.ts:66](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/rules.ts#L66)
 
 A label used in combinator error messages. May be empty.

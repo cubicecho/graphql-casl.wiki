@@ -4,7 +4,7 @@
 function reportDenialsPlugin(): ReportDenialsApolloPlugin;
 ```
 
-Defined in: [packages/graphql-casl/src/apollo.ts:77](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/apollo.ts#L77)
+Defined in: [packages/graphql-casl/src/apollo.ts:77](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/apollo.ts#L77)
 
 An Apollo Server plugin that reports the denials `onDeny: 'filter'` held for each request.
 

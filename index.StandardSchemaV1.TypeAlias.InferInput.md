@@ -4,7 +4,7 @@
 type InferInput<Schema> = NonNullable<Schema["~standard"]["types"]>["input"];
 ```
 
-Defined in: [packages/graphql-casl/src/validateArgs.ts:81](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/validateArgs.ts#L81)
+Defined in: [packages/graphql-casl/src/validateArgs.ts:81](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/validateArgs.ts#L81)
 
 Infers the input type of a Standard Schema.
 

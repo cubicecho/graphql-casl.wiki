@@ -1,6 +1,6 @@
 # Interface: RequireCan()\<TSubjectMap\>
 
-Defined in: [packages/graphql-casl/src/createCan.ts:181](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L181)
+Defined in: [packages/graphql-casl/src/createCan.ts:181](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L181)
 
 The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger is provided.
 
@@ -27,7 +27,7 @@ RequireCan<K, TArgs, TParent>(
    options?): CheckableRule;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:182](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L182)
+Defined in: [packages/graphql-casl/src/createCan.ts:182](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L182)
 
 The rule builder returned by [createCan](../wiki/index.Function.createCan) when a `buildSubject` tagger is provided.
 
@@ -82,7 +82,7 @@ subject's fields.
 readonly fields: RequireCanFields<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:205](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L205)
+Defined in: [packages/graphql-casl/src/createCan.ts:205](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L205)
 
 Builds one rule that guards **every field of a type**, using CASL's field-level permissions.
 
@@ -98,7 +98,7 @@ Builds one rule that guards **every field of a type**, using CASL's field-level 
 readonly onResult: RequireCanOnResult<TSubjectMap>;
 ```
 
-Defined in: [packages/graphql-casl/src/createCan.ts:198](https://github.com/cubicecho/graphql-casl/blob/0b5c39b0031941a01a08719955520ab85cae2945/packages/graphql-casl/src/createCan.ts#L198)
+Defined in: [packages/graphql-casl/src/createCan.ts:198](https://github.com/cubicecho/graphql-casl/blob/afe6bde3435ccc8f52a7627c27e2f5aae0a6ffa5/packages/graphql-casl/src/createCan.ts#L198)
 
 Builds a rule that authorizes the **resolved value**.
 
